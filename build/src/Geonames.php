@@ -9,8 +9,14 @@ use SplFileObject;
 /** Reads GeoNames place files (see build/fetch-sources.sh) into locality candidates */
 class Geonames
 {
-	/** Abandoned, historical, religious and neighborhood features aren't localities */
-	public const array EXCLUDED_FEATURE_CODES = ['PPLW', 'PPLQ', 'PPLH', 'PPLCH', 'PPLX'];
+	/** Abandoned, historical and religious features aren't localities */
+	public const array EXCLUDED_FEATURE_CODES = ['PPLW', 'PPLQ', 'PPLH', 'PPLCH'];
+	
+	/**
+	 * GeoNames files cities inside a larger one, such as Beverly Hills in Los Angeles,
+	 * as sections of it. Only populated sections are kept, which drops most neighborhoods.
+	 */
+	public const string SECTION_FEATURE_CODE = 'PPLX';
 	
 	/** Territories GeoNames files as countries, which we fold into US subdivisions */
 	public const array TERRITORY_FILES = ['PR', 'GU', 'VI', 'AS', 'MP', 'UM'];
@@ -62,7 +68,11 @@ class Geonames
 				
 				$columns = explode("\t", $line);
 				
-				if ('P' !== $columns[6] || in_array($columns[7], static::EXCLUDED_FEATURE_CODES, true)) {
+				if (
+					'P' !== $columns[6]
+					|| in_array($columns[7], static::EXCLUDED_FEATURE_CODES, true)
+					|| (static::SECTION_FEATURE_CODE === $columns[7] && (int) $columns[14] <= 0)
+				) {
 					continue;
 				}
 				

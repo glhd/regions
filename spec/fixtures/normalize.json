@@ -14,6 +14,7 @@
 		{"op": "normalize", "args": {"country": "US", "administrative_area": "SOUTH CAROLINA (SC)", "locality": "Columbia"}, "expect": {"region": "US-SC/columbia", "reason": null}},
 		{"op": "normalize", "args": {"country": "CA", "administrative_area": "NF", "locality": "St. John's"}, "expect": {"region": "CA-NL/st-johns", "reason": null}},
 		{"op": "normalize", "args": {"country": "CA", "administrative_area": "QU", "locality": "Montréal"}, "expect": {"region": "CA-QC/montreal", "reason": null}},
+		{"op": "normalize", "args": {"country": "US", "administrative_area": "CA", "locality": "Beverly Hills"}, "expect": {"region": "US-CA/beverly-hills", "reason": null}},
 		{"op": "normalize", "args": {"country": "US", "administrative_area": "NJ", "locality": "Cherry Hill Township"}, "expect": {"region": "US-NJ/cherry-hill", "reason": null}},
 
 		{"op": "normalize", "args": {"country": "US", "administrative_area": "FL", "locality": "Spring Hill"}, "expect": {"region": "US-FL/spring-hill", "reason": null}},
