@@ -1,0 +1,46 @@
+{
+	"description": "Names, pinned slugs, the shared slug function and alias resolution",
+	"cases": [
+		{"op": "slugify", "args": {"input": "Québec"}, "expect": "quebec"},
+		{"op": "slugify", "args": {"input": "St. John's"}, "expect": "st-johns"},
+		{"op": "slugify", "args": {"input": "Coeur d’Alene"}, "expect": "coeur-dalene"},
+		{"op": "slugify", "args": {"input": "U.S.A."}, "expect": "usa"},
+		{"op": "slugify", "args": {"input": "MAYAGÜEZ"}, "expect": "mayaguez"},
+		{"op": "slugify", "args": {"input": "Straße"}, "expect": "strasse"},
+		{"op": "slugify", "args": {"input": "Łódź"}, "expect": "lodz"},
+		{"op": "slugify", "args": {"input": "Øresund Æble"}, "expect": "oresund-aeble"},
+		{"op": "slugify", "args": {"input": "ﬁve ２"}, "expect": "five-2"},
+		{"op": "slugify", "args": {"input": "  TX 78734 "}, "expect": "tx-78734"},
+		{"op": "slugify", "args": {"input": "--Winston--Salem--"}, "expect": "winston-salem"},
+		{"op": "slugify", "args": {"input": "東京"}, "expect": ""},
+		{"op": "slugify", "args": {"input": ""}, "expect": ""},
+
+		{"op": "name", "args": {"code": "001"}, "expect": "World"},
+		{"op": "name", "args": {"code": "TR"}, "expect": "Türkiye"},
+		{"op": "name", "args": {"code": "US-DC"}, "expect": "Washington DC"},
+		{"op": "name", "args": {"code": "US-PA/philadelphia"}, "expect": "Philadelphia"},
+
+		{"op": "slug", "args": {"code": "TR"}, "expect": "turkey"},
+		{"op": "slug", "args": {"code": "US-DC"}, "expect": "district-of-columbia"},
+		{"op": "slug", "args": {"code": "US-VI"}, "expect": "virgin-islands"},
+		{"op": "slug", "args": {"code": "US-FL/spring-hill-santa-rosa"}, "expect": "spring-hill-santa-rosa"},
+
+		{"op": "resolve", "args": {"parent": null, "input": "PR"}, "expect": ["US-PR"]},
+		{"op": "resolve", "args": {"parent": null, "input": "Puerto Rico"}, "expect": ["US-PR"]},
+		{"op": "resolve", "args": {"parent": null, "input": "630"}, "expect": ["US-PR"]},
+		{"op": "resolve", "args": {"parent": null, "input": "NF"}, "expect": ["NF"]},
+		{"op": "resolve", "args": {"parent": "CA", "input": "NF"}, "expect": ["CA-NL"]},
+		{"op": "resolve", "args": {"parent": "CA", "input": "Québec"}, "expect": ["CA-QC"]},
+		{"op": "resolve", "args": {"parent": null, "input": "U.S.A."}, "expect": ["US"]},
+		{"op": "resolve", "args": {"parent": null, "input": "uk"}, "expect": ["GB"]},
+		{"op": "resolve", "args": {"parent": null, "input": "Georgia"}, "expect": ["GE"]},
+		{"op": "resolve", "args": {"parent": "US", "input": "Georgia"}, "expect": ["US-GA"]},
+		{"op": "resolve", "args": {"parent": "US", "input": "pa"}, "expect": ["US-PA"]},
+		{"op": "resolve", "args": {"parent": "US", "input": "District of Columbia"}, "expect": ["US-DC"]},
+		{"op": "resolve", "args": {"parent": "US", "input": "AE"}, "expect": ["US"]},
+		{"op": "resolve", "args": {"parent": "US", "input": "PW"}, "expect": ["PW"]},
+		{"op": "resolve", "args": {"parent": "IT", "input": "AP"}, "expect": ["IT-57"]},
+		{"op": "resolve", "args": {"parent": "IT", "input": "Ascoli Piceno"}, "expect": ["IT-57"]},
+		{"op": "resolve", "args": {"parent": null, "input": "nonsense"}, "expect": []}
+	]
+}

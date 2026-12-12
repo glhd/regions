@@ -1,0 +1,28 @@
+{
+    "sources": {
+        "cldr": "49",
+        "geonames": "2026-12-07"
+    },
+    "files": {
+        "regions.csv": {
+            "rows": 3833,
+            "sha256": "aa6dd19ced587e2649f7773ebb6939b8f615bc0079149ed5111195dac7277d71"
+        },
+        "aliases.csv": {
+            "rows": 3604,
+            "sha256": "91b554adad5f082559c13a5cbe4dcfad8ffecb3c0bcc90dc36a6f8dc4b25cf04"
+        },
+        "localities.csv": {
+            "rows": 191669,
+            "sha256": "ce8ba651ce8c08ee91d7e1274e243e3ebb7d5a6a54b05769ec7a6fd3c117ebbc"
+        },
+        "locality-aliases.csv": {
+            "rows": 177491,
+            "sha256": "1c915f29e112f98960d24f35eaa9387a12006b03fe49fbd3ef1af2e6552d15da"
+        }
+    },
+    "digests": {
+        "regions": "119826825171fad61b3aadbee8147f23aaa9990c9ec5bd530d9d1386682b2734",
+        "localities": "34144936e8cc3236d58a6a2d4f05073fa7e55d0bb12c9f25cfc8396b4679fa74"
+    }
+}

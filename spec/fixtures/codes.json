@@ -1,0 +1,51 @@
+{
+	"description": "Code parsing and the parent chain, which come from a code's shape",
+	"cases": [
+		{"op": "parse", "args": {"code": "001"}, "expect": {"code": "001", "kind": "world"}},
+		{"op": "parse", "args": {"code": "US"}, "expect": {"code": "US", "kind": "country"}},
+		{"op": "parse", "args": {"code": "US-PA"}, "expect": {"code": "US-PA", "kind": "subdivision"}},
+		{"op": "parse", "args": {"code": "US-PR"}, "expect": {"code": "US-PR", "kind": "subdivision"}},
+		{"op": "parse", "args": {"code": "IT-57"}, "expect": {"code": "IT-57", "kind": "subdivision"}},
+		{"op": "parse", "args": {"code": "US-PA/philadelphia"}, "expect": {"code": "US-PA/philadelphia", "kind": "locality"}},
+		{"op": "parse", "args": {"code": "us"}, "expect": null},
+		{"op": "parse", "args": {"code": "XX"}, "expect": null},
+		{"op": "parse", "args": {"code": "PR"}, "expect": null},
+		{"op": "parse", "args": {"code": "US-ZZ"}, "expect": null},
+		{"op": "parse", "args": {"code": "IT-AP"}, "expect": null},
+		{"op": "parse", "args": {"code": "US-PA/Philadelphia"}, "expect": null},
+		{"op": "parse", "args": {"code": "US-PA/philadelphia-"}, "expect": null},
+		{"op": "parse", "args": {"code": "US-PA/not-a-real-place-xyz"}, "expect": null},
+		{"op": "parse", "args": {"code": "US-PA/"}, "expect": null},
+		{"op": "parse", "args": {"code": ""}, "expect": null},
+		{"op": "parse", "args": {"code": " US"}, "expect": null},
+
+		{"op": "parent", "args": {"code": "US-PA/philadelphia"}, "expect": "US-PA"},
+		{"op": "parent", "args": {"code": "US-PA"}, "expect": "US"},
+		{"op": "parent", "args": {"code": "US"}, "expect": "001"},
+		{"op": "parent", "args": {"code": "001"}, "expect": null},
+
+		{"op": "ancestors", "args": {"code": "US-PA/philadelphia"}, "expect": ["US-PA", "US", "001"]},
+		{"op": "ancestors", "args": {"code": "CA"}, "expect": ["001"]},
+		{"op": "ancestors", "args": {"code": "001"}, "expect": []},
+
+		{"op": "self_and_ancestors", "args": {"code": "US-PA/philadelphia"}, "expect": ["US-PA/philadelphia", "US-PA", "US", "001"]},
+		{"op": "self_and_ancestors", "args": {"code": "001"}, "expect": ["001"]},
+
+		{"op": "contains", "args": {"code": "US", "other": "US-PA/philadelphia"}, "expect": true},
+		{"op": "contains", "args": {"code": "001", "other": "CA-ON"}, "expect": true},
+		{"op": "contains", "args": {"code": "US-PA", "other": "US-PA"}, "expect": true},
+		{"op": "contains", "args": {"code": "US-PA/philadelphia", "other": "US-PA"}, "expect": false},
+		{"op": "contains", "args": {"code": "US-PA", "other": "US-PR/san-juan"}, "expect": false},
+		{"op": "contains", "args": {"code": "US", "other": "CA-ON"}, "expect": false},
+
+		{"op": "country", "args": {"code": "US-PA/philadelphia"}, "expect": "US"},
+		{"op": "country", "args": {"code": "US-PR"}, "expect": "US"},
+		{"op": "country", "args": {"code": "GB"}, "expect": "GB"},
+		{"op": "country", "args": {"code": "001"}, "expect": null},
+
+		{"op": "descendant_pattern", "args": {"code": "US"}, "expect": "US-%"},
+		{"op": "descendant_pattern", "args": {"code": "US-PA"}, "expect": "US-PA/%"},
+		{"op": "descendant_pattern", "args": {"code": "US-PA/philadelphia"}, "expect": null},
+		{"op": "descendant_pattern", "args": {"code": "001"}, "expect": null}
+	]
+}

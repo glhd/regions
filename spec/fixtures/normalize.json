@@ -1,0 +1,41 @@
+{
+	"description": "Raw address parts to the most specific region, with the reason when it stops short of a locality",
+	"cases": [
+		{"op": "normalize", "args": {"country": "PR", "administrative_area": "SAN JUAN", "locality": "San Juan"}, "expect": {"region": "US-PR/san-juan", "reason": null}},
+		{"op": "normalize", "args": {"country": "US", "administrative_area": "PR", "locality": "San Juan"}, "expect": {"region": "US-PR/san-juan", "reason": null}},
+		{"op": "normalize", "args": {"country": "PR", "administrative_area": "PUERTO RICO", "locality": "Ponce"}, "expect": {"region": "US-PR/ponce", "reason": null}},
+		{"op": "normalize", "args": {"country": "PR", "administrative_area": "MAYAGÜEZ", "locality": ""}, "expect": {"region": "US-PR/mayaguez", "reason": null}},
+		{"op": "normalize", "args": {"country": "US", "administrative_area": "Guam", "locality": "Hagatna"}, "expect": {"region": "US-GU/hagatna", "reason": null}},
+
+		{"op": "normalize", "args": {"country": "US", "administrative_area": "FLORIDA", "locality": "Miami"}, "expect": {"region": "US-FL/miami", "reason": null}},
+		{"op": "normalize", "args": {"country": "us", "administrative_area": "Fl", "locality": "Miami, FL"}, "expect": {"region": "US-FL/miami", "reason": null}},
+		{"op": "normalize", "args": {"country": "US", "administrative_area": "VT.", "locality": "Burlington"}, "expect": {"region": "US-VT/burlington", "reason": null}},
+		{"op": "normalize", "args": {"country": "USA", "administrative_area": "TX 78734", "locality": "Austin"}, "expect": {"region": "US-TX/austin", "reason": null}},
+		{"op": "normalize", "args": {"country": "US", "administrative_area": "SOUTH CAROLINA (SC)", "locality": "Columbia"}, "expect": {"region": "US-SC/columbia", "reason": null}},
+		{"op": "normalize", "args": {"country": "CA", "administrative_area": "NF", "locality": "St. John's"}, "expect": {"region": "CA-NL/st-johns", "reason": null}},
+		{"op": "normalize", "args": {"country": "CA", "administrative_area": "QU", "locality": "Montréal"}, "expect": {"region": "CA-QC/montreal", "reason": null}},
+		{"op": "normalize", "args": {"country": "US", "administrative_area": "NJ", "locality": "Cherry Hill Township"}, "expect": {"region": "US-NJ/cherry-hill", "reason": null}},
+
+		{"op": "normalize", "args": {"country": "US", "administrative_area": "FL", "locality": "Spring Hill"}, "expect": {"region": "US-FL/spring-hill", "reason": null}},
+		{"op": "normalize", "args": {"country": "US", "administrative_area": "FL", "locality": "Spring Hill", "latitude": 30.7674, "longitude": -86.9416}, "expect": {"region": "US-FL/spring-hill-santa-rosa", "reason": null}},
+		{"op": "normalize", "args": {"country": "US", "administrative_area": "FL", "locality": "Spring Hill", "latitude": 0, "longitude": 0}, "expect": {"region": "US-FL/spring-hill", "reason": null}},
+		{"op": "normalize", "args": {"country": "US", "administrative_area": "PA", "locality": "Springfield"}, "expect": {"region": "US-PA", "reason": "locality_ambiguous"}},
+		{"op": "normalize", "args": {"country": "US", "administrative_area": "PA", "locality": "Springfield", "latitude": 39.9307, "longitude": -75.3202}, "expect": {"region": "US-PA/springfield-delaware", "reason": null}},
+
+		{"op": "normalize", "args": {"country": "US", "administrative_area": "AE", "locality": "APO"}, "expect": {"region": "US", "reason": null}},
+		{"op": "normalize", "args": {"country": "US", "administrative_area": "PW", "locality": "Koror"}, "expect": {"region": "PW", "reason": null}},
+		{"op": "normalize", "args": {"country": "NF", "administrative_area": "", "locality": ""}, "expect": {"region": "NF", "reason": "subdivision_missing"}},
+		{"op": "normalize", "args": {"country": "IT", "administrative_area": "AP", "locality": "Ascoli Piceno"}, "expect": {"region": "IT-57", "reason": "localities_unavailable"}},
+		{"op": "normalize", "args": {"country": "England", "administrative_area": "", "locality": "London"}, "expect": {"region": "GB-ENG", "reason": "localities_unavailable"}},
+		{"op": "normalize", "args": {"country": "AU", "administrative_area": "QL", "locality": "Brisbane"}, "expect": {"region": "AU", "reason": "subdivision_not_found"}},
+
+		{"op": "normalize", "args": {"country": "US", "administrative_area": "", "locality": "Austin"}, "expect": {"region": "US", "reason": "subdivision_missing"}},
+		{"op": "normalize", "args": {"country": "US", "administrative_area": "XX", "locality": "Austin"}, "expect": {"region": "US", "reason": "subdivision_not_found"}},
+		{"op": "normalize", "args": {"country": "US", "administrative_area": "PA", "locality": ""}, "expect": {"region": "US-PA", "reason": "locality_missing"}},
+		{"op": "normalize", "args": {"country": "US", "administrative_area": "PA", "locality": "Nowhereville Xyz"}, "expect": {"region": "US-PA", "reason": "locality_not_found"}},
+		{"op": "normalize", "args": {"country": "", "administrative_area": "PA", "locality": "Philadelphia"}, "expect": {"region": null, "reason": "country_missing"}},
+		{"op": "normalize", "args": {"country": "U", "administrative_area": "", "locality": ""}, "expect": {"region": null, "reason": "country_not_found"}},
+		{"op": "normalize", "args": {"country": "..", "administrative_area": "", "locality": ""}, "expect": {"region": null, "reason": "country_not_found"}},
+		{"op": "normalize", "args": {"country": "001", "administrative_area": "", "locality": ""}, "expect": {"region": null, "reason": "country_not_found"}}
+	]
+}

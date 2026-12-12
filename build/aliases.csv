@@ -1,0 +1,27 @@
+parent_code,alias,code
+,United States of America,US
+,Great Britain,GB
+,England,GB-ENG
+,Scotland,GB-SCT
+,Wales,GB-WLS
+,Northern Ireland,GB-NIR
+CA,NF,CA-NL
+CA,Newfoundland,CA-NL
+CA,PQ,CA-QC
+CA,QU,CA-QC
+CA,YK,CA-YT
+CA,PEI,CA-PE
+CA,NWT,CA-NT
+US,AA,US
+US,AE,US
+US,AP,US
+US,Armed Forces Americas,US
+US,Armed Forces Europe,US
+US,Armed Forces Pacific,US
+US,FM,FM
+US,Federated States of Micronesia,FM
+US,Micronesia,FM
+US,MH,MH
+US,Marshall Islands,MH
+US,PW,PW
+US,Palau,PW

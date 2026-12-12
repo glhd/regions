@@ -1,0 +1,35 @@
+{
+	"name": "glhd/regions",
+	"description": "Stable codes and slugs for the world's countries, subdivisions and localities",
+	"keywords": ["regions", "iso-3166", "cldr", "geonames", "laravel"],
+	"license": "MIT",
+	"type": "library",
+	"require": {
+		"php": "^8.3",
+		"ext-intl": "*"
+	},
+	"require-dev": {
+		"orchestra/testbench": "^10.0|^11.0",
+		"phpunit/phpunit": "^11.5|^12.0"
+	},
+	"autoload": {
+		"psr-4": {
+			"Glhd\\Regions\\": "php/src/"
+		}
+	},
+	"autoload-dev": {
+		"psr-4": {
+			"Glhd\\Regions\\Build\\": "build/src/",
+			"Glhd\\Regions\\Tests\\": "php/tests/"
+		}
+	},
+	"extra": {
+		"laravel": {
+			"providers": [
+				"Glhd\\Regions\\Laravel\\RegionsServiceProvider"
+			]
+		}
+	},
+	"minimum-stability": "stable",
+	"prefer-stable": true
+}
