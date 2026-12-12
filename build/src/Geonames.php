@@ -49,7 +49,7 @@ class Geonames
 	
 	/**
 	 * @param array<string, array<string, string>> $subdivisions Active subdivision rows by code
-	 * @return array<int, array{id: int, name: string, ascii: string, alternates: string[], latitude: float, longitude: float, population: int, subdivision: string, county: string}>
+	 * @return array<int, array{id: int, name: string, ascii: string, alternates: string[], latitude: float, longitude: float, population: int, subdivision: string, county: string, section: bool}>
 	 */
 	public function places(array $countries, array $subdivisions): array
 	{
@@ -108,6 +108,7 @@ class Geonames
 					'population' => (int) $population,
 					'subdivision' => $subdivision,
 					'county' => static::countySlug($county),
+					'section' => static::SECTION_FEATURE_CODE === $columns[7],
 				];
 			}
 		}

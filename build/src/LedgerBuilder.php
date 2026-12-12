@@ -122,8 +122,10 @@ class LedgerBuilder
 			$rows[$code] = [...$rows[$code], ...static::placeColumns($place), 'status' => Registry::ACTIVE];
 		}
 		
-		// The first place to claim a key keeps it forever, so the most populous goes first
-		usort($new, fn(array $a, array $b) => [$b['population'], $a['id']] <=> [$a['population'], $b['id']]);
+		// The first place to claim a key keeps it forever. Towns claim their name before sections
+		// of a city (Chicago's Chatham neighborhood after the village of Chatham), then the most
+		// populous goes first.
+		usort($new, fn(array $a, array $b) => [$a['section'], $b['population'], $a['id']] <=> [$b['section'], $a['population'], $b['id']]);
 		
 		$suffixed = [];
 		
