@@ -1,0 +1,36 @@
+name: Weekly data build
+
+on:
+  schedule:
+    - cron: '0 9 * * 1'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  pull-requests: write
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: shivammathur/setup-php@v2
+        with:
+          php: '8.5'
+          extensions: intl
+      - run: composer update --no-interaction --prefer-dist
+      - run: build/fetch-sources.sh .sources
+      - run: cp -r data /tmp/previous-data
+      - run: SUFFIXED_REPORT=/tmp/suffixed.csv php build/build.php .sources | tee /tmp/report.json
+      - run: php build/check-ledger.php /tmp/previous-data data
+      - uses: peter-evans/create-pull-request@v7
+        with:
+          branch: data/weekly
+          commit-message: Update region data
+          title: Update region data
+          body-path: /tmp/report.json
+          add-paths: |
+            data/**
+            php/resources/data/**
+            go/data/**
+            rust/data/**

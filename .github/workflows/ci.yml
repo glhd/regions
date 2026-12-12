@@ -1,0 +1,81 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+jobs:
+  php:
+    runs-on: ubuntu-latest
+    strategy:
+      matrix:
+        php: ['8.3', '8.4', '8.5']
+    steps:
+      - uses: actions/checkout@v4
+      - uses: shivammathur/setup-php@v2
+        with:
+          php: ${{ matrix.php }}
+          extensions: intl, pdo_sqlite
+      - run: composer update --no-interaction --prefer-dist
+      - run: vendor/bin/phpunit
+
+  go:
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: go
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-go@v5
+        with:
+          go-version-file: go/go.mod
+      - run: test -z "$(gofmt -l .)"
+      - run: go vet ./...
+      - run: go test ./...
+
+  rust:
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: rust
+    steps:
+      - uses: actions/checkout@v4
+      - uses: dtolnay/rust-toolchain@stable
+        with:
+          components: clippy, rustfmt
+      - run: cargo fmt --check
+      - run: cargo clippy --all-targets -- -D warnings
+      - run: cargo test --release
+
+  # Every language embeds a copy of the small data files; they must match data/
+  embedded-data:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: |
+          for dir in php/resources/data go/data rust/data; do
+            for file in regions.csv aliases.csv manifest.json; do
+              cmp "data/$file" "$dir/$file"
+            done
+          done
+
+  # Codes, slugs and geoname ids in the base branch's ledger must survive this change
+  ledger:
+    if: github.event_name == 'pull_request'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: shivammathur/setup-php@v2
+        with:
+          php: '8.5'
+          extensions: intl
+      - run: composer update --no-interaction --prefer-dist
+      - run: |
+          mkdir -p /tmp/base-data
+          for file in regions.csv localities.csv; do
+            git show "origin/${{ github.base_ref }}:data/$file" > "/tmp/base-data/$file" 2>/dev/null || true
+          done
+          php build/check-ledger.php /tmp/base-data data

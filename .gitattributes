@@ -1,0 +1,10 @@
+# Composer installs the PHP package from this repository; leave out what it doesn't use.
+# Localities ship as a release asset instead (see README).
+/.github export-ignore
+/build export-ignore
+/go export-ignore
+/rust export-ignore
+/spec export-ignore
+/php/tests export-ignore
+/data export-ignore
+/phpunit.xml export-ignore

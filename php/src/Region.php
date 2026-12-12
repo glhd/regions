@@ -14,6 +14,9 @@ class Region implements Stringable, JsonSerializable
 {
 	public const string WORLD = '001';
 	
+	/** Room for the longest locality key plus a county and geoname id suffix */
+	public const int MAX_LENGTH = 128;
+	
 	public const string PATTERN = '/^(?:001|[A-Z]{2}(?:-[A-Z0-9]{1,3}(?:\/[a-z0-9]+(?:-[a-z0-9]+)*)?)?)$/';
 	
 	protected function __construct(

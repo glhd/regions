@@ -27,7 +27,7 @@ class LedgerBuilder
 	/** Directories that embed the small data files in each language's package */
 	public const array EMBED_DIRECTORIES = ['php/resources/data', 'go/data', 'rust/data'];
 	
-	public const array EMBEDDED_FILES = ['regions.csv', 'aliases.csv'];
+	public const array EMBEDDED_FILES = ['regions.csv', 'aliases.csv', 'manifest.json'];
 	
 	/** @var array<string, mixed> What the run did, for the pull request description */
 	public array $report = [];

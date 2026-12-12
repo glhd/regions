@@ -1,0 +1,10 @@
+The code in this repository is licensed under the MIT license (see LICENSE).
+
+The region data in data/ and in each package's embedded data is derived from:
+
+- Unicode CLDR (https://cldr.unicode.org), Copyright © Unicode, Inc., used under the
+  Unicode License v3 (https://www.unicode.org/license.txt).
+- GeoNames (https://www.geonames.org), used under the Creative Commons Attribution 4.0
+  License (https://creativecommons.org/licenses/by/4.0/).
+
+Applications that show locality names from this data should credit GeoNames.

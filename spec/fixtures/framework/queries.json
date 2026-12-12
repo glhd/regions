@@ -1,0 +1,134 @@
+{
+	"description": "Query scopes in each framework layer. Rows are inserted with these region codes, then each case lists the codes a scope returns, sorted. US-PAX/sibling stands in for a subdivision whose code starts with another's.",
+	"rows": [
+		"001",
+		"US",
+		"US-PA",
+		"US-PA/philadelphia",
+		"US-PAX/sibling",
+		"US-PA/pittsburgh",
+		"US-PR",
+		"US-PR/san-juan",
+		"CA",
+		"CA-ON",
+		"CA-ON/toronto",
+		"IT-57",
+		null
+	],
+	"cases": [
+		{
+			"op": "within",
+			"args": {
+				"code": "001"
+			},
+			"expect": [
+				"001",
+				"CA",
+				"CA-ON",
+				"CA-ON/toronto",
+				"IT-57",
+				"US",
+				"US-PA",
+				"US-PA/philadelphia",
+				"US-PA/pittsburgh",
+				"US-PAX/sibling",
+				"US-PR",
+				"US-PR/san-juan"
+			]
+		},
+		{
+			"op": "within",
+			"args": {
+				"code": "US"
+			},
+			"expect": [
+				"US",
+				"US-PA",
+				"US-PA/philadelphia",
+				"US-PA/pittsburgh",
+				"US-PAX/sibling",
+				"US-PR",
+				"US-PR/san-juan"
+			]
+		},
+		{
+			"op": "within",
+			"args": {
+				"code": "US-PA"
+			},
+			"expect": [
+				"US-PA",
+				"US-PA/philadelphia",
+				"US-PA/pittsburgh"
+			]
+		},
+		{
+			"op": "within",
+			"args": {
+				"code": "US-PA/philadelphia"
+			},
+			"expect": [
+				"US-PA/philadelphia"
+			]
+		},
+		{
+			"op": "within",
+			"args": {
+				"code": "IT"
+			},
+			"expect": [
+				"IT-57"
+			]
+		},
+		{
+			"op": "within",
+			"args": {
+				"code": "GB"
+			},
+			"expect": []
+		},
+		{
+			"op": "applies_to",
+			"args": {
+				"code": "US-PA/philadelphia"
+			},
+			"expect": [
+				"001",
+				"US",
+				"US-PA",
+				"US-PA/philadelphia"
+			]
+		},
+		{
+			"op": "applies_to",
+			"args": {
+				"code": "US-PR/san-juan"
+			},
+			"expect": [
+				"001",
+				"US",
+				"US-PR",
+				"US-PR/san-juan"
+			]
+		},
+		{
+			"op": "applies_to",
+			"args": {
+				"code": "CA-QC"
+			},
+			"expect": [
+				"001",
+				"CA"
+			]
+		},
+		{
+			"op": "applies_to",
+			"args": {
+				"code": "001"
+			},
+			"expect": [
+				"001"
+			]
+		}
+	]
+}

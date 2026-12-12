@@ -61,6 +61,13 @@ A region contains itself and every region below it. The world contains everythin
 descendants with `code = X OR code LIKE pattern`. The separator in the pattern keeps `US-PA`
 from matching a sibling with a longer code.
 
+## Query scopes (framework layers)
+
+`spec/fixtures/framework/` holds cases each framework layer runs against a table of rows with
+the listed region codes. `within` returns rows in the region or below it; for the world, every
+row with a region, since NULL means the region is unknown. `applies_to` returns rows whose region
+is the given region or one of its ancestors.
+
 ### name and slug
 
 From the data row. A locality's slug is the key after `/` even without locality data.
