@@ -1,6 +1,6 @@
 # Regions API
 
-Every implementation (PHP, Go, Rust) exposes the operations below and passes every case in
+Every implementation (PHP, Go, Rust, TypeScript) exposes the operations below and passes every case in
 `spec/fixtures/`. Each language has a small runner that maps an operation name to its own
 function; a fixture naming an operation the runner doesn't map fails the run, so a missing
 operation fails CI the same way a wrong answer does.
@@ -24,23 +24,24 @@ and the world has none.
 
 ## Operations
 
-| Operation | Arguments | Result | PHP | Go | Rust |
-|---|---|---|---|---|---|
-| `slugify` | `input` | string | `Slug::make()` | `Slugify()` | `slugify()` |
-| `parse` | `code` | `{code, kind}` or null | `Region::tryFrom()` | `TryFrom()` | `Region::try_from()` |
-| `parent` | `code` | code or null | `parent()` | `Parent()` | `parent()` |
-| `ancestors` | `code` | codes, nearest first | `ancestors()` | `Ancestors()` | `ancestors()` |
-| `self_and_ancestors` | `code` | codes | `selfAndAncestorCodes()` | `SelfAndAncestorCodes()` | `self_and_ancestor_codes()` |
-| `contains` | `code`, `other` | bool | `contains()` | `Contains()` | `contains()` |
-| `country` | `code` | code or null | `country()` | `Country()` | `country()` |
-| `descendant_pattern` | `code` | LIKE pattern or null | `descendantPattern()` | `DescendantPattern()` | `descendant_pattern()` |
-| `name` | `code` | string or null | `name()` | `Name()` | `name()` |
-| `slug` | `code` | string or null | `slug()` | `Slug()` | `slug()` |
-| `resolve` | `parent` (code or null), `input` | codes, sorted | `Registry::lookup()` | `Registry.Lookup()` | `Registry::lookup()` |
-| `normalize` | `country`, `administrative_area`, `locality`, `latitude`, `longitude` | `{region, reason}` | `Normalizer::normalize()` | `Normalize()` | `normalize()` |
+| Operation | Arguments | Result | PHP | Go | Rust | TypeScript |
+|---|---|---|---|---|---|---|
+| `slugify` | `input` | string | `Slug::make()` | `Slugify()` | `slugify()` | `slugify()` |
+| `parse` | `code` | `{code, kind}` or null | `Region::tryFrom()` | `TryFrom()` | `Region::try_from()` | `Region.tryFrom()` |
+| `parent` | `code` | code or null | `parent()` | `Parent()` | `parent()` | `parent()` |
+| `ancestors` | `code` | codes, nearest first | `ancestors()` | `Ancestors()` | `ancestors()` | `ancestors()` |
+| `self_and_ancestors` | `code` | codes | `selfAndAncestorCodes()` | `SelfAndAncestorCodes()` | `self_and_ancestor_codes()` | `selfAndAncestorCodes()` |
+| `contains` | `code`, `other` | bool | `contains()` | `Contains()` | `contains()` | `contains()` |
+| `country` | `code` | code or null | `country()` | `Country()` | `country()` | `country()` |
+| `descendant_pattern` | `code` | LIKE pattern or null | `descendantPattern()` | `DescendantPattern()` | `descendant_pattern()` | `descendantPattern()` |
+| `name` | `code` | string or null | `name()` | `Name()` | `name()` | `name()` |
+| `slug` | `code` | string or null | `slug()` | `Slug()` | `slug()` | `slug()` |
+| `resolve` | `parent` (code or null), `input` | codes, sorted | `Registry::lookup()` | `Registry.Lookup()` | `Registry::lookup()` | `Registry.lookup()` |
+| `normalize` | `country`, `administrative_area`, `locality`, `latitude`, `longitude` | `{region, reason}` | `Normalizer::normalize()` | `Normalize()` | `normalize()` | `Normalizer.normalize()` |
 
 Each language also reproduces the digests in `data/manifest.json` for the data it loaded
-(`Registry::digest()` / `Registry.Digest()` / `Registry::digest()`).
+(`Registry::digest()` / `Registry.Digest()` / `Registry::digest()` / `registry.digest()`, which
+returns a promise because the browser's SHA-256 is asynchronous).
 
 ### parse
 

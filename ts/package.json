@@ -1,0 +1,35 @@
+{
+	"name": "@glhd/regions",
+	"version": "0.1.0",
+	"description": "Stable codes and slugs for the world's countries, subdivisions and localities",
+	"license": "MIT",
+	"repository": {
+		"type": "git",
+		"url": "git+https://github.com/glhd/regions.git",
+		"directory": "ts"
+	},
+	"type": "module",
+	"sideEffects": false,
+	"exports": {
+		".": {
+			"types": "./dist/index.d.ts",
+			"default": "./dist/index.js"
+		}
+	},
+	"files": [
+		"dist"
+	],
+	"engines": {
+		"node": ">=22.18"
+	},
+	"scripts": {
+		"embed": "node scripts/embed-data.mjs",
+		"build": "npm run embed && tsc -p tsconfig.json",
+		"typecheck": "npm run embed && tsc -p tsconfig.json --noEmit && tsc -p tsconfig.test.json",
+		"test": "npm run embed && node --test"
+	},
+	"devDependencies": {
+		"@types/node": "^26.6.12",
+		"typescript": "^7.0.2"
+	}
+}

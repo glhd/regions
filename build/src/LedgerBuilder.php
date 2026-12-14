@@ -25,7 +25,7 @@ class LedgerBuilder
 	public const array NOT_COUNTRIES = ['EU', 'EZ', 'UN', 'QO', 'XA', 'XB', 'ZZ'];
 	
 	/** Directories that embed the small data files in each language's package */
-	public const array EMBED_DIRECTORIES = ['php/resources/data', 'go/data', 'rust/data'];
+	public const array EMBED_DIRECTORIES = ['php/resources/data', 'go/data', 'rust/data', 'ts/data'];
 	
 	public const array EMBEDDED_FILES = ['regions.csv', 'aliases.csv', 'manifest.json'];
 	

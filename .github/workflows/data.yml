@@ -34,3 +34,4 @@ jobs:
             php/resources/data/**
             go/data/**
             rust/data/**
+            ts/data/**
