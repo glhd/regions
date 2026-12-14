@@ -93,7 +93,7 @@ class Normalizer
 			}
 		}
 		
-		if (! $this->registry->hasLocalities($subdivision->country()->code)) {
+		if (! $this->registry->hasLocalities($subdivision->code)) {
 			return new NormalizedRegion($subdivision, FallbackReason::LocalitiesUnavailable);
 		}
 		

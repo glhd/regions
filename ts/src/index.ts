@@ -11,9 +11,7 @@ export {
 	type Row,
 } from './registry.ts'
 export {
-	distanceKm,
 	FallbackReason,
-	localityKeys,
 	normalize,
 	Normalizer,
 	type AddressInput,

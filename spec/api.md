@@ -9,6 +9,12 @@ Fixtures run with the embedded data plus `data/localities.csv` and `data/localit
 loaded. Because the ledger never changes or reuses an issued code, fixtures that name real
 places stay valid as the data grows.
 
+TypeScript doesn't load locality data yet, so its `normalize` stops at the subdivision with
+`localities_unavailable` in the US and Canada. Its runner applies this spec's rules for missing
+locality data to each fixture's expectation: `normalize` stops at step 5, a locality's name is
+null, and a well-formed locality under a known subdivision parses. Its `normalize` returns a
+promise, so locality data can later load one subdivision at a time.
+
 ## Codes
 
 | Kind | Example | Pattern |
@@ -40,8 +46,9 @@ and the world has none.
 | `normalize` | `country`, `administrative_area`, `locality`, `latitude`, `longitude` | `{region, reason}` | `Normalizer::normalize()` | `Normalize()` | `normalize()` | `Normalizer.normalize()` |
 
 Each language also reproduces the digests in `data/manifest.json` for the data it loaded
-(`Registry::digest()` / `Registry.Digest()` / `Registry::digest()` / `registry.digest()`, which
-returns a promise because the browser's SHA-256 is asynchronous).
+(`Registry::digest()` / `Registry.Digest()` / `Registry::digest()`). TypeScript reproduces the
+`regions` digest only, with `registry.digest()`, which returns a promise because the browser's
+SHA-256 is asynchronous.
 
 ### parse
 
@@ -109,7 +116,9 @@ the text; the text with parenthesized parts and digits removed; the first parent
 4. If it resolved to a **subdivision** (a territory typed as a country, such as `PR`), keep it.
    A non-empty administrative area that doesn't resolve to that same subdivision, under its
    country or at the top level, becomes the *hint* (often a municipality).
-5. If no locality data is loaded for the subdivision's country → `{subdivision, localities_unavailable}`.
+5. If no locality data is loaded for the subdivision → `{subdivision, localities_unavailable}`.
+   The check is per subdivision so an implementation can load localities one subdivision at a
+   time; a subdivision that isn't loaded yet never reports `locality_not_found`.
 6. Empty locality and no hint → `{subdivision, locality_missing}`.
 7. Match the locality, then, if it wasn't found, the hint. Not found → `{subdivision,
    locality_not_found}`; several candidates that picking can't settle → `{subdivision,

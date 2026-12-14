@@ -75,7 +75,7 @@ pub struct Registry {
     alias_keys: KeyIndex,
     locality_keys: KeyIndex,
     locality_alias_keys: KeyIndex,
-    locality_countries: HashSet<String>,
+    locality_regions: HashSet<String>,
 }
 
 fn default_slot() -> &'static RwLock<Option<Arc<Registry>>> {
@@ -183,8 +183,9 @@ impl Registry {
         for values in read_csv(File::open(localities)?)? {
             let row = to_row(values);
             if row.status == STATUS_ACTIVE {
-                self.locality_countries.insert(row.code[..2].to_string());
                 let subdivision = parent_code(&row.code).unwrap_or_default();
+                self.locality_regions.insert(row.code[..2].to_string());
+                self.locality_regions.insert(subdivision.to_string());
                 self.locality_keys
                     .add(subdivision, slugify(&row.name), &row.code);
             }
@@ -207,9 +208,9 @@ impl Registry {
         self.regions.get(code).or_else(|| self.localities.get(code))
     }
 
-    /// Whether locality data is loaded for a country.
-    pub fn has_localities(&self, country: &str) -> bool {
-        self.locality_countries.contains(country)
+    /// Whether locality data is loaded for a country or a subdivision.
+    pub fn has_localities(&self, code: &str) -> bool {
+        self.locality_regions.contains(code)
     }
 
     /// Codes a piece of text names directly under a parent (None for the top level):

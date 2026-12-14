@@ -69,21 +69,15 @@ function toAlias(values: Record<string, string>): Alias {
 }
 
 /**
- * Region data loaded from the ledger. Countries, subdivisions and their aliases are
- * embedded; localities are about 25 MB, so the caller supplies them as CSV text, such as
- * a fetched release asset, and they load only on request.
+ * Countries, subdivisions and their aliases, loaded from the embedded ledger. The TypeScript
+ * package doesn't load localities yet (see localities.ts).
  */
 export class Registry {
 	regions = new Map<string, Row>()
-	localities = new Map<string, Row>()
 	aliases: Alias[] = []
-	localityAliases: Alias[] = []
 
 	protected regionKeys = new KeyIndex()
 	protected aliasKeys = new KeyIndex()
-	protected localityKeys = new KeyIndex()
-	protected localityAliasKeys = new KeyIndex()
-	protected localityCountries = new Set<string>()
 
 	/** A registry with the embedded countries, subdivisions and aliases. */
 	static embedded(): Registry {
@@ -112,34 +106,9 @@ export class Registry {
 		return this
 	}
 
-	/** Reads localities.csv and, when given, locality-aliases.csv text. */
-	loadLocalities(localities: string, aliases?: string): this {
-		for (const values of readCsv(localities)) {
-			const row = toRow(values)
-			this.localities.set(row.code, row)
-			if (row.status !== StatusActive) {
-				continue
-			}
-			this.localityCountries.add(row.code.slice(0, 2))
-			this.localityKeys.add(row.code.slice(0, row.code.indexOf('/')), slugify(row.name), row.code)
-		}
-
-		for (const values of aliases === undefined ? [] : readCsv(aliases)) {
-			const alias = toAlias(values)
-			this.localityAliases.push(alias)
-			this.localityAliasKeys.add(alias.parent_code, alias.alias, alias.code)
-		}
-		return this
-	}
-
-	/** The ledger row for a code. */
+	/** The ledger row for a world, country or subdivision code. */
 	row(code: string): Row | null {
-		return this.regions.get(code) ?? this.localities.get(code) ?? null
-	}
-
-	/** Whether locality data is loaded for a country. */
-	hasLocalities(country: string): boolean {
-		return this.localityCountries.has(country)
+		return this.regions.get(code) ?? null
 	}
 
 	/**
@@ -152,25 +121,16 @@ export class Registry {
 		return codes.length > 0 ? codes : this.aliasKeys.codes(parent ?? '', key)
 	}
 
-	/** Localities in a subdivision whose name, or alias, has the key. */
-	lookupLocality(subdivision: string, key: string, aliases: boolean): string[] {
-		return (aliases ? this.localityAliasKeys : this.localityKeys).codes(subdivision, key)
-	}
-
 	/**
-	 * The canonical hash of the loaded "regions" or "localities" set. Async because the
-	 * browser's SHA-256 (Web Crypto) is.
+	 * The canonical hash of the loaded regions and aliases (the manifest's "regions" digest).
+	 * Async because the browser's SHA-256 (Web Crypto) is.
 	 */
-	async digest(set: 'regions' | 'localities'): Promise<string> {
-		const [rows, aliases, prefix] = set === 'localities'
-			? [this.localities, this.localityAliases, 'L']
-			: [this.regions, this.aliases, 'R']
-
-		const rowLines = [...rows.keys()].sort(compare).map(code => {
-			const row = rows.get(code) as Row
-			return `${prefix}\t${row.code}\t${row.kind}\t${row.name}\t${row.slug}\t${row.geoname_id}\t${row.status}\n`
+	async digest(): Promise<string> {
+		const rowLines = [...this.regions.keys()].sort(compare).map(code => {
+			const row = this.regions.get(code) as Row
+			return `R\t${row.code}\t${row.kind}\t${row.name}\t${row.slug}\t${row.geoname_id}\t${row.status}\n`
 		})
-		const aliasLines = aliases
+		const aliasLines = this.aliases
 			.map(alias => `A\t${alias.parent_code}\t${alias.alias}\t${alias.code}\n`)
 			.sort(compare)
 
