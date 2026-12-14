@@ -14,6 +14,7 @@ use Glhd\Regions\Registry;
 use Illuminate\Database\Eloquent\Model;
 use Illuminate\Database\Schema\Blueprint;
 use Illuminate\Foundation\Testing\RefreshDatabase;
+use Illuminate\Http\Request;
 use Illuminate\Routing\Middleware\SubstituteBindings;
 use Illuminate\Support\Facades\DB;
 use Illuminate\Support\Facades\Route;
@@ -144,6 +145,25 @@ class LaravelTest extends TestCase
 		$this->get('regions/us-pa')->assertOk()->assertSeeText('US-PA');
 		$this->get('regions/us-pa/Philadelphia')->assertOk()->assertSeeText('US-PA/philadelphia');
 		$this->get('regions/us-zz')->assertNotFound();
+	}
+	
+	public function test_request_region_reads_a_code_or_builds_one_from_address_parts(): void
+	{
+		$region = fn(array $input, ...$keys) => Request::create('/', 'POST', $input)->region(...$keys)?->code;
+		
+		$this->assertSame('US-PA/philadelphia', $region(['region' => 'us-pa/Philadelphia']));
+		$this->assertSame('US-PA/philadelphia', $region(['country' => 'us', 'administrative_area' => 'Pennsylvania', 'locality' => 'Philadelphia']));
+		$this->assertSame('US-PR', $region(['country' => 'PR']));
+		$this->assertSame('CA-NL', $region(['country' => 'CA', 'administrative_area' => 'NF']));
+		
+		// A filled code wins over the parts, even when it isn't a region
+		$this->assertSame('US-PA', $region(['region' => 'US-PA', 'country' => 'CA']));
+		$this->assertNull($region(['region' => 'US-ZZ', 'country' => 'US']));
+		
+		$this->assertSame('US-NY', $region(['mailing' => ['state' => 'NY', 'country' => 'US']], null, 'mailing.country', 'mailing.state'));
+		$this->assertSame('US', $region(['region' => 'CA', 'country' => 'US'], region: null, administrative_area: null));
+		$this->assertNull($region(['region' => ['US'], 'country' => '']));
+		$this->assertNull($region([]));
 	}
 }
 

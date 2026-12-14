@@ -3,9 +3,11 @@
 namespace Glhd\Regions\Laravel;
 
 use Glhd\Regions\Laravel\Console\SyncRegionsCommand;
+use Glhd\Regions\Normalizer;
 use Glhd\Regions\Region;
 use Illuminate\Database\Schema\Blueprint;
 use Illuminate\Database\Schema\ColumnDefinition;
+use Illuminate\Http\Request;
 use Illuminate\Support\Facades\Route;
 use Illuminate\Support\ServiceProvider;
 
@@ -25,6 +27,37 @@ class RegionsServiceProvider extends ServiceProvider
 			/** @var Blueprint $this */
 			return RegionsServiceProvider::binary($this->string($column, Region::MAX_LENGTH), $this->connection->getDriverName());
 		});
+		
+		Request::macro('region', function(
+			?string $region = 'region',
+			?string $country = 'country',
+			?string $administrative_area = 'administrative_area',
+			?string $locality = 'locality',
+		): ?Region {
+			/** @var Request $this */
+			return RegionsServiceProvider::requestRegion($this, $region, $country, $administrative_area, $locality);
+		});
+	}
+	
+	/**
+	 * The region named by request input, from a full code in the `$region` field or else from
+	 * the address parts. Each argument is an input key; pass null to ignore that field.
+	 */
+	public static function requestRegion(
+		Request $request,
+		?string $region = 'region',
+		?string $country = 'country',
+		?string $administrative_area = 'administrative_area',
+		?string $locality = 'locality',
+	): ?Region {
+		$input = fn(?string $key) => null !== $key && is_string($value = $request->input($key)) ? trim($value) : '';
+		
+		// A filled code field is the whole answer, so an invalid code never falls back to the parts
+		if ('' !== ($code = $input($region))) {
+			return static::routeRegion($code);
+		}
+		
+		return (new Normalizer())->normalize($input($country), $input($administrative_area), $input($locality))->region;
 	}
 	
 	/** Bind a route parameter to a region by its code, ignoring case outside the locality key */

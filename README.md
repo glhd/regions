@@ -61,6 +61,10 @@ class Listing extends Model
 
 Listing::withinRegion('US-PA')->get();          // Pennsylvania and every place in it
 Requirement::query()->appliesToRegion('US-PA/philadelphia')->get(); // rules for Philadelphia, PA, US or the world
+
+// A code from the `region` field, or else the normalized `country`, `administrative_area` and `locality` fields
+$request->region();
+$request->region(null, 'mailing.country', 'mailing.state', 'mailing.city');
 ```
 
 ## TypeScript
