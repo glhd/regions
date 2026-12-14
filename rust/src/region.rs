@@ -146,6 +146,15 @@ impl Region {
         }
     }
 
+    /// The known regions directly below this one, sorted by code.
+    pub fn children(&self) -> Vec<Region> {
+        default_registry()
+            .child_codes(&self.code)
+            .iter()
+            .map(|code| Region::unchecked(code))
+            .collect()
+    }
+
     pub fn name(&self) -> Option<String> {
         default_registry()
             .row(&self.code)

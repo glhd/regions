@@ -231,6 +231,33 @@ func (r *Registry) Row(code string) (Row, bool) {
 	return row, ok
 }
 
+// ChildCodes returns the codes of the active regions directly below a code, sorted: countries
+// under the world, subdivisions under a country, and loaded localities under a subdivision.
+func (r *Registry) ChildCodes(code string) []string {
+	rows, prefix := r.Regions, code+"-"
+	switch KindOf(code) {
+	case KindWorld:
+		prefix = ""
+	case KindSubdivision:
+		rows, prefix = r.Localities, code+"/"
+	case KindLocality:
+		return []string{}
+	}
+
+	codes := []string{}
+	for child, row := range rows {
+		isChild := strings.HasPrefix(child, prefix)
+		if prefix == "" {
+			isChild = row.Kind == string(KindCountry)
+		}
+		if isChild && row.Status == StatusActive {
+			codes = append(codes, child)
+		}
+	}
+	sort.Strings(codes)
+	return codes
+}
+
 // HasLocalities reports whether locality data is loaded for a country or a subdivision.
 func (r *Registry) HasLocalities(code string) bool {
 	return r.localityRegions[code]

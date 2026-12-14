@@ -208,6 +208,28 @@ impl Registry {
         self.regions.get(code).or_else(|| self.localities.get(code))
     }
 
+    /// The codes of the active regions directly below a code, sorted: countries under the
+    /// world, subdivisions under a country, and loaded localities under a subdivision.
+    pub fn child_codes(&self, code: &str) -> Vec<String> {
+        let (rows, prefix) = match Kind::of(code) {
+            Kind::World => (&self.regions, None),
+            Kind::Country => (&self.regions, Some(format!("{code}-"))),
+            Kind::Subdivision => (&self.localities, Some(format!("{code}/"))),
+            Kind::Locality => return Vec::new(),
+        };
+        let mut codes: Vec<String> = rows
+            .values()
+            .filter(|row| row.status == STATUS_ACTIVE)
+            .filter(|row| match &prefix {
+                Some(prefix) => row.code.starts_with(prefix.as_str()),
+                None => row.kind == Kind::Country.as_str(),
+            })
+            .map(|row| row.code.clone())
+            .collect();
+        codes.sort();
+        codes
+    }
+
     /// Whether locality data is loaded for a country or a subdivision.
     pub fn has_localities(&self, code: &str) -> bool {
         self.locality_regions.contains(code)

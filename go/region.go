@@ -143,6 +143,15 @@ func (r Region) Country() (Region, bool) {
 	return Region{r.Code[:2]}, true
 }
 
+// Children returns the known regions directly below this one, sorted by code.
+func (r Region) Children() []Region {
+	children := []Region{}
+	for _, code := range Default().ChildCodes(r.Code) {
+		children = append(children, Region{code})
+	}
+	return children
+}
+
 // Name returns the region's display name from the loaded data.
 func (r Region) Name() (string, bool) {
 	row, ok := Default().Row(r.Code)

@@ -42,6 +42,8 @@ and the world has none.
 | `descendant_pattern` | `code` | LIKE pattern or null | `descendantPattern()` | `DescendantPattern()` | `descendant_pattern()` | `descendantPattern()` |
 | `name` | `code` | string or null | `name()` | `Name()` | `name()` | `name()` |
 | `slug` | `code` | string or null | `slug()` | `Slug()` | `slug()` | `slug()` |
+| `children` | `code` | codes, sorted | `children()` | `Children()` | `children()` | `children()` |
+| `has_child` | `code`, `other` | bool | `children()->contains()` | `slices.Contains(Children(), …)` | `children().contains(…)` | `children().some(…)` |
 | `resolve` | `parent` (code or null), `input` | codes, sorted | `Registry::lookup()` | `Registry.Lookup()` | `Registry::lookup()` | `Registry.lookup()` |
 | `normalize` | `country`, `administrative_area`, `locality`, `latitude`, `longitude` | `{region, reason}` | `Normalizer::normalize()` | `Normalize()` | `normalize()` | `Normalizer.normalize()` |
 
@@ -62,6 +64,17 @@ Valid when the code matches its pattern and:
 ### contains
 
 A region contains itself and every region below it. The world contains everything.
+
+### children
+
+The active regions directly below a code, sorted by code: every country under the world, a
+country's first-level subdivisions, and a subdivision's localities when locality data for its
+country is loaded (none otherwise). A locality has none. Deprecated rows never appear, though
+they still parse. `has_child` is whether `other` is among them, so fixtures can check lists that
+grow with the data.
+
+PHP returns an `Enumerable`: a `Collection` for the world and countries, and a `LazyCollection`
+for a subdivision's localities.
 
 ### descendant_pattern
 

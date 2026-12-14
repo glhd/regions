@@ -78,6 +78,8 @@ class ConformanceTest extends TestCase
 			'descendant_pattern' => $region()->descendantPattern(),
 			'name' => $region()->name(),
 			'slug' => $region()->slug(),
+			'children' => $region()->children()->map(fn(Region $child) => $child->code)->values()->all(),
+			'has_child' => $region()->children()->contains(fn(Region $child) => $child->is($args['other'])),
 			'resolve' => static::registry()->lookup($args['parent'], $args['input']),
 			'normalize' => $this->normalize($args),
 			default => $this->fail("The PHP runner has no mapping for the '{$op}' operation."),

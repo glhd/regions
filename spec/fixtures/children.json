@@ -1,0 +1,19 @@
+{
+	"description": "The known regions directly below a region, active only, in code order. Lists that grow with the data are checked by membership",
+	"cases": [
+		{"op": "children", "args": {"code": "CA"}, "expect": ["CA-AB", "CA-BC", "CA-MB", "CA-NB", "CA-NL", "CA-NS", "CA-NT", "CA-NU", "CA-ON", "CA-PE", "CA-QC", "CA-SK", "CA-YT"]},
+		{"op": "children", "args": {"code": "US"}, "expect": ["US-AK", "US-AL", "US-AR", "US-AS", "US-AZ", "US-CA", "US-CO", "US-CT", "US-DC", "US-DE", "US-FL", "US-GA", "US-GU", "US-HI", "US-IA", "US-ID", "US-IL", "US-IN", "US-KS", "US-KY", "US-LA", "US-MA", "US-MD", "US-ME", "US-MI", "US-MN", "US-MO", "US-MP", "US-MS", "US-MT", "US-NC", "US-ND", "US-NE", "US-NH", "US-NJ", "US-NM", "US-NV", "US-NY", "US-OH", "US-OK", "US-OR", "US-PA", "US-PR", "US-RI", "US-SC", "US-SD", "US-TN", "US-TX", "US-UM", "US-UT", "US-VA", "US-VI", "US-VT", "US-WA", "US-WI", "US-WV", "US-WY"]},
+		{"op": "children", "args": {"code": "US-PA/philadelphia"}, "expect": []},
+		{"op": "has_child", "args": {"code": "001", "other": "US"}, "expect": true},
+		{"op": "has_child", "args": {"code": "001", "other": "PW"}, "expect": true},
+		{"op": "has_child", "args": {"code": "001", "other": "US-PR"}, "expect": false},
+		{"op": "has_child", "args": {"code": "001", "other": "001"}, "expect": false},
+		{"op": "has_child", "args": {"code": "US", "other": "US-PR"}, "expect": true},
+		{"op": "has_child", "args": {"code": "US", "other": "CA-ON"}, "expect": false},
+		{"op": "has_child", "args": {"code": "US", "other": "US-PA/philadelphia"}, "expect": false},
+		{"op": "has_child", "args": {"code": "US-PA", "other": "US-PA/philadelphia"}, "expect": true},
+		{"op": "has_child", "args": {"code": "US-PA", "other": "US-PA"}, "expect": false},
+		{"op": "has_child", "args": {"code": "US-PA", "other": "US-NJ/camden"}, "expect": false},
+		{"op": "has_child", "args": {"code": "US-PA", "other": "US-PA/pittsburgh"}, "expect": true}
+	]
+}

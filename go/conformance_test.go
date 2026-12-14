@@ -5,6 +5,7 @@ import (
 	"os"
 	"path/filepath"
 	"reflect"
+	"slices"
 	"sync"
 	"testing"
 )
@@ -130,6 +131,14 @@ func perform(r *Registry, op string, args map[string]any) (any, bool) {
 		return optional(region.Name()), true
 	case "slug":
 		return optional(region.Slug()), true
+	case "children":
+		codes := []string{}
+		for _, child := range region.Children() {
+			codes = append(codes, child.Code)
+		}
+		return codes, true
+	case "has_child":
+		return slices.ContainsFunc(region.Children(), func(child Region) bool { return child.Code == text("other") }), true
 	case "resolve":
 		codes := r.Lookup(text("parent"), text("input"))
 		if codes == nil {

@@ -56,6 +56,11 @@ fn perform(registry: &Registry, op: &str, args: &Value) -> Option<Value> {
         "contains" => json!(region().contains(&text("other"))),
         "country" => json!(region().country().map(|country| country.code)),
         "descendant_pattern" => json!(region().descendant_pattern()),
+        "children" => codes(region().children()),
+        "has_child" => json!(region()
+            .children()
+            .iter()
+            .any(|child| child.code == text("other"))),
         "name" => json!(region().name()),
         "slug" => json!(region().slug()),
         "resolve" => {
