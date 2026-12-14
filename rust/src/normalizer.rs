@@ -214,7 +214,7 @@ impl Registry {
             region
         };
 
-        if !self.has_localities(&subdivision[..2]) {
+        if !self.has_localities(&subdivision) {
             return Normalized::new(
                 Some(&subdivision),
                 Some(FallbackReason::LocalitiesUnavailable),

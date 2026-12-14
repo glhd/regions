@@ -68,7 +68,7 @@ type Registry struct {
 	aliasKeys         keyIndex
 	localityKeys      keyIndex
 	localityAliasKeys keyIndex
-	localityCountries map[string]bool
+	localityRegions   map[string]bool
 }
 
 var (
@@ -106,7 +106,7 @@ func NewRegistry() *Registry {
 		aliasKeys:         keyIndex{},
 		localityKeys:      keyIndex{},
 		localityAliasKeys: keyIndex{},
-		localityCountries: map[string]bool{},
+		localityRegions:   map[string]bool{},
 	}
 }
 
@@ -196,8 +196,10 @@ func (r *Registry) LoadLocalities(localitiesPath, aliasesPath string) error {
 		if row.Status != StatusActive {
 			continue
 		}
-		r.localityCountries[row.Code[:2]] = true
-		r.localityKeys.add(row.Code[:strings.Index(row.Code, "/")], Slugify(row.Name), row.Code)
+		subdivision := row.Code[:strings.Index(row.Code, "/")]
+		r.localityRegions[row.Code[:2]] = true
+		r.localityRegions[subdivision] = true
+		r.localityKeys.add(subdivision, Slugify(row.Name), row.Code)
 	}
 
 	if aliasesPath == "" {
@@ -229,9 +231,9 @@ func (r *Registry) Row(code string) (Row, bool) {
 	return row, ok
 }
 
-// HasLocalities reports whether locality data is loaded for a country.
-func (r *Registry) HasLocalities(country string) bool {
-	return r.localityCountries[country]
+// HasLocalities reports whether locality data is loaded for a country or a subdivision.
+func (r *Registry) HasLocalities(code string) bool {
+	return r.localityRegions[code]
 }
 
 // Lookup returns the codes a piece of text names directly under a parent ("" for the

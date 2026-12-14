@@ -75,10 +75,8 @@ export class Region {
 			return registry.row(code) === null ? null : new Region(code)
 		}
 
-		// Without locality data loaded, a well-formed locality under a known subdivision is accepted
-		const known = registry.row(parentCode(code) as string) !== null
-			&& (!registry.hasLocalities(code.slice(0, 2)) || registry.row(code) !== null)
-		return known ? new Region(code) : null
+		// No locality data is loaded, so a well-formed locality under a known subdivision is accepted
+		return registry.row(parentCode(code) as string) === null ? null : new Region(code)
 	}
 
 	static world(): Region {

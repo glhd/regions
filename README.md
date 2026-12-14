@@ -69,30 +69,19 @@ The package has no runtime dependencies and no Node built-ins, so it runs as-is 
 Countries, subdivisions and aliases are embedded (about 250 KB before compression).
 
 ```ts
-import { normalize, Region, Registry, setDefaultRegistry } from '@glhd/regions'
+import { normalize, Region } from '@glhd/regions'
 
 Region.from('US-PA/philadelphia').parent()?.code  // 'US-PA'
 
-normalize({ country: 'US', administrativeArea: 'Georgia' }).region?.code // 'US-GA'
+await normalize({ country: 'PR', administrativeArea: 'SAN JUAN', locality: 'San Juan' })
+// { region: US-PR, reason: 'localities_unavailable' }
 ```
 
-Localities aren't embedded. Without them, the normalizer stops at the subdivision with
+**TypeScript doesn't resolve localities yet.** `normalize` stops at the subdivision with
 `localities_unavailable`, and any well-formed locality code under a known subdivision parses.
-To resolve localities, pass the CSV text in. `loadLocalities()` adds to what's already loaded,
-so it can be called again with more rows, such as one file per subdivision:
-
-```ts
-const registry = Registry.embedded().loadLocalities(
-	await (await fetch('/regions/localities.csv')).text(),
-	await (await fetch('/regions/locality-aliases.csv')).text(),
-)
-setDefaultRegistry(registry)
-```
-
-The full locality files are about 23 MB, which is too much for most pages. Where the package
-gets them on a server (Node, Bun, Workers) or a database isn't decided yet; nothing in `ts/`
-depends on that choice. The TypeScript package has no framework layer, so the query-scope
-fixtures in `spec/fixtures/framework/` don't apply to it.
+`normalize` is async so that locality data can later load one subdivision at a time without an
+API change. The package has no framework layer, so the query-scope fixtures in
+`spec/fixtures/framework/` don't apply to it.
 
 ## How the languages stay in step
 

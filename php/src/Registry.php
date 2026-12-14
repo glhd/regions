@@ -40,8 +40,8 @@ class Registry
 	/** @var array<string, array<string, array<string, true>>> subdivision => key => codes */
 	protected array $locality_alias_keys = [];
 	
-	/** @var array<string, true> */
-	protected array $locality_countries = [];
+	/** @var array<string, true> Countries and subdivisions with locality data */
+	protected array $locality_regions = [];
 	
 	public static function instance(): static
 	{
@@ -121,7 +121,8 @@ class Registry
 			}
 			
 			$subdivision = Region::parentCode($row['code']);
-			$this->locality_countries[substr($row['code'], 0, 2)] = true;
+			$this->locality_regions[substr($row['code'], 0, 2)] = true;
+			$this->locality_regions[$subdivision] = true;
 			$this->addKey($this->locality_keys, $subdivision, Slug::make($row['name']), $row['code']);
 		}
 		
@@ -141,9 +142,10 @@ class Registry
 		return $this->regions[$code] ?? $this->localities[$code] ?? null;
 	}
 	
-	public function hasLocalities(string $country): bool
+	/** Whether locality data is loaded for a country or a subdivision */
+	public function hasLocalities(string $code): bool
 	{
-		return isset($this->locality_countries[$country]);
+		return isset($this->locality_regions[$code]);
 	}
 	
 	/**

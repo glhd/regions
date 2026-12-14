@@ -97,7 +97,7 @@ func (r *Registry) Normalize(input Input) Normalized {
 		}
 	}
 
-	if !r.HasLocalities(subdivision[:2]) {
+	if !r.HasLocalities(subdivision) {
 		return Normalized{subdivision, LocalitiesUnavailable}
 	}
 	if locality == "" && hint == "" {
