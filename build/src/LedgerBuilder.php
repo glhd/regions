@@ -29,6 +29,12 @@ class LedgerBuilder
 	
 	public const array EMBEDDED_FILES = ['regions.csv', 'aliases.csv', 'manifest.json'];
 	
+	/** Same-named places in a subdivision this close together are one place GeoNames lists twice */
+	public const float TWIN_DISTANCE_KM = 5.0;
+	
+	/** Places within this factor of the largest population are too close to call by population alone */
+	public const float PEER_POPULATION_RATIO = 1.5;
+	
 	/** @var array<string, mixed> What the run did, for the pull request description */
 	public array $report = [];
 	
@@ -48,8 +54,9 @@ class LedgerBuilder
 		$aliases = $this->regionAliases($cldr, $regions);
 		
 		$subdivisions = array_filter($regions, fn(array $row) => Kind::Subdivision->value === $row['kind'] && Registry::ACTIVE === $row['status']);
-		$places = $geonames->places(static::LOCALITY_COUNTRIES, $subdivisions);
-		$localities = $this->mergeLocalities(static::readRows("{$data}/localities.csv"), $places);
+		$previous = static::readRows("{$data}/localities.csv");
+		$places = $this->withoutTwins($geonames->places(static::LOCALITY_COUNTRIES, $subdivisions), $previous);
+		$localities = $this->mergeLocalities($previous, $places);
 		$locality_aliases = $this->localityAliases($places, $localities);
 		
 		$this->report['geonames_skipped'] = $geonames->skipped;
@@ -122,15 +129,20 @@ class LedgerBuilder
 			$rows[$code] = [...$rows[$code], ...static::placeColumns($place), 'status' => Registry::ACTIVE];
 		}
 		
-		// The first place to claim a key keeps it forever. Towns claim their name before sections
-		// of a city (Chicago's Chatham neighborhood after the village of Chatham), then the most
-		// populous goes first.
-		usort($new, fn(array $a, array $b) => [$a['section'], $b['population'], $a['id']] <=> [$b['section'], $a['population'], $b['id']]);
+		// The first place to claim a key keeps it forever, so each name's claimant goes first. The
+		// rest follow towns before sections, then the most populous.
+		$claimants = [];
+		
+		foreach (static::groupByName($new) as $group) {
+			$claimants[static::claimant($group)['id']] = true;
+		}
+		
+		usort($new, fn(array $a, array $b) => [! isset($claimants[$a['id']]), $a['section'], $b['population'], $a['id']] <=> [! isset($claimants[$b['id']]), $b['section'], $a['population'], $b['id']]);
 		
 		$suffixed = [];
 		
 		foreach ($new as $place) {
-			$base = Slug::make($place['name']) ?: Slug::make($place['ascii']) ?: (string) $place['id'];
+			$base = static::baseKey($place);
 			$keys = array_unique(array_filter([$base, $place['county'] ? "{$base}-{$place['county']}" : null, "{$base}-{$place['id']}"]));
 			
 			foreach ($keys as $key) {
@@ -172,6 +184,90 @@ class LedgerBuilder
 		$this->report['suffixed'] = $suffixed;
 		
 		return $rows;
+	}
+	
+	/**
+	 * GeoNames often lists one place twice, such as a township's town and the township itself, or a
+	 * city section and a village of the same name on the same spot. Keep one of each pair: one
+	 * already in the ledger, otherwise the most populous, carrying its twins' names and evidence.
+	 */
+	public function withoutTwins(array $places, array $previous): array
+	{
+		$issued = array_flip(array_column($previous, 'geoname_id'));
+		$kept = [];
+		$merged = 0;
+		
+		foreach (static::groupByName($places) as $group) {
+			$clusters = [];
+			
+			foreach ($group as $place) {
+				$near = array_keys(array_filter($clusters, fn(array $cluster) => [] !== array_filter($cluster, fn(array $other) => Geonames::distance($place['latitude'], $place['longitude'], $other['latitude'], $other['longitude']) <= static::TWIN_DISTANCE_KM)));
+				$clusters[] = [$place, ...array_merge(...array_map(fn(int $index) => $clusters[$index], $near))];
+				$clusters = array_values(array_diff_key($clusters, array_flip($near)));
+			}
+			
+			foreach ($clusters as $cluster) {
+				$previously_issued = array_filter($cluster, fn(array $place) => isset($issued[(string) $place['id']]));
+				
+				if ([] !== $previously_issued || 1 === count($cluster)) {
+					array_push($kept, ...($previously_issued ?: $cluster));
+					$merged += count($cluster) - count($previously_issued ?: $cluster);
+					continue;
+				}
+				
+				usort($cluster, fn(array $a, array $b) => [$b['population'], $a['section'], $b['postal_codes'], count($b['alternates']), $a['id']] <=> [$a['population'], $b['section'], $a['postal_codes'], count($a['alternates']), $b['id']]);
+				
+				$kept[] = [
+					...$cluster[0],
+					'alternates' => array_values(array_unique(array_merge(...array_column($cluster, 'alternates')))),
+					'section' => ! in_array(false, array_column($cluster, 'section'), true),
+					'seat' => min(array_column($cluster, 'seat')),
+					'postal_codes' => array_sum(array_column($cluster, 'postal_codes')),
+				];
+				$merged += count($cluster) - 1;
+			}
+		}
+		
+		$this->report['twins_merged'] = $merged;
+		
+		return $kept;
+	}
+	
+	/**
+	 * The place that gets a name's plain key. Places with evidence that people use the name (a
+	 * population or a postal code) come first, and towns before sections of a city. GeoNames
+	 * populations are often stale or copied between same-named places, so among those within
+	 * PEER_POPULATION_RATIO of the largest, seats, postal codes and alternate names decide.
+	 */
+	public static function claimant(array $group): array
+	{
+		$pool = array_filter($group, fn(array $place) => ! $place['section'] && ($place['population'] > 0 || $place['postal_codes'] > 0))
+			?: array_filter($group, fn(array $place) => $place['section'])
+			?: $group;
+		
+		$top = max(array_column($pool, 'population'));
+		$peers = array_filter($pool, fn(array $place) => $place['population'] * static::PEER_POPULATION_RATIO >= $top);
+		
+		usort($peers, fn(array $a, array $b) => [$a['seat'], $b['postal_codes'], count($b['alternates']), $b['population'], $a['id']] <=> [$b['seat'], $a['postal_codes'], count($a['alternates']), $a['population'], $b['id']]);
+		
+		return $peers[0];
+	}
+	
+	/** @return array<string, array<int, array<string, mixed>>> Places by subdivision and plain key */
+	protected static function groupByName(array $places): array
+	{
+		$groups = [];
+		
+		foreach ($places as $place) {
+			$groups[$place['subdivision'].'/'.static::baseKey($place)][] = $place;
+		}
+		
+		return $groups;
+	}
+	
+	protected static function baseKey(array $place): string
+	{
+		return Slug::make($place['name']) ?: Slug::make($place['ascii']) ?: (string) $place['id'];
 	}
 	
 	/** @return array<int, array<string, string>> */

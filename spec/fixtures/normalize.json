@@ -20,8 +20,8 @@
 		{"op": "normalize", "args": {"country": "US", "administrative_area": "FL", "locality": "Spring Hill"}, "expect": {"region": "US-FL/spring-hill", "reason": null}},
 		{"op": "normalize", "args": {"country": "US", "administrative_area": "FL", "locality": "Spring Hill", "latitude": 30.7674, "longitude": -86.9416}, "expect": {"region": "US-FL/spring-hill-santa-rosa", "reason": null}},
 		{"op": "normalize", "args": {"country": "US", "administrative_area": "FL", "locality": "Spring Hill", "latitude": 0, "longitude": 0}, "expect": {"region": "US-FL/spring-hill", "reason": null}},
-		{"op": "normalize", "args": {"country": "US", "administrative_area": "PA", "locality": "Springfield"}, "expect": {"region": "US-PA", "reason": "locality_ambiguous"}},
-		{"op": "normalize", "args": {"country": "US", "administrative_area": "PA", "locality": "Springfield", "latitude": 39.9307, "longitude": -75.3202}, "expect": {"region": "US-PA/springfield-delaware", "reason": null}},
+		{"op": "normalize", "args": {"country": "US", "administrative_area": "PA", "locality": "Mount Pleasant"}, "expect": {"region": "US-PA", "reason": "locality_ambiguous"}},
+		{"op": "normalize", "args": {"country": "US", "administrative_area": "PA", "locality": "Mount Pleasant", "latitude": 39.7337, "longitude": -77.0755}, "expect": {"region": "US-PA/mount-pleasant-adams", "reason": null}},
 
 		{"op": "normalize", "args": {"country": "US", "administrative_area": "AE", "locality": "APO"}, "expect": {"region": "US", "reason": null}},
 		{"op": "normalize", "args": {"country": "US", "administrative_area": "PW", "locality": "Koror"}, "expect": {"region": "PW", "reason": null}},

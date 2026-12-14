@@ -23,3 +23,12 @@ for country in US CA PR GU VI AS MP UM; do
 	unzip -oq "$sources/geonames/$country.zip" "$country.txt" -d "$sources/geonames"
 	rm "$sources/geonames/$country.zip"
 done
+
+# Postal codes name the places addresses use, which helps decide who gets a shared name
+mkdir -p "$sources/geonames/postal"
+
+for file in US.zip:US.txt CA_full.csv.zip:CA_full.txt; do
+	curl -sSfL -o "$sources/geonames/postal/${file%%:*}" "https://download.geonames.org/export/zip/${file%%:*}"
+	unzip -oq "$sources/geonames/postal/${file%%:*}" "${file##*:}" -d "$sources/geonames/postal"
+	rm "$sources/geonames/postal/${file%%:*}"
+done

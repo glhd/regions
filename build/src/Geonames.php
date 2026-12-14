@@ -18,6 +18,15 @@ class Geonames
 	 */
 	public const string SECTION_FEATURE_CODE = 'PPLX';
 	
+	/** Capitals and administrative seats, most important first; every other place ranks after them */
+	public const array SEAT_FEATURE_CODES = ['PPLC', 'PPLA', 'PPLA2', 'PPLA3', 'PPLA4'];
+	
+	/** GeoNames postal code files (in postal/), whose place names are what addresses use */
+	public const array POSTAL_FILES = ['US.txt', 'CA_full.txt'];
+	
+	/** How far a postal code's coordinates may be from the place it names */
+	public const float POSTAL_DISTANCE_KM = 25.0;
+	
 	/** Territories GeoNames files as countries, which we fold into US subdivisions */
 	public const array TERRITORY_FILES = ['PR', 'GU', 'VI', 'AS', 'MP', 'UM'];
 	
@@ -49,7 +58,7 @@ class Geonames
 	
 	/**
 	 * @param array<string, array<string, string>> $subdivisions Active subdivision rows by code
-	 * @return array<int, array{id: int, name: string, ascii: string, alternates: string[], latitude: float, longitude: float, population: int, subdivision: string, county: string, section: bool}>
+	 * @return array<int, array{id: int, name: string, ascii: string, alternates: string[], latitude: float, longitude: float, population: int, subdivision: string, county: string, section: bool, seat: int, postal_codes: int}>
 	 */
 	public function places(array $countries, array $subdivisions): array
 	{
@@ -109,13 +118,65 @@ class Geonames
 					'subdivision' => $subdivision,
 					'county' => static::countySlug($county),
 					'section' => static::SECTION_FEATURE_CODE === $columns[7],
+					'seat' => false === ($seat = array_search($columns[7], static::SEAT_FEATURE_CODES, true)) ? count(static::SEAT_FEATURE_CODES) : $seat,
+					'postal_codes' => 0,
 				];
 			}
 		}
 		
 		ksort($this->skipped);
 		
+		return $this->countPostalCodes($places);
+	}
+	
+	/**
+	 * Credit each postal code to the nearest place in its subdivision with the same name. A place
+	 * that addresses name is one people mean, even when GeoNames has no population for it.
+	 */
+	public function countPostalCodes(array $places): array
+	{
+		$by_name = [];
+		
+		foreach ($places as $index => $place) {
+			$by_name[$place['subdivision']."\t".Slug::make($place['name'])][] = $index;
+		}
+		
+		foreach (static::POSTAL_FILES as $file) {
+			$handle = new SplFileObject("{$this->path}/postal/{$file}");
+			
+			while (! $handle->eof()) {
+				$columns = explode("\t", rtrim((string) $handle->fgets(), "\n"));
+				
+				if (count($columns) < 11 || '' === $columns[9]) {
+					continue;
+				}
+				
+				$nearest = null;
+				$nearest_km = static::POSTAL_DISTANCE_KM;
+				
+				foreach ($by_name["{$columns[0]}-{$columns[4]}\t".Slug::make($columns[2])] ?? [] as $index) {
+					$km = static::distance($places[$index]['latitude'], $places[$index]['longitude'], (float) $columns[9], (float) $columns[10]);
+					
+					if ($km <= $nearest_km) {
+						[$nearest, $nearest_km] = [$index, $km];
+					}
+				}
+				
+				if (null !== $nearest) {
+					$places[$nearest]['postal_codes']++;
+				}
+			}
+		}
+		
 		return $places;
+	}
+	
+	public static function distance(float $latitude, float $longitude, float $other_latitude, float $other_longitude): float
+	{
+		[$a, $b, $c, $d] = array_map(deg2rad(...), [$latitude, $longitude, $other_latitude, $other_longitude]);
+		$h = sin(($c - $a) / 2) ** 2 + cos($a) * cos($c) * sin(($d - $b) / 2) ** 2;
+		
+		return 2 * 6371.0088 * asin(sqrt($h));
 	}
 	
 	public static function countySlug(string $county): string

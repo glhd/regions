@@ -13,16 +13,16 @@
             "sha256": "91b554adad5f082559c13a5cbe4dcfad8ffecb3c0bcc90dc36a6f8dc4b25cf04"
         },
         "localities.csv": {
-            "rows": 193991,
-            "sha256": "0dd14349338ade050919a536d56babce374226b8cdc5ff2c35b1f0b916f698fb"
+            "rows": 193585,
+            "sha256": "b1ddb6e043df2c1e4ff909db5e3b6ea3d4583d6a2a3f6a25e28b3fb61c8986a9"
         },
         "locality-aliases.csv": {
-            "rows": 178891,
-            "sha256": "df4e737244c0618e147b33e16d09c8f2963b0502be60ba7e260831af8a7d6aef"
+            "rows": 178864,
+            "sha256": "8cf8b29bb140d893d6519a576c479bd73a356e26396f64c717278730a6454ca7"
         }
     },
     "digests": {
         "regions": "119826825171fad61b3aadbee8147f23aaa9990c9ec5bd530d9d1386682b2734",
-        "localities": "68fa57af3d6ca4ca2c7fd168a2f88932d1217b0c8cb8d902396e3d3cef3a64fd"
+        "localities": "c294983e898f50b7c2640a422d9506764471d4fe7dd117fc2503617173d96f8e"
     }
 }
