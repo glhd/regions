@@ -140,6 +140,11 @@ export class Region {
 		return this.kind() === 'world' ? null : new Region(this.code.slice(0, 2))
 	}
 
+	/** The known regions directly below this one, sorted by code. */
+	children(): Region[] {
+		return defaultRegistryInstance().childCodes(this.code).map(code => new Region(code))
+	}
+
 	name(): string | null {
 		return defaultRegistryInstance().row(this.code)?.name ?? null
 	}

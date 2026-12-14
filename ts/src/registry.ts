@@ -112,6 +112,22 @@ export class Registry {
 	}
 
 	/**
+	 * The codes of the active regions directly below a code, sorted: countries under the world
+	 * and subdivisions under a country. Localities aren't loaded yet, so a subdivision has none.
+	 */
+	childCodes(code: string): string[] {
+		const world = code === '001'
+		if (!world && code.includes('-')) {
+			return []
+		}
+		return [...this.regions.values()]
+			.filter(row => row.status === StatusActive)
+			.filter(row => world ? row.kind === 'country' : row.code.startsWith(`${code}-`))
+			.map(row => row.code)
+			.sort(compare)
+	}
+
+	/**
 	 * The codes a piece of text names directly under a parent (null for the top level):
 	 * a code, slug or name first, then an alias.
 	 */

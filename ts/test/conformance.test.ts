@@ -3,7 +3,7 @@ import assert from 'node:assert/strict'
 import { readdirSync, readFileSync } from 'node:fs'
 import { test } from 'node:test'
 
-import { Normalizer, Region, Registry, slugify } from '../src/index.ts'
+import { kindOf, Normalizer, Region, Registry, slugify } from '../src/index.ts'
 
 const root = new URL('../../', import.meta.url)
 const read = (path: string) => readFileSync(new URL(path, root), 'utf8')
@@ -40,6 +40,10 @@ async function perform(op: string, args: Args): Promise<unknown> {
 			return region().name()
 		case 'slug':
 			return region().slug()
+		case 'children':
+			return region().children().map(child => child.code)
+		case 'has_child':
+			return region().children().some(child => child.is(text('other')))
 		case 'resolve':
 			return registry.lookup(typeof args.parent === 'string' ? args.parent : null, text('input'))
 		case 'normalize': {
@@ -65,7 +69,8 @@ const localityReasons = ['locality_missing', 'locality_not_found', 'locality_amb
  * applies the spec's rules for that case, so every fixture still runs:
  * - normalize stops at the subdivision with localities_unavailable (step 5);
  * - a locality has no data row, so its name is null;
- * - a well-formed locality under a known subdivision parses.
+ * - a well-formed locality under a known subdivision parses;
+ * - a subdivision has no children.
  */
 function expectedWithoutLocalities(op: string, args: Args, expect: unknown): unknown {
 	const code = typeof args.code === 'string' ? args.code : ''
@@ -76,6 +81,12 @@ function expectedWithoutLocalities(op: string, args: Args, expect: unknown): unk
 			return { region: region.slice(0, region.indexOf('/')), reason: 'localities_unavailable' }
 		}
 		return reason !== null && localityReasons.includes(reason) ? { region, reason: 'localities_unavailable' } : expect
+	}
+	if (op === 'has_child' && typeof args.other === 'string' && args.other.includes('/')) {
+		return false
+	}
+	if (op === 'children' && kindOf(code) === 'subdivision') {
+		return []
 	}
 	if (op === 'name' && code.includes('/')) {
 		return null
