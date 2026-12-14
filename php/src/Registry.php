@@ -142,6 +142,31 @@ class Registry
 		return $this->regions[$code] ?? $this->localities[$code] ?? null;
 	}
 	
+	/**
+	 * Codes of the active regions directly below a code, in code order: countries under the
+	 * world, subdivisions under a country, and loaded localities under a subdivision.
+	 *
+	 * @return iterable<string>
+	 */
+	public function childCodes(string $code): iterable
+	{
+		[$rows, $prefix] = match (Kind::fromCode($code)) {
+			Kind::World => [$this->regions, null],
+			Kind::Country => [$this->regions, "{$code}-"],
+			Kind::Subdivision => [$this->localities, "{$code}/"],
+			Kind::Locality => [[], null],
+		};
+		
+		foreach ($rows as $child => $row) {
+			$child = (string) $child;
+			$is_child = null === $prefix ? Kind::Country->value === $row['kind'] : str_starts_with($child, $prefix);
+			
+			if ($is_child && static::ACTIVE === $row['status']) {
+				yield $child;
+			}
+		}
+	}
+	
 	/** Whether locality data is loaded for a country or a subdivision */
 	public function hasLocalities(string $code): bool
 	{

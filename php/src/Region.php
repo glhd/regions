@@ -3,6 +3,9 @@
 namespace Glhd\Regions;
 
 use Glhd\Regions\Exceptions\InvalidRegionCode;
+use Illuminate\Support\Collection;
+use Illuminate\Support\Enumerable;
+use Illuminate\Support\LazyCollection;
 use JsonSerializable;
 use Stringable;
 
@@ -96,6 +99,26 @@ class Region implements Stringable, JsonSerializable
 	public function selfAndAncestorCodes(): array
 	{
 		return [$this->code, ...array_map(fn(Region $region) => $region->code, $this->ancestors())];
+	}
+	
+	/**
+	 * The known regions directly below this one: countries under the world, subdivisions under
+	 * a country, and localities under a subdivision when locality data is loaded. Localities
+	 * run to thousands per subdivision, so they come lazily.
+	 *
+	 * @return Enumerable<int, static>
+	 */
+	public function children(): Enumerable
+	{
+		$children = function() {
+			foreach (Registry::instance()->childCodes($this->code) as $code) {
+				yield new static($code);
+			}
+		};
+		
+		return Kind::Subdivision === $this->kind()
+			? LazyCollection::make($children)
+			: Collection::make($children());
 	}
 	
 	/** A region contains itself and everything below it */
