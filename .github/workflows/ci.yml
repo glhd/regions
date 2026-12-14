@@ -47,13 +47,30 @@ jobs:
       - run: cargo clippy --all-targets -- -D warnings
       - run: cargo test --release
 
+  typescript:
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: ts
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '24'
+          cache: npm
+          cache-dependency-path: ts/package-lock.json
+      - run: npm ci
+      - run: npm run typecheck
+      - run: npm test
+      - run: npm run build
+
   # Every language embeds a copy of the small data files; they must match data/
   embedded-data:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
       - run: |
-          for dir in php/resources/data go/data rust/data; do
+          for dir in php/resources/data go/data rust/data ts/data; do
             for file in regions.csv aliases.csv manifest.json; do
               cmp "data/$file" "$dir/$file"
             done

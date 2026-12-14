@@ -4,6 +4,7 @@
 /build export-ignore
 /go export-ignore
 /rust export-ignore
+/ts export-ignore
 /spec export-ignore
 /php/tests export-ignore
 /data export-ignore
