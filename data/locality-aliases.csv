@@ -407,7 +407,6 @@ CA-BC,byla-byla,CA-BC/bella-bella
 CA-BC,bymbrtwn,CA-BC/pemberton
 CA-BC,byntyktwn,CA-BC/penticton
 CA-BC,byt-mydwz,CA-BC/pitt-meadows
-CA-BC,byt-mydwz-kwlwmbya-albrytanyt,CA-BC/pitt-meadows
 CA-BC,cayoosh-flat,CA-BC/lillooet
 CA-BC,chillivak,CA-BC/chilliwack
 CA-BC,ciudad-de-langley,CA-BC/langley
@@ -1532,7 +1531,6 @@ CA-ON,belbil,CA-ON/belleville
 CA-ON,bell-river,CA-ON/belle-river
 CA-ON,bels-korners,CA-ON/bells-corners
 CA-ON,belvil,CA-ON/belleville
-CA-ON,benkroft,CA-ON/bancroft
 CA-ON,beollingteon,CA-ON/burlington
 CA-ON,berlington,CA-ON/burlington
 CA-ON,berri,CA-ON/barrie
@@ -3531,7 +3529,6 @@ US-AK,akyachak-alaska,US-AK/akiachak
 US-AK,akyak,US-AK/akiak
 US-AK,akyak-alaska,US-AK/akiak
 US-AK,akyatshak,US-AK/akiachak
-US-AK,alaasuq,US-AK/alatna
 US-AK,alakaket,US-AK/allakaket
 US-AK,alakaketa,US-AK/allakaket
 US-AK,alakakt-alaska,US-AK/allakaket
@@ -3539,10 +3536,8 @@ US-AK,alakakyt,US-AK/allakaket
 US-AK,alaknakik,US-AK/aleknagik
 US-AK,alaqnaqiq,US-AK/aleknagik
 US-AK,alarneq,US-AK/alakanuk
-US-AK,alashuk,US-AK/alatna
 US-AK,alaska-city,US-AK/anchorage
 US-AK,alatna,US-AK/allakaket
-US-AK,alatna-landing,US-AK/alatna
 US-AK,alcan-border-cdp,US-AK/alcan-border
 US-AK,ald-harbr-alaska,US-AK/old-harbor
 US-AK,alekanagika,US-AK/aleknagik
@@ -3552,7 +3547,6 @@ US-AK,aleksandrovsk,US-AK/nanwalek
 US-AK,aleksandrovskaia,US-AK/nushagak
 US-AK,aleksandrovskiy,US-AK/nushagak
 US-AK,aleksashkino,US-AK/aleksashkina
-US-AK,aletna,US-AK/alatna
 US-AK,aletna,US-AK/allakaket
 US-AK,aleufskoye-seleniye-kattagmyut,US-AK/aleut-village
 US-AK,aleutsk-selen-kaniyagmyut,US-AK/kaguyak
@@ -3979,7 +3973,6 @@ US-AK,cochranes-post,US-AK/kokrines
 US-AK,cochrein,US-AK/kokrines
 US-AK,consa,US-AK/cos-jacket
 US-AK,copper-city,US-AK/valdez
-US-AK,copperville-cdp,US-AK/copperville
 US-AK,cos-chaget,US-AK/cos-jacket
 US-AK,coshaget,US-AK/cos-jacket
 US-AK,coskakat,US-AK/cos-jacket
@@ -3993,7 +3986,6 @@ US-AK,cross-jacket,US-AK/cos-jacket
 US-AK,crossjacket,US-AK/cos-jacket
 US-AK,cu-now,US-AK/juneau
 US-AK,cuathabaluka,US-AK/chuathbaluk
-US-AK,cube-cove-cdp,US-AK/cube-cove
 US-AK,cuno,US-AK/juneau
 US-AK,curarpalek,US-AK/chuathbaluk
 US-AK,curyuk,US-AK/dillingham
@@ -4593,10 +4585,8 @@ US-AK,kajana,US-AK/kiana
 US-AK,kaka,US-AK/kakamut
 US-AK,kakamiut,US-AK/kakamut
 US-AK,kakeutobikeu,US-AK/kaktovik
-US-AK,kakhonak,US-AK/kokhanok
 US-AK,kaki,US-AK/kake
 US-AK,kako,US-AK/kako-landing
-US-AK,kakonak,US-AK/kokhanok
 US-AK,kakrreavik,US-AK/kaktovik
 US-AK,kaktoavik,US-AK/kaktovik
 US-AK,kaktobhika,US-AK/kaktovik
@@ -4644,9 +4634,7 @@ US-AK,kantukan,US-AK/hoonah
 US-AK,kantyshna,US-AK/kantishna
 US-AK,kantyshna-alaska,US-AK/kantishna
 US-AK,kaoklorokamiut,US-AK/kwikluak
-US-AK,kaparabhila,US-AK/copperville
 US-AK,kaphamyana-kobha,US-AK/coffman-cove
-US-AK,kaprwyl-alaska,US-AK/copperville
 US-AK,karlooch,US-AK/karluk
 US-AK,karloock,US-AK/karluk
 US-AK,karlouk,US-AK/karluk
@@ -4696,7 +4684,6 @@ US-AK,ke-ek-sel-hak,US-AK/dillingham
 US-AK,ke-ek-sel-hak,US-AK/nelsonville
 US-AK,ke-er-duo-wa,US-AK/cordova
 US-AK,ke-fu-man-wan,US-AK/coffman-cove
-US-AK,ke-kan-nuo-ke,US-AK/kokhanok
 US-AK,ke-la-lun-si-gang,US-AK/port-clarence
 US-AK,ke-la-wa-ke,US-AK/klawock
 US-AK,ke-lang-pu-an-te,US-AK/crown-point
@@ -4705,7 +4692,6 @@ US-AK,ke-li,US-AK/curry
 US-AK,ke-li-jia-nei-ke,US-AK/koliganek
 US-AK,ke-lu-ke-wen,US-AK/klukwan
 US-AK,ke-ni-ke-fei-er-wei-you,US-AK/knik-fairview
-US-AK,ke-po-wei-er,US-AK/copperville
 US-AK,ke-qi-kan,US-AK/ketchikan
 US-AK,ke-te-li-ke,US-AK/kotlik
 US-AK,ke-you-ke,US-AK/koyuk
@@ -4900,17 +4886,10 @@ US-AK,kogiung,US-AK/koggiung
 US-AK,koingak,US-AK/quinhagak
 US-AK,kojuk,US-AK/koyuk
 US-AK,kojukuk,US-AK/koyukuk
-US-AK,kokahanoka,US-AK/kokhanok
-US-AK,kokanok,US-AK/kokhanok
 US-AK,kokhoe,US-AK/cohoe
-US-AK,kokkhanok,US-AK/kokhanok
 US-AK,kokmullit,US-AK/nuwuk
 US-AK,koko,US-AK/kakamut
 US-AK,kokok,US-AK/kakamut
-US-AK,kokonak,US-AK/kokhanok
-US-AK,kokonak-village,US-AK/kokhanok
-US-AK,kokonok,US-AK/kokhanok
-US-AK,kokonok-village,US-AK/kokhanok
 US-AK,kokrein,US-AK/kokrines
 US-AK,kokrine-station,US-AK/kokrines
 US-AK,kold-bej,US-AK/cold-bay
@@ -4926,8 +4905,6 @@ US-AK,konyukmute,US-AK/koyuk
 US-AK,kook,US-AK/knik
 US-AK,koolvagavigamiut,US-AK/kulvagavik
 US-AK,koot,US-AK/mekoryuk
-US-AK,kopervil,US-AK/copperville
-US-AK,koppervill,US-AK/copperville
 US-AK,kordobha,US-AK/cordova
 US-AK,kordova,US-AK/cordova
 US-AK,korudofutto,US-AK/coldfoot
@@ -5024,8 +5001,6 @@ US-AK,kwingak,US-AK/quinhagak
 US-AK,kwinhagak,US-AK/quinhagak
 US-AK,kwinhagamut,US-AK/quinhagak
 US-AK,kwithluk,US-AK/kwethluk
-US-AK,kwkanwk-alaska,US-AK/kokhanok
-US-AK,kwkhanwk-alaska,US-AK/kokhanok
 US-AK,kwld-bay,US-AK/cold-bay
 US-AK,kwld-by-alaska,US-AK/cold-bay
 US-AK,kwldfwt-alaska,US-AK/coldfoot
@@ -5034,7 +5009,6 @@ US-AK,kwlyghanyk,US-AK/koliganek
 US-AK,kwlyqyynk-alaska,US-AK/koliganek
 US-AK,kwngyganak-alaska,US-AK/kongiganak
 US-AK,kwnjyqanak-alaska,US-AK/kongiganak
-US-AK,kwprwyl-alaska,US-AK/copperville
 US-AK,kwpryanwf-alaska,US-AK/kupreanof
 US-AK,kwrdwfa,US-AK/cordova
 US-AK,kwrdwwa-alaska,US-AK/cordova
@@ -5159,7 +5133,6 @@ US-AK,mariagamiut,US-AK/scammon-bay
 US-AK,mariakamut,US-AK/scammon-bay
 US-AK,mariuk,US-AK/scammon-bay
 US-AK,marsala,US-AK/marshall
-US-AK,marsan,US-AK/alatna
 US-AK,marshal,US-AK/marshall
 US-AK,marshal-alaska,US-AK/marshall
 US-AK,marshall-landing,US-AK/marshall
@@ -5820,7 +5793,6 @@ US-AK,qakilux,US-AK/biorka
 US-AK,qalirneq,US-AK/koliganek
 US-AK,qalqaq,US-AK/kalskag
 US-AK,qalqaq,US-AK/lower-kalskag
-US-AK,qarrunaq,US-AK/kokhanok
 US-AK,qatukeusht,US-AK/anchorage
 US-AK,qerrulliik,US-AK/kotlik
 US-AK,qerrullik,US-AK/kotlik
@@ -6289,7 +6261,6 @@ US-AK,tezdlen-na,US-AK/tazlina
 US-AK,the-harbor,US-AK/tee-harbor
 US-AK,the-mission,US-AK/russian-mission
 US-AK,thlewhakh,US-AK/klawock
-US-AK,thoms-place-cdp,US-AK/thoms-place
 US-AK,three-saints-harbor,US-AK/old-harbor
 US-AK,tiekagamiut,US-AK/point-hope
 US-AK,tigara,US-AK/point-hope
@@ -17066,7 +17037,6 @@ US-AZ,dzozef-siti,US-AZ/joseph-city
 US-AZ,dzrt-hylz,US-AZ/desert-hills
 US-AZ,dzrt-hylz-aryzwna,US-AZ/desert-hills
 US-AZ,east-phoenix,US-AZ/phoenix
-US-AZ,east-sahuarita-cdp,US-AZ/east-sahuarita
 US-AZ,ebhonadela,US-AZ/avondale
 US-AZ,egypt,US-AZ/goodyear
 US-AZ,ehjvondejl,US-AZ/avondale
@@ -18489,7 +18459,6 @@ US-AZ,sana-siti,US-AZ/sun-city
 US-AZ,sanflawr,US-AZ/sunflower
 US-AZ,sanford,US-AZ/adamsville
 US-AZ,sang-de-si,US-AZ/sanders
-US-AZ,sang-tan,US-AZ/santan
 US-AZ,sanizona,US-AZ/sunizona
 US-AZ,sanshiti,US-AZ/sun-city
 US-AZ,santa-ana,US-AZ/santan
@@ -18503,7 +18472,6 @@ US-AZ,santa-rosa,US-AZ/schuchk
 US-AZ,santa-rosa-ranch,US-AZ/schuchk
 US-AZ,santa-rosa-well,US-AZ/santa-rosa
 US-AZ,santa-rwza,US-AZ/santa-rosa
-US-AZ,santan-cdp,US-AZ/santan
 US-AZ,santarza,US-AZ/santa-rosa
 US-AZ,santarza-aryzwna,US-AZ/santa-rosa
 US-AZ,santi-vaya,US-AZ/viason-chin
@@ -18703,8 +18671,6 @@ US-AZ,sndrz,US-AZ/sanders
 US-AZ,sndrz-aryzwna,US-AZ/sanders
 US-AZ,snophleka,US-AZ/snowflake
 US-AZ,snouflejk,US-AZ/snowflake
-US-AZ,sntan,US-AZ/santan
-US-AZ,sntan-aryzwna,US-AZ/santan
 US-AZ,sntnyal-park,US-AZ/centennial-park
 US-AZ,sntral,US-AZ/central
 US-AZ,sntral-aryzwna,US-AZ/central
@@ -18807,7 +18773,6 @@ US-AZ,syana-karlosa,US-AZ/san-carlos
 US-AZ,syana-lui,US-AZ/san-luis
 US-AZ,syana-myanuela,US-AZ/san-manuel
 US-AZ,syanta-roja,US-AZ/santa-rosa
-US-AZ,syantana,US-AZ/santan
 US-AZ,syaphapharda,US-AZ/safford
 US-AZ,sybwla,US-AZ/cibola
 US-AZ,sybwla-aryzwna,US-AZ/cibola
@@ -18861,7 +18826,6 @@ US-AZ,tao-quan,US-AZ/peach-springs
 US-AZ,tap-aw-d-wrld,US-AZ/top-of-the-world
 US-AZ,tap-aw-d-wrld-aryzwna,US-AZ/top-of-the-world
 US-AZ,tapaaphadavarlda,US-AZ/top-of-the-world
-US-AZ,tartolita,US-AZ/tortolita
 US-AZ,taseen,US-AZ/tusayan
 US-AZ,tata-mumerikut,US-AZ/tat-momoli
 US-AZ,tatamumera,US-AZ/tat-momoli
@@ -18978,7 +18942,6 @@ US-AZ,topok,US-AZ/topock
 US-AZ,topowa,US-AZ/topawa
 US-AZ,tortilla-flat-resort,US-AZ/tortilla-flat
 US-AZ,tortillita-flat,US-AZ/tortilla-flat
-US-AZ,tortolita-cdp,US-AZ/tortolita
 US-AZ,tortolitas-flat,US-AZ/tortilla-flat
 US-AZ,tortollita-flat,US-AZ/tortilla-flat
 US-AZ,toruson,US-AZ/tolleson
@@ -19057,7 +19020,6 @@ US-AZ,tumseuton,US-AZ/tombstone
 US-AZ,tumston,US-AZ/tombstone
 US-AZ,tumstoun,US-AZ/tombstone
 US-AZ,tuo-bo-ke,US-AZ/topock
-US-AZ,tuo-er-tuo-li-ta,US-AZ/tortolita
 US-AZ,tuo-li-sen,US-AZ/tolleson
 US-AZ,tuo-ma-si-bao,US-AZ/fort-thomas
 US-AZ,tuo-na-li-ya,US-AZ/tonalea
@@ -19094,8 +19056,6 @@ US-AZ,twpak-aryzwna,US-AZ/topock
 US-AZ,twpawa,US-AZ/topawa
 US-AZ,twpawa-aryzwna,US-AZ/topawa
 US-AZ,twpwq,US-AZ/topock
-US-AZ,twrtwlyta,US-AZ/tortolita
-US-AZ,twrtwlyta-aryzwna,US-AZ/tortolita
 US-AZ,twrtyla-flt,US-AZ/tortilla-flat
 US-AZ,twrtyla-flt-aryzwna,US-AZ/tortilla-flat
 US-AZ,twsan,US-AZ/tucson
@@ -20214,8 +20174,6 @@ US-CA,ayst-awrasy,US-CA/east-orosi
 US-CA,ayst-awrasy-kalyfwrnya,US-CA/east-orosi
 US-CA,ayst-balw-altw,US-CA/east-palo-alto
 US-CA,ayst-basadyna,US-CA/east-pasadena
-US-CA,ayst-blayt,US-CA/east-blythe
-US-CA,ayst-blayt-kalyfwrnya,US-CA/east-blythe
 US-CA,ayst-hlna-kalyfwrnya,US-CA/saint-helena
 US-CA,ayst-hmt,US-CA/east-hemet
 US-CA,ayst-hmt-kalyfwrnya,US-CA/east-hemet
@@ -21875,7 +21833,6 @@ US-CA,dollar-pojnt,US-CA/dollar-point
 US-CA,dong-ao-ke-dai-er,US-CA/east-oakdale
 US-CA,dong-ao-luo-xi,US-CA/east-orosi
 US-CA,dong-bo-te-wei-er,US-CA/east-porterville
-US-CA,dong-bu-lai-si,US-CA/east-blythe
 US-CA,dong-gu,US-CA/eastvale
 US-CA,dong-he-mi-te,US-CA/east-hemet
 US-CA,dong-lan-qiao-duo-ming-ge-zi,US-CA/east-rancho-dominguez
@@ -22077,7 +22034,6 @@ US-CA,eagle-prairie,US-CA/rio-dell
 US-CA,eaglewood,US-CA/englewood
 US-CA,eal,US-CA/alderpoint
 US-CA,east-antioch,US-CA/antioch
-US-CA,east-blythe-cdp,US-CA/east-blythe
 US-CA,east-compton,US-CA/east-rancho-dominguez
 US-CA,east-garrison,US-CA/fort-mcdowell
 US-CA,east-hopland,US-CA/old-hopland
@@ -23754,7 +23710,6 @@ US-CA,isabella,US-CA/lake-isabella
 US-CA,iseuteubeil,US-CA/eastvale
 US-CA,iseuteuloseuaenjelleseu,US-CA/east-los-angeles
 US-CA,isparto,US-CA/esparto
-US-CA,ist-blajt,US-CA/east-blythe
 US-CA,ist-futgills,US-CA/east-foothills
 US-CA,ist-futkhils,US-CA/east-foothills
 US-CA,ist-gemet,US-CA/east-hemet
@@ -23782,7 +23737,6 @@ US-CA,ist-sonora,US-CA/east-sonora
 US-CA,ist-tjuleri-villa,US-CA/east-tulare-villa
 US-CA,ist-tuleri-vila,US-CA/east-tulare-villa
 US-CA,ist-vale,US-CA/eastvale
-US-CA,ista-blitha,US-CA/east-blythe
 US-CA,ista-hemeta,US-CA/east-hemet
 US-CA,ista-kamptana,US-CA/east-rancho-dominguez
 US-CA,ista-kvinsi,US-CA/east-quincy
@@ -31821,7 +31775,6 @@ US-CO,ayghl,US-CO/eagle
 US-CO,aygl-klradw,US-CO/eagle
 US-CO,aygl-wyl,US-CO/eagle-vail
 US-CO,ayjwatr-klradw,US-CO/edgewater
-US-CO,aynwrns,US-CO/inverness
 US-CO,ayql-wyl-kwlwradw,US-CO/eagle-vail
 US-CO,ayr-fwrs-akadymy,US-CO/air-force-academy
 US-CO,ayspar-syty-kwlwradw,US-CO/spar-city
@@ -32045,7 +31998,6 @@ US-CO,california-ranch,US-CO/franktown
 US-CO,camp-carson,US-CO/fort-carson
 US-CO,camp-collins,US-CO/fort-collins
 US-CO,camp-tyler,US-CO/fort-morgan
-US-CO,campion-cdp,US-CO/campion
 US-CO,canyon-city,US-CO/canon-city
 US-CO,cao-dian-shan,US-CO/mountain-meadows
 US-CO,carbon-city,US-CO/rico
@@ -32097,7 +32049,6 @@ US-CO,commerce-town,US-CO/commerce-city
 US-CO,cordova,US-CO/cordova-plaza
 US-CO,cordova-plazza,US-CO/cordova-plaza
 US-CO,corona,US-CO/wiggins
-US-CO,cottonwood-cdp,US-CO/cottonwood
 US-CO,crazy-camp,US-CO/maysville
 US-CO,creech,US-CO/garcia
 US-CO,crescent-villiage,US-CO/crescent
@@ -32691,7 +32642,6 @@ US-CO,igul,US-CO/eagle
 US-CO,independence,US-CO/pueblo
 US-CO,indian-khills,US-CO/indian-hills
 US-CO,inglvud,US-CO/englewood
-US-CO,invernes,US-CO/inverness
 US-CO,iri,US-CO/erie
 US-CO,island-station,US-CO/henderson
 US-CO,ist-plezant-vju,US-CO/east-pleasant-view
@@ -34146,7 +34096,6 @@ US-CO,yi-ge-er-wei-er,US-CO/eagle-vail
 US-CO,yi-li,US-CO/erie
 US-CO,yi-li-sha-bai,US-CO/elizabeth
 US-CO,yi-si-te-lai-ke,US-CO/eastlake
-US-CO,yin-fu-nei-si,US-CO/inverness
 US-CO,yin-yu,US-CO/silver-plume
 US-CO,yin-zuo,US-CO/silverthorne
 US-CO,you-ma,US-CO/yuma
@@ -37617,7 +37566,6 @@ US-FL,bell-isl,US-FL/belle-isle
 US-FL,bella,US-FL/bell
 US-FL,bellair,US-FL/belair
 US-FL,bellair-meadowbrook-terrace-cdp,US-FL/bellair-meadowbrook-terrace
-US-FL,belle-glade-camp-cdp,US-FL/belle-glade-camp
 US-FL,belleair-beackh,US-FL/belleair-beach
 US-FL,belleair-shore,US-FL/belleair-shores
 US-FL,bellehjr-medoubruk-terrejs,US-FL/bellair-meadowbrook-terrace
@@ -39207,7 +39155,6 @@ US-FL,ki-vesta,US-FL/key-west
 US-FL,ki-vestas,US-FL/key-west
 US-FL,ki-vista,US-FL/key-vista
 US-FL,kingas-pointa,US-FL/kings-point
-US-FL,kings-point-cdp,US-FL/kings-point
 US-FL,kings-pojnt,US-FL/kings-point
 US-FL,kingsley,US-FL/kingsley-village
 US-FL,kingsley-lake,US-FL/kingsley
@@ -41683,7 +41630,6 @@ US-FL,viljamsburg,US-FL/williamsburg
 US-FL,village-park-cdp,US-FL/village-park-historical
 US-FL,village-park-census-designated-place-historical,US-FL/village-park-historical
 US-FL,villages-of-oriol,US-FL/villages-of-oriole
-US-FL,villages-of-oriole-cdp,US-FL/villages-of-oriole
 US-FL,villano-bich,US-FL/villano-beach
 US-FL,villanueva,US-FL/tallahassee
 US-FL,villijtana,US-FL/williston
@@ -42360,7 +42306,6 @@ US-GA,bjuford,US-GA/buford
 US-GA,bjuna-vista,US-GA/buena-vista
 US-GA,bksly-jwrjya,US-GA/baxley
 US-GA,black-ankle,US-GA/wayside
-US-GA,blacksville-cdp,US-GA/blacksville
 US-GA,blackwell,US-GA/blackwells
 US-GA,blackwood-springs,US-GA/blackwood
 US-GA,bladen-siding,US-GA/bladen
@@ -42369,7 +42314,6 @@ US-GA,blajt,US-GA/blythe
 US-GA,blakeli,US-GA/blakely
 US-GA,blakly,US-GA/blakely
 US-GA,blakshyr,US-GA/blackshear
-US-GA,blaksvil,US-GA/blacksville
 US-GA,blanford,US-GA/blandford
 US-GA,blanton-station,US-GA/blanton
 US-GA,blaynz,US-GA/plains
@@ -42395,7 +42339,6 @@ US-GA,blumingdejl,US-GA/bloomingdale
 US-GA,blw-rj-jarjya,US-GA/blue-ridge
 US-GA,blw-rydj,US-GA/blue-ridge
 US-GA,blwryj-jwrjya,US-GA/blue-ridge
-US-GA,blyakasbhila,US-GA/blacksville
 US-GA,blyakasiyara,US-GA/blackshear
 US-GA,blyk-shyr-jarjya,US-GA/blackshear
 US-GA,blykly-jarjya,US-GA/blakely
@@ -42482,7 +42425,6 @@ US-GA,brystwl-jwrjyya,US-GA/bristol
 US-GA,btlr,US-GA/butler
 US-GA,bu-da-pei-si,US-GA/budapest
 US-GA,bu-lai-ke-ke-li-ke,US-GA/black-creek
-US-GA,bu-lai-ke-si-wei-er,US-GA/blacksville
 US-GA,bu-lan-qi-wei-er,US-GA/branchville
 US-GA,bu-li-si-tuo-er,US-GA/bristol
 US-GA,buck-head,US-GA/buckhead
@@ -44964,7 +44906,6 @@ US-GA,springtown,US-GA/colquitt
 US-GA,sprite-station,US-GA/sprite
 US-GA,st-clair,US-GA/saint-clair
 US-GA,st-george,US-GA/saint-george
-US-GA,st-marijs,US-GA/st-marys
 US-GA,st-simon-mills,US-GA/saint-simon-mills
 US-GA,st-simons,US-GA/saint-simons-island
 US-GA,st-simons-island,US-GA/saint-simons-island
@@ -52592,7 +52533,6 @@ US-ID,patalyaca,US-ID/potlatch
 US-ID,patrzwn-aydahw,US-ID/patterson
 US-ID,payettenville,US-ID/payette
 US-ID,payt-aydahw,US-ID/payette
-US-ID,peck-station,US-ID/peck
 US-ID,pehk,US-ID/peck
 US-ID,pei-ke,US-ID/peck
 US-ID,pejet,US-ID/payette
@@ -54091,7 +54031,6 @@ US-IL,clarion-station,US-IL/clarion
 US-IL,clark-centre,US-IL/clark-center
 US-IL,clarkdale,US-IL/ashburn
 US-IL,clarkesville,US-IL/good-hope
-US-IL,clarksburg-il,US-IL/clarksburg
 US-IL,clarksville,US-IL/berry
 US-IL,clarksville,US-IL/sciota
 US-IL,clayville,US-IL/claysville
@@ -59697,7 +59636,6 @@ US-IN,george-town,US-IN/georgetown-randolph
 US-IN,georgetown,US-IN/beanblossom
 US-IN,georgetown,US-IN/east-germantown
 US-IN,georgetown,US-IN/northfield
-US-IN,georgetown-cdp,US-IN/georgetown-saint-joseph
 US-IN,gerbst,US-IN/herbst
 US-IN,geri,US-IN/gary
 US-IN,germantown,US-IN/east-germantown
@@ -59803,7 +59741,6 @@ US-IN,gudlehnd,US-IN/goodland
 US-IN,gudzon,US-IN/hudson
 US-IN,guionsville,US-IN/milton-ohio
 US-IN,gulivoir-park,US-IN/gulivoire-park
-US-IN,gulivoire-park-cdp,US-IN/gulivoire-park
 US-IN,gundrum,US-IN/denham
 US-IN,gureamu,US-IN/graham
 US-IN,gurinfirudo,US-IN/greenfield
@@ -61385,7 +61322,6 @@ US-IN,nywwashynqtwn-ayndyana,US-IN/new-washington
 US-IN,nyzwyl,US-IN/nyesville
 US-IN,nyzwyl-ayndyana,US-IN/nyesville
 US-IN,oak,US-IN/thornhope
-US-IN,oak-park-cdp,US-IN/oak-park
 US-IN,oak-station,US-IN/oaktown
 US-IN,oakforest,US-IN/oak-forest
 US-IN,oakington,US-IN/burr-oak
@@ -63603,7 +63539,6 @@ US-KS,bo-en-si,US-KS/burns
 US-KS,bo-gui,US-KS/bogue
 US-KS,bo-lei-de,US-KS/pollard
 US-KS,bo-meng-te,US-KS/beaumont
-US-KS,bo-mo-na,US-KS/pomona
 US-KS,bo-ni-luo-ke,US-KS/pawnee-rock
 US-KS,bo-te,US-KS/potter
 US-KS,bo-te-wen,US-KS/potwin
@@ -63715,7 +63650,6 @@ US-KS,bwj,US-KS/bogue
 US-KS,bwklyn,US-KS/bucklin
 US-KS,bwklyn-kanzas,US-KS/bucklin
 US-KS,bwlr-kanzas,US-KS/buhler
-US-KS,bwmwna,US-KS/pomona
 US-KS,bwnkr-hyl-kanzas,US-KS/bunker-hill
 US-KS,bwnr-aspryngz-kanzas,US-KS/bonner-springs
 US-KS,bwnr-aysprynqz-kanzas,US-KS/bonner-springs
@@ -66284,7 +66218,6 @@ US-KS,plummer,US-KS/modoc
 US-KS,plynwyl-kanzas,US-KS/plainville
 US-KS,plysantwn-kanzas,US-KS/pleasanton
 US-KS,plzntn-kanzas,US-KS/pleasanton
-US-KS,pmwwna-kanzas,US-KS/pomona
 US-KS,pnalwsa-kanzas,US-KS/penalosa
 US-KS,pnalwza-kanzas,US-KS/penalosa
 US-KS,pns,US-KS/pence
@@ -66353,7 +66286,6 @@ US-KS,pu-luo-te-ke-shen,US-KS/protection
 US-KS,purcell,US-KS/anson
 US-KS,purezanton,US-KS/pleasanton
 US-KS,putman,US-KS/putnam
-US-KS,pwmwna-kanzas,US-KS/pomona
 US-KS,pwrtys-kanzas,US-KS/portis
 US-KS,pwtwyn-kanzas,US-KS/potwin
 US-KS,pybady-kanzas,US-KS/peabody
@@ -75288,7 +75220,6 @@ US-LA,welshs-station,US-LA/welsh
 US-LA,wen-fei-er-de,US-LA/winnfield
 US-LA,wen-te-lei-si,US-LA/ventress
 US-LA,werner,US-LA/werner-park
-US-LA,west-ferriday-cdp,US-LA/west-ferriday
 US-LA,west-floyd,US-LA/darnell
 US-LA,west-lake,US-LA/westlake
 US-LA,west-lake-charles,US-LA/westlake
@@ -75798,7 +75729,6 @@ US-MA,bond,US-MA/bondsville
 US-MA,bondeville,US-MA/bondsville
 US-MA,bonds-village,US-MA/bondsville
 US-MA,bondsvil,US-MA/bondsville
-US-MA,bondsville-cdp,US-MA/bondsville
 US-MA,border-city-village,US-MA/fall-river
 US-MA,born,US-MA/bourne
 US-MA,boseuteon,US-MA/boston
@@ -78306,7 +78236,6 @@ US-MA,third-precinct,US-MA/amherst
 US-MA,thompson-island-village,US-MA/south-essex
 US-MA,thompson-village,US-MA/south-essex
 US-MA,thorndike-village,US-MA/thorndike
-US-MA,three-rivers-cdp,US-MA/three-rivers
 US-MA,tihonet-village,US-MA/tihonet
 US-MA,tiltonville,US-MA/plimptonville
 US-MA,tingsboro,US-MA/tyngsboro
@@ -78633,7 +78562,6 @@ US-MA,westport-harbor,US-MA/acoaxet
 US-MA,westport-massachusetts,US-MA/north-westport
 US-MA,westport-mills,US-MA/westport-factory
 US-MA,westport-village,US-MA/head-of-westport
-US-MA,weymouth-cdp,US-MA/weymouth
 US-MA,weymouth-centre,US-MA/weymouth
 US-MA,whately-centre,US-MA/whately
 US-MA,whately-station,US-MA/east-whately
@@ -79677,7 +79605,6 @@ US-MD,clifton-mills,US-MD/great-mills
 US-MD,clifton-park,US-MD/clifton-park-village
 US-MD,clifton-station,US-MD/clifton
 US-MD,cloppers,US-MD/clopper
-US-MD,clover-hill-cdp,US-MD/clover-hill
 US-MD,cohill-station,US-MD/cohill
 US-MD,coldspring,US-MD/cold-spring
 US-MD,college-green,US-MD/farmington
@@ -80102,7 +80029,6 @@ US-MD,four-corners,US-MD/still-pond
 US-MD,four-points,US-MD/fourpoints
 US-MD,fowling-creek,US-MD/harmony-caroline
 US-MD,franklin,US-MD/dickeyville
-US-MD,franklin,US-MD/franklintown
 US-MD,franklin-manor,US-MD/franklin-manor-on-the-bay
 US-MD,franklin-skver,US-MD/franklin-square
 US-MD,franklintaun,US-MD/franklintown
@@ -80367,7 +80293,6 @@ US-MD,greater-landover,US-MD/landover
 US-MD,greater-upper-marlboro-cdp,US-MD/greater-upper-marlboro
 US-MD,green-acre-farms,US-MD/green-acres
 US-MD,green-glades,US-MD/oakland
-US-MD,green-haven-cdp,US-MD/green-haven
 US-MD,green-hill,US-MD/greenhill
 US-MD,green-hill-crossroads,US-MD/greenhill
 US-MD,green-hill-town,US-MD/green-hill
@@ -80532,7 +80457,6 @@ US-MD,highland,US-MD/street
 US-MD,hilkeuleseuteuhaicheu,US-MD/hillcrest-heights
 US-MD,hillsborough,US-MD/hillsboro
 US-MD,hillsdale,US-MD/dickeyville
-US-MD,hillsmere-shores-cdp,US-MD/hillsmere-shores
 US-MD,hillspoint,US-MD/hills-point
 US-MD,hilltop,US-MD/hill-top
 US-MD,hmptn-mrylnd,US-MD/hampton
@@ -81233,7 +81157,6 @@ US-MD,london-towne,US-MD/woodland-beach
 US-MD,londontaune,US-MD/londontowne
 US-MD,londontown,US-MD/londontowne
 US-MD,londontowne,US-MD/woodland-beach
-US-MD,londontowne-cdp,US-MD/londontowne
 US-MD,long-bich,US-MD/long-beach
 US-MD,long-marsh,US-MD/ingleside
 US-MD,long-old-fields,US-MD/forestville
@@ -82072,7 +81995,6 @@ US-MD,pu-lai-sen-te-xi-er-si,US-MD/pleasant-hills
 US-MD,pu-lai-si,US-MD/price
 US-MD,pu-lei-si-dun,US-MD/preston
 US-MD,pulsvil,US-MD/poolesville
-US-MD,pumphrey-cdp,US-MD/pumphrey
 US-MD,punch-hall,US-MD/burrsville
 US-MD,puseys-landing,US-MD/pusey-landing
 US-MD,puseys-mill,US-MD/mckinstrys-mill
@@ -82386,7 +82308,6 @@ US-MD,sehjnt-charls,US-MD/st-charles
 US-MD,selbi-on-ze-behj,US-MD/selby-on-the-bay
 US-MD,selby,US-MD/solley
 US-MD,selby-on-the-bay,US-MD/selby-beach
-US-MD,selby-on-the-bay-cdp,US-MD/selby-on-the-bay
 US-MD,selisa,US-MD/silesia
 US-MD,sen-lin-shan,US-MD/forest-hill
 US-MD,sen-lin-you-gu,US-MD/forest-glen
@@ -85035,7 +84956,6 @@ US-MI,bjuna-vista,US-MI/buena-vista
 US-MI,blaney,US-MI/blaney-park
 US-MI,blaymwth,US-MI/plymouth
 US-MI,bldt-alndl,US-MI/allendale
-US-MI,bldt-ghrws-ly,US-MI/grosse-ile
 US-MI,bldt-wyst-blwmfyld,US-MI/west-bloomfield-township
 US-MI,bldyng-myshygan,US-MI/belding
 US-MI,bldyngh,US-MI/belding
@@ -85213,9 +85133,7 @@ US-MI,campbell-city,US-MI/temple
 US-MI,canadaigua,US-MI/canandaigua
 US-MI,cannonburg,US-MI/cannonsburg
 US-MI,canton,US-MI/sheldon
-US-MI,canton-cdp,US-MI/canton
 US-MI,carmel,US-MI/charlotte
-US-MI,carrollton-cdp,US-MI/carrollton
 US-MI,celsi,US-MI/chelsea
 US-MI,center,US-MI/center-line
 US-MI,centerline,US-MI/center-line
@@ -85679,7 +85597,6 @@ US-MI,grndrpydz-myshygan,US-MI/grand-rapids
 US-MI,grndrpydz-shrqy-myshygan,US-MI/east-grand-rapids
 US-MI,grndwyl-myshygan,US-MI/grandville
 US-MI,grnt-myshygan,US-MI/grant
-US-MI,gros-il,US-MI/grosse-ile
 US-MI,gros-pojnt,US-MI/grosse-pointe
 US-MI,gros-pojnt-farms,US-MI/grosse-pointe-farms
 US-MI,gros-pojnt-park,US-MI/grosse-pointe-park
@@ -85696,8 +85613,6 @@ US-MI,gross-pojnt-shors,US-MI/grosse-pointe-shores
 US-MI,gross-pojnte-farms,US-MI/grosse-pointe-farms
 US-MI,gross-pojnte-park,US-MI/grosse-pointe-park
 US-MI,gross-pojnte-shorehs,US-MI/grosse-pointe-shores
-US-MI,grosse-ile-cdp,US-MI/grosse-ile
-US-MI,grosse-ile-township,US-MI/grosse-ile
 US-MI,grosse-point,US-MI/grosse-pointe
 US-MI,grossepointe,US-MI/grosse-pointe
 US-MI,grosspoint,US-MI/grosse-pointe
@@ -86582,7 +86497,6 @@ US-MI,mud-lake,US-MI/barton-city
 US-MI,mullet-lake,US-MI/mullett-lake
 US-MI,mullett,US-MI/mullett-lake
 US-MI,municipio-de-bloomfield,US-MI/bloomfield-township
-US-MI,municipio-de-grosse-ile,US-MI/grosse-ile
 US-MI,municipio-de-west-bloomfield,US-MI/west-bloomfield-township
 US-MI,muskegon-forks,US-MI/croton
 US-MI,mwnrw,US-MI/monroe
@@ -87185,7 +87099,6 @@ US-MI,shebojgan,US-MI/cheboygan
 US-MI,sheferd,US-MI/shepherd
 US-MI,shelbi,US-MI/shelby
 US-MI,shelbi,US-MI/shelby-oceana
-US-MI,shelby-cdp,US-MI/shelby
 US-MI,sheridan,US-MI/morgan
 US-MI,sherman,US-MI/bravo
 US-MI,shields-corners,US-MI/shields
@@ -87523,7 +87436,6 @@ US-MI,warn-myshyqan,US-MI/warren
 US-MI,warren-i-michigan,US-MI/warren
 US-MI,warrenville,US-MI/de-tour-village
 US-MI,waryn,US-MI/warren
-US-MI,waterford-cdp,US-MI/waterford
 US-MI,watrwlyt-myshygan,US-MI/watervliet
 US-MI,watrwlyt-myshyqan,US-MI/watervliet
 US-MI,watson-corners,US-MI/watson
@@ -87640,7 +87552,6 @@ US-MI,wywrly-myshyqan,US-MI/waverly
 US-MI,wyyn,US-MI/wayne
 US-MI,wzt-bay-syty-myshyqan,US-MI/west-bay-city
 US-MI,xa-bloomfield,US-MI/bloomfield-township
-US-MI,xa-grosse-ile,US-MI/grosse-ile
 US-MI,xa-west-bloomfield,US-MI/west-bloomfield-township
 US-MI,xi-da-si-pu-lin-si,US-MI/cedar-springs
 US-MI,xi-de-nuo,US-MI/sidnaw
@@ -101259,7 +101170,6 @@ US-MT,riverside,US-MT/milltown
 US-MT,riverside,US-MT/riverview
 US-MT,rizerv,US-MT/reserve
 US-MT,roandup,US-MT/roundup
-US-MT,rocky-boy,US-MT/rocky-boys-agency
 US-MT,rocky-boys-agency-cdp,US-MT/rocky-boys-agency
 US-MT,rocky-boys-west-census-designated-place,US-MT/rocky-boys-west
 US-MT,rocky-fork,US-MT/red-lodge
@@ -103157,7 +103067,6 @@ US-NC,kinsuton,US-NC/kinston
 US-NC,kinton-forks,US-NC/kinton-fork
 US-NC,kintons-cross-road,US-NC/kinton-fork
 US-NC,kirby,US-NC/conway
-US-NC,kirkland-cdp,US-NC/kirkland
 US-NC,kiti-haka,US-NC/kitty-hawk
 US-NC,kiti-khok,US-NC/kitty-hawk
 US-NC,kitihokeu,US-NC/kitty-hawk
@@ -104294,7 +104203,6 @@ US-NC,sherard,US-NC/cherry
 US-NC,sherards-crossroads,US-NC/cherry
 US-NC,sherils-ford,US-NC/sherrills-ford
 US-NC,sherrill-ford,US-NC/sherrills-ford
-US-NC,sherrills-ford-cdp,US-NC/sherrills-ford
 US-NC,sherrills-mill,US-NC/sherrills-ford
 US-NC,sherrils-ford,US-NC/sherrills-ford
 US-NC,sherubi,US-NC/shelby
@@ -109645,7 +109553,6 @@ US-NJ,annandejl,US-NJ/annandale
 US-NJ,anndyl,US-NJ/annandale
 US-NJ,anndyl-nywjrsy,US-NJ/annandale
 US-NJ,anywn-bych-nywjrsy,US-NJ/union-beach
-US-NJ,anywn-nywjrsy,US-NJ/union
 US-NJ,aper-montkler,US-NJ/upper-montclair
 US-NJ,aper-sadl-river,US-NJ/upper-saddle-river
 US-NJ,aper-stjuartsvil,US-NJ/upper-stewartsville
@@ -109680,7 +109587,6 @@ US-NJ,asbwry-park-nywjrsy,US-NJ/asbury-park
 US-NJ,ashlan,US-NJ/echelon
 US-NJ,ashlan-nywjrsy,US-NJ/echelon
 US-NJ,ashlehnd,US-NJ/ashland
-US-NJ,askatch-plynz-nywjrsy,US-NJ/scotch-plains
 US-NJ,asks-flz-nywjrsy,US-NJ/essex-fells
 US-NJ,askylmn,US-NJ/skillman
 US-NJ,askylmn-nywjrsy,US-NJ/skillman
@@ -109746,7 +109652,6 @@ US-NJ,awshn-qrww-nywjrsy,US-NJ/ocean-grove
 US-NJ,awshn-syty-nywjrsy,US-NJ/ocean-city
 US-NJ,awshnpwrt-nywjrsy,US-NJ/oceanport
 US-NJ,awshnwyl,US-NJ/oceanville
-US-NJ,awyng-nywjrsy,US-NJ/ewing
 US-NJ,axford-furnace,US-NJ/oxford
 US-NJ,axwamus,US-NJ/gloucester-city
 US-NJ,aykylwn,US-NJ/echelon
@@ -109756,7 +109661,6 @@ US-NJ,aymlayztawn-nywjrsy,US-NJ/imlaystown
 US-NJ,ayntrlykn-nywjrsy,US-NJ/interlaken
 US-NJ,ayres,US-NJ/eayrestown
 US-NJ,ayrstown,US-NJ/eayrestown
-US-NJ,ayrwyngtwn-nywjrsy,US-NJ/irvington
 US-NJ,aysbry-nyw-jrsy,US-NJ/asbury
 US-NJ,ayslyn-nywjrsy,US-NJ/iselin
 US-NJ,aysmytbwrq-nywjrsy,US-NJ/smithburg
@@ -109878,7 +109782,6 @@ US-NJ,behllmavr,US-NJ/bellmawr
 US-NJ,behlmar,US-NJ/belmar
 US-NJ,behlvider,US-NJ/belvidere
 US-NJ,behrgenfild,US-NJ/bergenfield
-US-NJ,behrkelej-khehjts,US-NJ/berkeley-heights
 US-NJ,behrnards-taunship,US-NJ/township-of-bernards
 US-NJ,behrnardsvill,US-NJ/bernardsville
 US-NJ,behverli,US-NJ/beverly
@@ -109899,25 +109802,19 @@ US-NJ,belle-plain,US-NJ/belleplain
 US-NJ,belle-plains,US-NJ/belleplain
 US-NJ,bellemead,US-NJ/belle-mead
 US-NJ,bellevil,US-NJ/belleville
-US-NJ,belleville-cdp,US-NJ/belleville
 US-NJ,bellmavr,US-NJ/bellmawr
 US-NJ,belmar,US-NJ/bellmawr
 US-NJ,belvedere,US-NJ/belvidere
 US-NJ,belvidir,US-NJ/belvidere
-US-NJ,belvil,US-NJ/belleville
 US-NJ,bendix,US-NJ/teterboro
-US-NJ,beoteulli-heicheu,US-NJ/berkeley-heights
 US-NJ,bergen-fields,US-NJ/bergenfield
 US-NJ,bergen-neck,US-NJ/bayonne
 US-NJ,bergen-works,US-NJ/lakewood
 US-NJ,bergenfields,US-NJ/bergenfield
 US-NJ,bergenfild,US-NJ/bergenfield
 US-NJ,bergens-mills,US-NJ/milltown
-US-NJ,berkeley-heights-cdp,US-NJ/berkeley-heights
-US-NJ,berklei-chaits,US-NJ/berkeley-heights
 US-NJ,berkley,US-NJ/mount-royal
 US-NJ,berkley-heights,US-NJ/berkeley-heights
-US-NJ,berkli-gajts,US-NJ/berkeley-heights
 US-NJ,berkli-khajts,US-NJ/berkeley-heights
 US-NJ,berli,US-NJ/burleigh
 US-NJ,berlington,US-NJ/burlington
@@ -109988,8 +109885,6 @@ US-NJ,blumsbjuri,US-NJ/bloomsbury
 US-NJ,blwmrbwry-nywjrsy,US-NJ/bloomsbury
 US-NJ,blwmyngdyl-nywjrsy,US-NJ/bloomingdale
 US-NJ,blwydr-nywjrsy,US-NJ/belvidere
-US-NJ,blwyl-nywjrsy,US-NJ/belleville
-US-NJ,bo-ke-li-hai-ci,US-NJ/berkeley-heights
 US-NJ,bo-na-de,US-NJ/township-of-bernards
 US-NJ,bo-na-mu-dui,US-NJ/bonhamtown
 US-NJ,boand-bruk,US-NJ/bound-brook
@@ -110065,7 +109960,6 @@ US-NJ,brigintine,US-NJ/brigantine
 US-NJ,brijel,US-NJ/brielle
 US-NJ,brik,US-NJ/brick
 US-NJ,brimstone-neck,US-NJ/vincentown
-US-NJ,brkly-hayts-nywjrsy,US-NJ/berkeley-heights
 US-NJ,brly,US-NJ/burleigh
 US-NJ,brly-nywjrsy,US-NJ/burleigh
 US-NJ,brlyn-ghrby,US-NJ/west-berlin
@@ -110160,7 +110054,6 @@ US-NJ,bykyt,US-NJ/beckett
 US-NJ,byllynges-point,US-NJ/billingsport
 US-NJ,bymbrtwn-hayhts,US-NJ/pemberton-heights
 US-NJ,bynsfyl,US-NJ/pennsville
-US-NJ,byrkyly-hayts,US-NJ/berkeley-heights
 US-NJ,byrmngham,US-NJ/birmingham
 US-NJ,byrmnqham-nywjrsy,US-NJ/birmingham
 US-NJ,bytsh-hafn-wyst,US-NJ/beach-haven-west
@@ -110200,7 +110093,6 @@ US-NJ,cedar-creek,US-NJ/cedarville
 US-NJ,cedar-creek,US-NJ/lanoka-harbor
 US-NJ,cedar-grove,US-NJ/seeley
 US-NJ,cedar-grove,US-NJ/warren-grove
-US-NJ,cedar-grove-cdp,US-NJ/cedar-grove
 US-NJ,cedar-knolles,US-NJ/cedar-knolls
 US-NJ,cedarrun,US-NJ/cedar-run
 US-NJ,cedarville,US-NJ/cedar-grove
@@ -110260,7 +110152,6 @@ US-NJ,chry-hyl-mal-nywjrsy,US-NJ/cherry-hill-mall
 US-NJ,churchville,US-NJ/beverly
 US-NJ,chzylhwrst-nywjrsy,US-NJ/chesilhurst
 US-NJ,clamtown,US-NJ/tuckerton
-US-NJ,clark-cdp,US-NJ/clark
 US-NJ,clarkesville,US-NJ/glen-gardner
 US-NJ,clarks-mills,US-NJ/port-republic
 US-NJ,clarksborough,US-NJ/clarksboro
@@ -110312,7 +110203,6 @@ US-NJ,cranberry,US-NJ/cranbury
 US-NJ,cranberry-station,US-NJ/cranbury-station
 US-NJ,cranetown,US-NJ/montclair
 US-NJ,cranetown,US-NJ/mount-fern
-US-NJ,cranford-cdp,US-NJ/cranford
 US-NJ,cravens-ferry,US-NJ/pennsville
 US-NJ,creamridge,US-NJ/cream-ridge
 US-NJ,crips-mount,US-NJ/mount-holly
@@ -110542,17 +110432,13 @@ US-NJ,everitts-town,US-NJ/everittstown
 US-NJ,evesham,US-NJ/marlton
 US-NJ,ewans-mills,US-NJ/ewan
 US-NJ,ewansville-station,US-NJ/ewansville
-US-NJ,ewing-cdp,US-NJ/ewing
-US-NJ,ewing-township,US-NJ/ewing
 US-NJ,ewings-neck,US-NJ/delmont
 US-NJ,eyerhaven,US-NJ/beach-haven
 US-NJ,ezberi,US-NJ/asbury
 US-NJ,fair-haven-township,US-NJ/fair-haven
 US-NJ,fair-mount,US-NJ/fairmount
 US-NJ,fairfield,US-NJ/fairton
-US-NJ,fairfield-cdp,US-NJ/fairfield
 US-NJ,fairfield-new-jersey,US-NJ/fairfield
-US-NJ,fairfield-township,US-NJ/fairfield
 US-NJ,fairhaven,US-NJ/fair-haven
 US-NJ,fairview,US-NJ/delran-township
 US-NJ,fairview,US-NJ/ferrell
@@ -110569,7 +110455,6 @@ US-NJ,farmyngdyl-nywjrsy,US-NJ/farmingdale
 US-NJ,farnsworths-landing,US-NJ/bordentown
 US-NJ,fayr-hywn-nywjrsy,US-NJ/fair-haven
 US-NJ,fayr-lawn-nywjrsy,US-NJ/fair-lawn
-US-NJ,fayrfyld-nywjrsy,US-NJ/fairfield
 US-NJ,fayrwyw-nywjrsy,US-NJ/fairview
 US-NJ,fehr-lon,US-NJ/fair-lawn
 US-NJ,fehrton,US-NJ/fairton
@@ -110769,7 +110654,6 @@ US-NJ,goshen,US-NJ/cassville
 US-NJ,gouldehn-triehjndzhl,US-NJ/golden-triangle
 US-NJ,govell,US-NJ/howell
 US-NJ,grandon-lehjks,US-NJ/crandon-lakes
-US-NJ,granford-taunship,US-NJ/cranford
 US-NJ,grant-spruce,US-NJ/grand-sprute
 US-NJ,gravel-hill,US-NJ/blairstown
 US-NJ,gravelly-run,US-NJ/burleigh
@@ -110907,7 +110791,6 @@ US-NJ,hilliard,US-NJ/bay-side
 US-NJ,hillmanton,US-NJ/glendora
 US-NJ,hillsboro,US-NJ/hillsborough
 US-NJ,hillsboro,US-NJ/manville
-US-NJ,hillside-cdp,US-NJ/hillside
 US-NJ,hisukoto,US-NJ/heathcote
 US-NJ,hknsak-jnwby-nywjrsy,US-NJ/south-hackensack
 US-NJ,hknsak-nywjrsy,US-NJ/hackensack
@@ -110978,7 +110861,6 @@ US-NJ,inians-ferry,US-NJ/new-brunswick
 US-NJ,interlehjken,US-NJ/interlaken
 US-NJ,irestown,US-NJ/eayrestown
 US-NJ,irish-mills,US-NJ/van-hiseville
-US-NJ,irvington-cdp,US-NJ/irvington
 US-NJ,iseuteuleodeopeodeu,US-NJ/east-rutherford
 US-NJ,island-beach,US-NJ/south-seaside-park
 US-NJ,ist-bransvik,US-NJ/east-brunswick
@@ -111193,7 +111075,6 @@ US-NJ,kiport,US-NJ/keyport
 US-NJ,kirni,US-NJ/kearny
 US-NJ,klajd,US-NJ/clyde
 US-NJ,klark,US-NJ/clark
-US-NJ,klark-nywjrsy,US-NJ/clark
 US-NJ,klarksbrg,US-NJ/clarksburg
 US-NJ,klarksbrg-nyw-jrsy,US-NJ/clarksburg
 US-NJ,klarksbrq-nywjrsy,US-NJ/clarksburg
@@ -111255,7 +111136,6 @@ US-NJ,kota-atlantic,US-NJ/atlantic-city
 US-NJ,kranbari,US-NJ/cranbury
 US-NJ,krandon-lejks,US-NJ/crandon-lakes
 US-NJ,krandwn-lyks,US-NJ/crandon-lakes
-US-NJ,kranford,US-NJ/cranford
 US-NJ,kraswyks,US-NJ/crosswicks
 US-NJ,kraswyks-nywjrsy,US-NJ/crosswicks
 US-NJ,krehnford,US-NJ/cranford
@@ -111266,7 +111146,6 @@ US-NJ,kresskill,US-NJ/cresskill
 US-NJ,krestvud-viladzh,US-NJ/crestwood-village
 US-NJ,krndwn-lyk,US-NJ/crandon-lakes
 US-NJ,krndwn-lyk-nywjrsy,US-NJ/crandon-lakes
-US-NJ,krnfwrd-nywjrsy,US-NJ/cranford
 US-NJ,krskyl-nywjrsy,US-NJ/cresskill
 US-NJ,kuraido,US-NJ/clyde
 US-NJ,kurifuton,US-NJ/clifton
@@ -111376,8 +111255,6 @@ US-NJ,levittown,US-NJ/willingboro
 US-NJ,li-ao-na-duo,US-NJ/leonardo
 US-NJ,liberty-corners,US-NJ/liberty-corner
 US-NJ,liberty-pole,US-NJ/englewood
-US-NJ,libingseuteon,US-NJ/livingston
-US-NJ,linchkherst,US-NJ/lyndhurst
 US-NJ,lincoln,US-NJ/middlesex
 US-NJ,lincraft,US-NJ/lincroft
 US-NJ,lindehnvold,US-NJ/lindenwold
@@ -111395,21 +111272,17 @@ US-NJ,lippingwatts,US-NJ/jobstown
 US-NJ,lippingwell,US-NJ/jobstown
 US-NJ,lippinwatts,US-NJ/jobstown
 US-NJ,litl-feri,US-NJ/little-ferry
-US-NJ,litl-fols,US-NJ/little-falls
 US-NJ,litl-silver,US-NJ/little-silver
 US-NJ,littl-ferri,US-NJ/little-ferry
 US-NJ,littl-fols,US-NJ/little-falls
 US-NJ,littl-silver,US-NJ/little-silver
 US-NJ,little-ease,US-NJ/franklinville
 US-NJ,little-egg-harbour,US-NJ/tuckerton
-US-NJ,little-falls-cdp,US-NJ/little-falls
-US-NJ,little-falls-township,US-NJ/little-falls
 US-NJ,little-switzerland,US-NJ/west-portal
 US-NJ,littlefalls,US-NJ/little-falls
 US-NJ,littletown,US-NJ/littleton
 US-NJ,littleworth,US-NJ/petersburg-cape-may
 US-NJ,littleyork,US-NJ/little-york
-US-NJ,livingston-cdp,US-NJ/livingston
 US-NJ,lizher-nol,US-NJ/leisure-knoll
 US-NJ,lizher-noll,US-NJ/leisure-knoll
 US-NJ,lizher-vilidz,US-NJ/leisure-village
@@ -111470,8 +111343,6 @@ US-NJ,lyk-kwmw-nywjrsy,US-NJ/lake-como
 US-NJ,lyk-tlh-mark,US-NJ/lake-telemark
 US-NJ,lykhwrst-nywjrsy,US-NJ/lakehurst
 US-NJ,lykwwd-nywjrsy,US-NJ/lakewood
-US-NJ,lyndhurst-cdp,US-NJ/lyndhurst
-US-NJ,lyndhwrst-nywjrsy,US-NJ/lyndhurst
 US-NJ,lyndn,US-NJ/linden
 US-NJ,lyndn-nywjrsy,US-NJ/linden
 US-NJ,lynkln-park-nywjrsy,US-NJ/lincoln-park
@@ -111481,7 +111352,6 @@ US-NJ,lyswr,US-NJ/leisure-village
 US-NJ,lyswr-fyldj-ayst,US-NJ/leisure-village-east
 US-NJ,lyswr-knwl,US-NJ/leisure-knoll
 US-NJ,lyswrytwn,US-NJ/leisuretowne
-US-NJ,lytl-falz-nywjrsy,US-NJ/little-falls
 US-NJ,lytl-fry-nywjrsy,US-NJ/little-ferry
 US-NJ,lytl-sylwr-nywjrsy,US-NJ/little-silver
 US-NJ,lywlyn-park,US-NJ/llewellyn-park
@@ -111490,7 +111360,6 @@ US-NJ,lywnardw-nywjrsy,US-NJ/leonardo
 US-NJ,lywnya-nyw-jrsy,US-NJ/leonia
 US-NJ,lywnya-nywjrsy,US-NJ/leonia
 US-NJ,lywnz-nywjrsy,US-NJ/lyons
-US-NJ,lywyngstwn-nywjrsy,US-NJ/livingston
 US-NJ,lyyqwwd,US-NJ/lakewood
 US-NJ,lyzhr-wylyj-ayst,US-NJ/leisure-village-east
 US-NJ,lyzhr-wylyj-ayst-nywjrsy,US-NJ/leisure-village-east
@@ -111544,7 +111413,6 @@ US-NJ,manvill,US-NJ/manville
 US-NJ,manville-finderne,US-NJ/finderne
 US-NJ,mapl-shehjd-taunship,US-NJ/maple-shade
 US-NJ,maple-shade-township,US-NJ/maple-shade
-US-NJ,maplewood-cdp,US-NJ/maplewood
 US-NJ,mappil-cet-nakariyam,US-NJ/maple-shade
 US-NJ,marehiru,US-NJ/murray-hill
 US-NJ,margat-siti,US-NJ/margate-city
@@ -111656,7 +111524,6 @@ US-NJ,metecunk,US-NJ/laurelton
 US-NJ,mghrby-nyw-yark-nyw-jrsy,US-NJ/west-new-york
 US-NJ,mgnwlya-nywjrsy,US-NJ/magnolia
 US-NJ,mi-de-bu-shu,US-NJ/middlebush
-US-NJ,mi-er-ben,US-NJ/millburn
 US-NJ,middlbush,US-NJ/middlebush
 US-NJ,middle-of-the-shore,US-NJ/tuckerton
 US-NJ,middlesex,US-NJ/new-brunswick
@@ -111675,7 +111542,6 @@ US-NJ,midlsehks,US-NJ/middlesex
 US-NJ,midlseks,US-NJ/middlesex
 US-NJ,midorutaun,US-NJ/middletown
 US-NJ,mijstik-islehnd,US-NJ/mystic-island
-US-NJ,milbern,US-NJ/millburn
 US-NJ,milburn,US-NJ/millburn
 US-NJ,milford,US-NJ/etra
 US-NJ,milford,US-NJ/kresson
@@ -111684,7 +111550,6 @@ US-NJ,mill-hill,US-NJ/trenton
 US-NJ,millbern,US-NJ/millburn
 US-NJ,millbrook,US-NJ/mill-brook
 US-NJ,millbrooke,US-NJ/woodstown
-US-NJ,millburn-cdp,US-NJ/millburn
 US-NJ,milldale,US-NJ/milltown-morris
 US-NJ,millstoun,US-NJ/millstone
 US-NJ,milltaun,US-NJ/milltown
@@ -111692,7 +111557,6 @@ US-NJ,milltown,US-NJ/union-mills
 US-NJ,millvill,US-NJ/millville
 US-NJ,millville,US-NJ/brookville
 US-NJ,millville,US-NJ/millburn
-US-NJ,milpern,US-NJ/millburn
 US-NJ,milston,US-NJ/millstone
 US-NJ,miltaun,US-NJ/milltown
 US-NJ,milton,US-NJ/owens
@@ -111701,11 +111565,9 @@ US-NJ,mincetown,US-NJ/dividing-creek
 US-NJ,minebrook,US-NJ/mine-brook
 US-NJ,minehill,US-NJ/mine-hill
 US-NJ,minising,US-NJ/montague
-US-NJ,miruban,US-NJ/millburn
 US-NJ,mitachen,US-NJ/metuchen
 US-NJ,mkafy,US-NJ/mcafee
 US-NJ,mkafy-nywjrsy,US-NJ/mcafee
-US-NJ,mlbwrn-nywjrsy,US-NJ/millburn
 US-NJ,mndham-barw-nywjrsy,US-NJ/mendham
 US-NJ,mnlw-park-trys,US-NJ/menlo-park-terrace
 US-NJ,mnlw-park-trys-nywjrsy,US-NJ/menlo-park-terrace
@@ -111731,15 +111593,10 @@ US-NJ,monroe-cedar-knolls,US-NJ/cedar-knolls
 US-NJ,monroe-corner,US-NJ/monroe
 US-NJ,monroe-corners,US-NJ/monroe
 US-NJ,monroeville-station,US-NJ/monroeville
-US-NJ,mons-clarus,US-NJ/montclair
 US-NJ,mont-clair,US-NJ/montclair
 US-NJ,montague-township,US-NJ/montague
 US-NJ,montakju-taunship,US-NJ/montague
-US-NJ,montclair-cdp,US-NJ/montclair
-US-NJ,monteukeulleeo,US-NJ/montclair
 US-NJ,montklehr,US-NJ/montclair
-US-NJ,montkler,US-NJ/montclair
-US-NJ,montkleur,US-NJ/montclair
 US-NJ,montvehjl,US-NJ/montvale
 US-NJ,montvejl,US-NJ/montvale
 US-NJ,montvill,US-NJ/montville
@@ -111771,7 +111628,6 @@ US-NJ,mounthalli,US-NJ/mount-holly
 US-NJ,mountholly,US-NJ/mount-holly
 US-NJ,mounthope,US-NJ/mount-hope
 US-NJ,mowers,US-NJ/mower
-US-NJ,mplwwd-nywjrsy,US-NJ/maplewood
 US-NJ,mrshantwyl-nywjrsy,US-NJ/merchantville
 US-NJ,mrsrwyl,US-NJ/mercerville
 US-NJ,mrsrwyl-hamyltwn-askwyr,US-NJ/mercerville-hamilton-square
@@ -111786,9 +111642,7 @@ US-NJ,mu-ya-cun,US-NJ/cliffwood
 US-NJ,mud-city,US-NJ/bay-side
 US-NJ,munachi,US-NJ/moonachie
 US-NJ,municipio-de-bernards,US-NJ/township-of-bernards
-US-NJ,municipio-de-cedar-grove,US-NJ/cedar-grove
 US-NJ,municipio-de-colts-neck,US-NJ/colts-neck
-US-NJ,municipio-de-cranford,US-NJ/cranford
 US-NJ,municipio-de-east-brunswick,US-NJ/east-brunswick
 US-NJ,municipio-de-edgewater-park,US-NJ/edgewater-park
 US-NJ,municipio-de-hazlet,US-NJ/hazlet
@@ -111800,10 +111654,8 @@ US-NJ,municipio-de-medford,US-NJ/medford
 US-NJ,municipio-de-middletown,US-NJ/middletown
 US-NJ,municipio-de-montague,US-NJ/montague
 US-NJ,municipio-de-montville,US-NJ/montville
-US-NJ,municipio-de-pennsauken,US-NJ/pennsauken
 US-NJ,municipio-de-pequannock,US-NJ/pequannock
 US-NJ,municipio-de-springfield,US-NJ/springfield
-US-NJ,municipio-de-union,US-NJ/union
 US-NJ,municipio-de-voorhees,US-NJ/voorhees
 US-NJ,municipio-de-washington,US-NJ/washington-township
 US-NJ,municipio-de-winslow,US-NJ/winslow
@@ -111819,7 +111671,6 @@ US-NJ,mwnachy-nywjrsy,US-NJ/moonachie
 US-NJ,mwnmwth-jwnkshn,US-NJ/monmouth-junction
 US-NJ,mwnmwwth-bych-nywjrsy,US-NJ/monmouth-beach
 US-NJ,mwntagw-nywjrsy,US-NJ/montague
-US-NJ,mwntklyr-nywjrsy,US-NJ/montclair
 US-NJ,mwntwyl-nywjrsy,US-NJ/montvale
 US-NJ,mwrganwyl,US-NJ/morganville
 US-NJ,mwrghanfyl,US-NJ/morganville
@@ -111839,9 +111690,6 @@ US-NJ,mygnwlya-nyw-jrsy,US-NJ/magnolia
 US-NJ,mykl-twn,US-NJ/mickleton
 US-NJ,mykltwn-nywjrsy,US-NJ/mickleton
 US-NJ,mykwpyn-nyw-jrsy,US-NJ/macopin
-US-NJ,mylbwrn,US-NJ/millburn
-US-NJ,mylbwrn-nywjrsy,US-NJ/millburn
-US-NJ,mylfwrd-ghrby-nywjrsy,US-NJ/west-milford
 US-NJ,mylfwrd-nywjrsy,US-NJ/milford
 US-NJ,myltawn-nywjrsy,US-NJ/milltown
 US-NJ,mylwyl-nywjrsy,US-NJ/millville
@@ -111856,7 +111704,6 @@ US-NJ,narwwd-nywjrsy,US-NJ/norwood
 US-NJ,nashenal-park,US-NJ/national-park
 US-NJ,nashonal-park,US-NJ/national-park
 US-NJ,natli,US-NJ/nutley
-US-NJ,natly-nywjrsy,US-NJ/nutley
 US-NJ,naughtright,US-NJ/naughright
 US-NJ,nawakwa,US-NJ/rahway
 US-NJ,nawsynk,US-NJ/navesink
@@ -111990,7 +111837,6 @@ US-NJ,nshnal-park-nywjrsy,US-NJ/national-park
 US-NJ,ntkwng-nywjrsy,US-NJ/netcong
 US-NJ,nuarka,US-NJ/newark
 US-NJ,nuevo-brunswick,US-NJ/new-brunswick
-US-NJ,nutley-cdp,US-NJ/nutley
 US-NJ,nuvark,US-NJ/newark
 US-NJ,nwrk,US-NJ/newark
 US-NJ,nwrt-brnch,US-NJ/north-branch
@@ -112074,7 +111920,6 @@ US-NJ,ongs,US-NJ/ong
 US-NJ,ongs-hat,US-NJ/ong
 US-NJ,oradehll,US-NJ/oradell
 US-NJ,oradel,US-NJ/oradell
-US-NJ,orange-cdp,US-NJ/orange
 US-NJ,orange-dale,US-NJ/south-orange
 US-NJ,oranzh,US-NJ/orange
 US-NJ,ortley,US-NJ/ortley-beach
@@ -112184,7 +112029,6 @@ US-NJ,pehlmira,US-NJ/palmyra
 US-NJ,pehmberton,US-NJ/pemberton
 US-NJ,pehnnington,US-NJ/pennington
 US-NJ,pehnns-grouv,US-NJ/penns-grove
-US-NJ,pehnnsaukehn-taunship,US-NJ/pennsauken
 US-NJ,pehnnsvill-taunship,US-NJ/pennsville
 US-NJ,pehrs-ehmboj,US-NJ/perth-amboy
 US-NJ,pekuannok-taunship,US-NJ/pequannock
@@ -112201,8 +112045,6 @@ US-NJ,pennell,US-NJ/penwell
 US-NJ,penngrove,US-NJ/penns-grove
 US-NJ,penns-grouv,US-NJ/penns-grove
 US-NJ,penns-neck,US-NJ/churchtown
-US-NJ,pennsauken-cdp,US-NJ/pennsauken
-US-NJ,pennsauken-township,US-NJ/pennsauken
 US-NJ,pennsgrove,US-NJ/penns-grove
 US-NJ,pennsoakin,US-NJ/pennsauken
 US-NJ,pennsoken,US-NJ/pennsauken
@@ -112284,7 +112126,6 @@ US-NJ,plyzntwyl-nywjrsy,US-NJ/pleasantville
 US-NJ,pmbrtwn-hayts,US-NJ/pemberton-heights
 US-NJ,pmbrtwn-hayts-nywjrsy,US-NJ/pemberton-heights
 US-NJ,pns-grww-nywjrsy,US-NJ/penns-grove
-US-NJ,pnsawkn-nywjrsy,US-NJ/pennsauken
 US-NJ,pnswyl,US-NJ/pennsville
 US-NJ,pnswyl-nywjrsy,US-NJ/pennsville
 US-NJ,pnyngtn-nywjrsy,US-NJ/pennington
@@ -112448,7 +112289,6 @@ US-NJ,rankocus,US-NJ/rancocas
 US-NJ,rannehmid,US-NJ/runnemede
 US-NJ,raritan,US-NJ/somerville
 US-NJ,rariton,US-NJ/raritan
-US-NJ,rashl-park-nywjrsy,US-NJ/rochelle-park
 US-NJ,rasl-nywjrsy,US-NJ/roselle
 US-NJ,rauehj,US-NJ/rahway
 US-NJ,ravenrock,US-NJ/raven-rock
@@ -112506,10 +112346,8 @@ US-NJ,risley,US-NJ/estell-manor
 US-NJ,risleytown,US-NJ/pleasantville
 US-NJ,riveh-ehdzh,US-NJ/river-edge
 US-NJ,rivehdehjl,US-NJ/riverdale
-US-NJ,rivehr-vehjl,US-NJ/river-vale
 US-NJ,rivehton,US-NJ/riverton
 US-NJ,river-edz,US-NJ/river-edge
-US-NJ,river-vale-cdp,US-NJ/river-vale
 US-NJ,river-vejl,US-NJ/river-vale
 US-NJ,riverdejl,US-NJ/riverdale
 US-NJ,riveredge,US-NJ/river-edge
@@ -112526,7 +112364,6 @@ US-NJ,robin-vale,US-NJ/robinvale
 US-NJ,robingu,US-NJ/roebling
 US-NJ,robling,US-NJ/roebling
 US-NJ,rochell-park,US-NJ/rochelle-park
-US-NJ,rochelle-park-cdp,US-NJ/rochelle-park
 US-NJ,rock-town,US-NJ/rocktown
 US-NJ,rockmill,US-NJ/rock-mill
 US-NJ,rocksburgh,US-NJ/roxburg
@@ -112552,7 +112389,6 @@ US-NJ,roselehnd,US-NJ/roseland
 US-NJ,rosell,US-NJ/roselle
 US-NJ,rosell-park,US-NJ/roselle-park
 US-NJ,rosenkhajn,US-NJ/rosenhayn
-US-NJ,roshehl-park,US-NJ/rochelle-park
 US-NJ,rosmur,US-NJ/rossmoor
 US-NJ,rossmor,US-NJ/rossmoor
 US-NJ,rossmur,US-NJ/rossmoor
@@ -112594,16 +112430,12 @@ US-NJ,ryw-jrandy,US-NJ/rio-grande
 US-NJ,ryw-qrandy-nywjrsy,US-NJ/rio-grande
 US-NJ,rywr-aj-nywjrsy,US-NJ/river-edge
 US-NJ,rywr-jnwby-nywjrsy,US-NJ/south-river
-US-NJ,rywr-wyl-nywjrsy,US-NJ/river-vale
 US-NJ,rywrdyl-nywjrsy,US-NJ/riverdale
 US-NJ,rywrtwn-nywjrsy,US-NJ/riverton
 US-NJ,sa-mo-sai-te,US-NJ/somerset
-US-NJ,saddl-bruk,US-NJ/saddle-brook
 US-NJ,saddl-riveh,US-NJ/saddle-river
-US-NJ,saddle-brook-cdp,US-NJ/saddle-brook
 US-NJ,saddle-river,US-NJ/saddle-brook
 US-NJ,saddlebrook,US-NJ/saddle-brook
-US-NJ,sadl-bruk,US-NJ/saddle-brook
 US-NJ,sadl-river,US-NJ/saddle-river
 US-NJ,sai-lei-mu,US-NJ/salem
 US-NJ,sajrevill-dzhankshen,US-NJ/sayreville-junction
@@ -112665,7 +112497,6 @@ US-NJ,schooley-mountain,US-NJ/schooleys-mountain
 US-NJ,schraalenburgh,US-NJ/dumont
 US-NJ,schralenburg,US-NJ/dumont
 US-NJ,schrallenburgh-station,US-NJ/cresskill
-US-NJ,scotch-plains-cdp,US-NJ/scotch-plains
 US-NJ,scotchplains,US-NJ/scotch-plains
 US-NJ,scotsplain,US-NJ/scotch-plains
 US-NJ,scraboltown,US-NJ/dreahook
@@ -112771,8 +112602,6 @@ US-NJ,sisajd-park,US-NJ/seaside-park
 US-NJ,sjurf-siti,US-NJ/surf-city
 US-NJ,skillmen,US-NJ/skillman
 US-NJ,skilman,US-NJ/skillman
-US-NJ,skoch-plejns,US-NJ/scotch-plains
-US-NJ,skotch-plehjns,US-NJ/scotch-plains
 US-NJ,skotch-plejns,US-NJ/scotch-plains
 US-NJ,skunktown,US-NJ/sergeantsville
 US-NJ,skwankwm-nywjrsy,US-NJ/squankum
@@ -112817,7 +112646,6 @@ US-NJ,south-elberon,US-NJ/deal
 US-NJ,south-hackensack-township,US-NJ/south-hackensack
 US-NJ,south-hampton,US-NJ/hampton
 US-NJ,south-hanover,US-NJ/madison
-US-NJ,south-orange-cdp,US-NJ/south-orange
 US-NJ,southbranch,US-NJ/south-branch
 US-NJ,spanktown,US-NJ/rahway
 US-NJ,speertown,US-NJ/montclair
@@ -112925,12 +112753,10 @@ US-NJ,sybrwk-farmz-nywjrsy,US-NJ/seabrook-farms
 US-NJ,sybrwk-nywjrsy,US-NJ/seabrook
 US-NJ,sydar-gln-lyks,US-NJ/cedar-glen-lakes
 US-NJ,sydar-gln-wst,US-NJ/cedar-glen-west
-US-NJ,sydar-grww-nywjrsy,US-NJ/cedar-grove
 US-NJ,sydar-jlan-lyks,US-NJ/cedar-glen-lakes
 US-NJ,sydar-jlan-wyst,US-NJ/cedar-glen-west
 US-NJ,sydar-qln-lyks-nywjrsy,US-NJ/cedar-glen-lakes
 US-NJ,sydar-qln-wst-nywjrs,US-NJ/cedar-glen-west
-US-NJ,sydl-brwk-nywjrsy,US-NJ/saddle-brook
 US-NJ,sydl-rywr-nywjrsy,US-NJ/saddle-river
 US-NJ,sykestown,US-NJ/sykesville
 US-NJ,syketown,US-NJ/sykesville
@@ -113062,7 +112888,6 @@ US-NJ,uajtkhaus-stehjshn,US-NJ/whitehouse-station
 US-NJ,uajtkhaus-stejshen,US-NJ/whitehouse-station
 US-NJ,uehjn,US-NJ/wayne
 US-NJ,uehstfild,US-NJ/westfield
-US-NJ,uein,US-NJ/wayne
 US-NJ,uihoken,US-NJ/weehawken
 US-NJ,uikhoken,US-NJ/weehawken
 US-NJ,uillingboro,US-NJ/willingboro
@@ -113070,10 +112895,8 @@ US-NJ,uinza,US-NJ/windsor
 US-NJ,undercliff,US-NJ/edgewater
 US-NJ,union,US-NJ/aura
 US-NJ,union,US-NJ/port-republic
-US-NJ,union-cdp,US-NJ/union
 US-NJ,union-cross-roads,US-NJ/aura
 US-NJ,union-forge,US-NJ/high-bridge
-US-NJ,union-township,US-NJ/union
 US-NJ,uniontown,US-NJ/port-republic
 US-NJ,unionville,US-NJ/aura
 US-NJ,unionville,US-NJ/parker
@@ -113092,7 +112915,6 @@ US-NJ,upper-squankum,US-NJ/farmingdale
 US-NJ,vails,US-NJ/vail
 US-NJ,vajldvud,US-NJ/wildwood
 US-NJ,vajldvud-krest,US-NJ/wildwood-crest
-US-NJ,vajn,US-NJ/wayne
 US-NJ,vajnland,US-NJ/vineland
 US-NJ,vajt-gors,US-NJ/white-horse
 US-NJ,vajt-khaus-stejshon,US-NJ/whitehouse-station
@@ -113128,13 +112950,11 @@ US-NJ,vehst-behlmar,US-NJ/west-belmar
 US-NJ,vehst-kaldvehl,US-NJ/west-caldwell
 US-NJ,vehst-kehjp-mehj,US-NJ/west-cape-may
 US-NJ,vehst-long-branch,US-NJ/west-long-branch
-US-NJ,vehst-milford,US-NJ/west-milford
 US-NJ,vehst-nju-jork,US-NJ/west-new-york
 US-NJ,vehst-vilvud,US-NJ/west-wildwood
 US-NJ,vehstfild,US-NJ/westfield
 US-NJ,vehstvill,US-NJ/westville
 US-NJ,vehstvud,US-NJ/westwood
-US-NJ,vejn,US-NJ/wayne
 US-NJ,venderburgh,US-NJ/vanderburg
 US-NJ,venona,US-NJ/wenonah
 US-NJ,venonakh,US-NJ/wenonah
@@ -113148,7 +112968,6 @@ US-NJ,vernon-vali,US-NJ/vernon-valley
 US-NJ,vernon-vallehj,US-NJ/vernon-valley
 US-NJ,vernon-vehlli,US-NJ/vernon-valley
 US-NJ,vernon-velli,US-NJ/vernon-valley
-US-NJ,verona-cdp,US-NJ/verona
 US-NJ,vest-belmar,US-NJ/west-belmar
 US-NJ,vest-frikhold,US-NJ/west-freehold
 US-NJ,vest-kaldvell,US-NJ/west-caldwell
@@ -113166,7 +112985,6 @@ US-NJ,vestvil,US-NJ/westville
 US-NJ,vestvill,US-NJ/westville
 US-NJ,vestvill,US-NJ/westville-essex
 US-NJ,vestvud,US-NJ/westwood
-US-NJ,veyin,US-NJ/wayne
 US-NJ,vigoken,US-NJ/weehawken
 US-NJ,vikovken,US-NJ/weehawken
 US-NJ,viktori-gadehns,US-NJ/victory-gardens
@@ -113254,8 +113072,6 @@ US-NJ,watsaping,US-NJ/bloomfield
 US-NJ,watsessing,US-NJ/bloomfield
 US-NJ,wawayanda-furnace,US-NJ/wawayanda
 US-NJ,waycake,US-NJ/keansburg
-US-NJ,wayn-nywjrsy,US-NJ/wayne
-US-NJ,wayne-cdp,US-NJ/wayne
 US-NJ,waynlnd-nywjrsy,US-NJ/vineland
 US-NJ,waysyd-nywjrsy,US-NJ/wayside
 US-NJ,wayt-haws-styshn,US-NJ/whitehouse-station
@@ -113274,9 +113090,7 @@ US-NJ,weahawk,US-NJ/weehawken
 US-NJ,wearts-corner,US-NJ/wertsville
 US-NJ,weasel,US-NJ/clifton
 US-NJ,weepink,US-NJ/vincentown
-US-NJ,wei-en,US-NJ/wayne
 US-NJ,wei-huo-ken,US-NJ/weehawken
-US-NJ,wein,US-NJ/wayne
 US-NJ,welchtown,US-NJ/welchville
 US-NJ,wells-mill,US-NJ/wells-mills
 US-NJ,wertheins-corners,US-NJ/wertheins-corner
@@ -113289,7 +113103,6 @@ US-NJ,west-deptford-township,US-NJ/thorofare
 US-NJ,west-end,US-NJ/west-portal
 US-NJ,west-hanover,US-NJ/morristown
 US-NJ,west-longbranch,US-NJ/west-long-branch
-US-NJ,west-milford-cdp,US-NJ/west-milford
 US-NJ,west-paterson,US-NJ/woodland-park
 US-NJ,west-vernon,US-NJ/mcafee
 US-NJ,westcreek,US-NJ/west-creek
@@ -113363,7 +113176,6 @@ US-NJ,wrangleboro,US-NJ/port-republic
 US-NJ,wrightsville,US-NJ/camden
 US-NJ,wrnn-sntr-nywjrsy,US-NJ/vernon-center
 US-NJ,wrnn-wly-nywjrsy,US-NJ/vernon-valley
-US-NJ,wrwna-nywjrsy,US-NJ/verona
 US-NJ,wst-blmar,US-NJ/west-belmar
 US-NJ,wst-blmar-nywjrsy,US-NJ/west-belmar
 US-NJ,wst-trntwn,US-NJ/west-trenton
@@ -113394,7 +113206,6 @@ US-NJ,wyldwwd-ghrby-nywjrsy,US-NJ/west-wildwood
 US-NJ,wyldwwd-krst-nywjrsy,US-NJ/wildwood-crest
 US-NJ,wyldwwd-nywjrsy,US-NJ/wildwood
 US-NJ,wyldwwd-shmaly-nywjrsy,US-NJ/north-wildwood
-US-NJ,wyn-nywjrsy,US-NJ/wayne
 US-NJ,wyndswr,US-NJ/windsor
 US-NJ,wyndzwr-nywjrsy,US-NJ/windsor
 US-NJ,wynsntwwn-nywjrsy,US-NJ/vincentown
@@ -113403,7 +113214,6 @@ US-NJ,wypany,US-NJ/whippany
 US-NJ,wypany-nywjrsy,US-NJ/whippany
 US-NJ,wyrtawn,US-NJ/waretown
 US-NJ,wyrtawn-nywjrsy,US-NJ/waretown
-US-NJ,wyrwna-nyw-jrsy,US-NJ/verona
 US-NJ,wysayd,US-NJ/wayside
 US-NJ,wyst-blmar,US-NJ/west-belmar
 US-NJ,wysta-sntr,US-NJ/vista-center
@@ -114039,7 +113849,6 @@ US-NM,hondo,US-NM/arroyo-hondo
 US-NM,horse-springs,US-NM/old-horse-springs
 US-NM,hot-springs,US-NM/truth-or-consequences
 US-NM,howaitorokku,US-NM/white-rock
-US-NM,huerfano-cdp,US-NM/huerfano
 US-NM,hurley-siding,US-NM/hurley
 US-NM,hwbz,US-NM/hobbs
 US-NM,hwndw,US-NM/hondo
@@ -114845,7 +114654,6 @@ US-NM,rinconado,US-NM/rinconada
 US-NM,ring,US-NM/ring-place
 US-NM,rinkon,US-NM/rincon
 US-NM,rio-chiguito,US-NM/rio-chiquito
-US-NM,rio-chiquito-cdp,US-NM/rio-chiquito
 US-NM,rio-communities-north-cdp,US-NM/rio-communities-north
 US-NM,rio-de-las-trampas-de-taos,US-NM/ranchos-de-taos
 US-NM,rio-del-pueblo-plaza,US-NM/rio-pueblo
@@ -118021,7 +117829,6 @@ US-NY,delancy,US-NY/de-lancey
 US-NY,delanti,US-NY/stockton
 US-NY,delft,US-NY/west-monroe
 US-NY,delkhi,US-NY/delhi
-US-NY,delmar-cdp,US-NY/delmar
 US-NY,dempster-beach,US-NY/demster-beach
 US-NY,denison-corners,US-NY/denison-corner
 US-NY,dennison,US-NY/dennison-corners
@@ -118748,7 +118555,6 @@ US-NY,grafton-centre,US-NY/grafton
 US-NY,grahamzwyl,US-NY/grahamsville
 US-NY,gramersi-park,US-NY/gramercy-park
 US-NY,granby-centre,US-NY/granby-center
-US-NY,grand-gorge-station,US-NY/grand-gorge
 US-NY,grand-hotel,US-NY/highmount
 US-NY,grand-island,US-NY/ferry-village
 US-NY,grand-islehnd,US-NY/grand-island
@@ -120384,7 +120190,6 @@ US-NY,meckhanicville,US-NY/mechanicville
 US-NY,mecklenburgh,US-NY/mecklenburg
 US-NY,medajna,US-NY/medina
 US-NY,medford-station,US-NY/medford
-US-NY,medusa-cdp,US-NY/medusa
 US-NY,mehttitak,US-NY/mattituck
 US-NY,mei-er-wei-er,US-NY/melville
 US-NY,mei-ka-ni-ke-wei-er,US-NY/mechanicville
@@ -125926,7 +125731,6 @@ US-OH,fort-industry,US-OH/toledo
 US-OH,fort-lorami,US-OH/fort-loramie
 US-OH,fort-makkinli,US-OH/fort-mckinley
 US-OH,fort-mcarthur,US-OH/kenton
-US-OH,fort-mckinley-cdp,US-OH/fort-mckinley
 US-OH,fort-miami,US-OH/maumee
 US-OH,fort-miamis,US-OH/defiance
 US-OH,fort-morrow,US-OH/norton-delaware
@@ -129013,7 +128817,6 @@ US-OH,north-eaton-station,US-OH/eaton-lorain
 US-OH,north-findlay,US-OH/mortimer
 US-OH,north-fitchville,US-OH/olena
 US-OH,north-folk-village,US-OH/north-fork-village
-US-OH,north-fork-village-cdp,US-OH/north-fork-village
 US-OH,north-george-town,US-OH/north-georgetown
 US-OH,north-houston,US-OH/houston
 US-OH,north-lewisburgh,US-OH/north-lewisburg
@@ -129043,7 +128846,6 @@ US-OH,northfield,US-OH/northampton-center
 US-OH,northfield,US-OH/northfield-center
 US-OH,northfield-center,US-OH/northampton-center
 US-OH,northport,US-OH/newport-shelby
-US-OH,northridge-cdp,US-OH/northridge
 US-OH,northside,US-OH/cumminsville
 US-OH,northwest-center,US-OH/cooney
 US-OH,northwoodbury,US-OH/north-woodbury
@@ -130295,7 +130097,6 @@ US-OH,shady-side,US-OH/shadyside
 US-OH,shadyside-station,US-OH/shadyside
 US-OH,shaghrn-fwlz,US-OH/chagrin-falls
 US-OH,shagrin-fols,US-OH/chagrin-falls
-US-OH,shajlo,US-OH/shiloh
 US-OH,shaker-village,US-OH/otterbein
 US-OH,shaker-village,US-OH/shaker-heights
 US-OH,shakerstown,US-OH/otterbein
@@ -130376,7 +130177,6 @@ US-OH,shilling-mill,US-OH/shillings-mill
 US-OH,shiloh,US-OH/helena
 US-OH,shiloh,US-OH/jerry-city
 US-OH,shiloh,US-OH/shihold
-US-OH,shiloh-cdp,US-OH/shiloh
 US-OH,shiloh-station,US-OH/shiloh-richland
 US-OH,shilokh,US-OH/shiloh
 US-OH,shinersburg,US-OH/rittman
@@ -130401,7 +130201,6 @@ US-OH,shwyt-awhayw,US-OH/cheviot
 US-OH,shyfyld-lyk,US-OH/sheffield-lake
 US-OH,shykr-hayts-awhayw,US-OH/shaker-heights
 US-OH,shylby,US-OH/shelby
-US-OH,shylw-mwntgwmry-kanty-awhayw,US-OH/shiloh
 US-OH,shyry-ghrwf,US-OH/cherry-grove
 US-OH,shyry-jrwf,US-OH/cherry-grove
 US-OH,si-pu-lin-fei-er-de,US-OH/springfield
@@ -132913,7 +132712,6 @@ US-OK,maxeponoe,US-OK/oklahoma-city
 US-OK,maxey,US-OK/caston
 US-OK,mayhew,US-OK/boswell
 US-OK,mccomb,US-OK/macomb
-US-OK,mckey-cdp,US-OK/mckey
 US-OK,mckinney,US-OK/ceres
 US-OK,md-aklahma,US-OK/maud
 US-OK,md-awklahwma,US-OK/maud
@@ -134048,7 +133846,6 @@ US-OR,cincinnati,US-OR/eola
 US-OR,city-of-damascus,US-OR/damascus
 US-OR,city-of-rockaway,US-OR/rockaway-beach
 US-OR,city-of-the-dalles,US-OR/the-dalles
-US-OR,clackamas-cdp,US-OR/clackamas
 US-OR,clatsop,US-OR/astoria
 US-OR,colestein,US-OR/colestin
 US-OR,colestine,US-OR/colestin
@@ -134709,7 +134506,6 @@ US-OR,katyj-qrw-awrqn,US-OR/cottage-grove
 US-OR,kbwrg-awrgn,US-OR/coburg
 US-OR,kbwrq-awrqn,US-OR/coburg
 US-OR,ke-di-qi-ge-luo-fu,US-OR/cottage-grove
-US-OR,ke-la-ke-mo-si,US-OR/clackamas
 US-OR,ke-ni-li-e-si,US-OR/cornelius
 US-OR,ke-wa-li-si,US-OR/corvallis
 US-OR,kees-mill,US-OR/waterloo
@@ -134726,7 +134522,6 @@ US-OR,keniunvil,US-OR/canyonville
 US-OR,kennon-bich,US-OR/cannon-beach
 US-OR,kerbyville,US-OR/kerby
 US-OR,keullaecheukeonai,US-OR/clatskanie
-US-OR,keullaegkeomiseu,US-OR/clackamas
 US-OR,khabbard,US-OR/hubbard
 US-OR,khafuej,US-OR/halfway
 US-OR,khajnehs,US-OR/haines
@@ -134769,7 +134564,6 @@ US-OR,kingushiti,US-OR/king-city
 US-OR,klackani,US-OR/clatskanie
 US-OR,klackejni,US-OR/clatskanie
 US-OR,klakamas,US-OR/clackamas
-US-OR,klakamas-awrqn,US-OR/clackamas
 US-OR,klamat-fols,US-OR/klamath-falls
 US-OR,klamath-falz,US-OR/klamath-falls
 US-OR,klarnw,US-OR/clarno
@@ -134863,7 +134657,6 @@ US-OR,kskdya,US-OR/cascadia
 US-OR,kskdya-awrqn,US-OR/cascadia
 US-OR,kulvehr,US-OR/culver
 US-OR,kulvur,US-OR/culver
-US-OR,kurakamasu,US-OR/clackamas
 US-OR,kuramasuforuzu,US-OR/klamath-falls
 US-OR,kus-behj,US-OR/coos-bay
 US-OR,kus-bej,US-OR/coos-bay
@@ -136134,7 +135927,6 @@ US-OR,westlake,US-OR/dunes-city
 US-OR,wheatland-landing,US-OR/wheatland
 US-OR,wheeler,US-OR/huber
 US-OR,whites,US-OR/whiteson
-US-OR,wildwood,US-OR/brightwood
 US-OR,wilhoit-springs,US-OR/wilhoit
 US-OR,willamette,US-OR/oregon-city
 US-OR,willamette-falls,US-OR/oregon-city
@@ -136642,7 +136434,6 @@ US-PA,ba-la-kun-wu-de,US-PA/bala-cynwyd
 US-PA,babylon,US-PA/duryea
 US-PA,bachman-junction,US-PA/valley-junction
 US-PA,bachman-tavern,US-PA/danielsville
-US-PA,back-mountain-cdp,US-PA/back-mountain
 US-PA,backhouse,US-PA/durham
 US-PA,bacon-forks,US-PA/asylum
 US-PA,baffington,US-PA/buffington
@@ -138055,7 +137846,6 @@ US-PA,filipsburg,US-PA/philipsburg
 US-PA,finiksvil,US-PA/phoenixville
 US-PA,finiksvill,US-PA/phoenixville
 US-PA,finlyville,US-PA/finleyville-bedford
-US-PA,finton,US-PA/flinton
 US-PA,firaderufia,US-PA/philadelphia
 US-PA,fishers-corner,US-PA/fisher-corners
 US-PA,fishing-creek,US-PA/drumore
@@ -140147,7 +139937,6 @@ US-PA,mechanicsville,US-PA/conshohocken-station
 US-PA,mechanicsville,US-PA/mount-eagle
 US-PA,mechanicsville,US-PA/wesley
 US-PA,mechanicsville,US-PA/woxall
-US-PA,mechanicsville-cdp,US-PA/mechanicsville
 US-PA,mechaniksvill,US-PA/mechanicsville
 US-PA,medisonburg,US-PA/madisonburg
 US-PA,medouud,US-PA/meadowood
@@ -140392,7 +140181,6 @@ US-PA,mount-holly,US-PA/upper-mill
 US-PA,mount-holly-spring,US-PA/mount-holly-springs
 US-PA,mount-hope,US-PA/five-forks
 US-PA,mount-lake,US-PA/mountain-lake
-US-PA,mount-lebanon-cdp,US-PA/mount-lebanon
 US-PA,mount-pleasant,US-PA/content
 US-PA,mount-pleasant,US-PA/harwood
 US-PA,mount-pleasant,US-PA/pleasant-mount
@@ -140735,7 +140523,6 @@ US-PA,north-point-breeze,US-PA/homewood-allegheny
 US-PA,north-smithfield,US-PA/ayers-crossroads
 US-PA,north-star,US-PA/santiago
 US-PA,north-vandergrift-pleasant-view-cdp,US-PA/north-vandergrift-pleasant-view
-US-PA,north-versailles-cdp,US-PA/north-versailles
 US-PA,north-waynesburg,US-PA/west-waynesburg
 US-PA,north-wharton,US-PA/costello
 US-PA,north-whitehall,US-PA/balliettsville
@@ -141014,7 +140801,6 @@ US-PA,penn,US-PA/elm
 US-PA,penn-allen-heights,US-PA/penn-allen
 US-PA,penn-ehstejts,US-PA/penn-estates
 US-PA,penn-haven-junction-station,US-PA/penn-haven-junction
-US-PA,penn-hills-cdp,US-PA/penn-hills
 US-PA,penn-khills,US-PA/penn-hills
 US-PA,penn-line,US-PA/pennline
 US-PA,penn-uin,US-PA/penn-wynne
@@ -142117,7 +141903,6 @@ US-PA,springfield-furnace,US-PA/royer
 US-PA,springfield-township,US-PA/springfield
 US-PA,springfield-udalerria,US-PA/springfield
 US-PA,springfijld,US-PA/springfield
-US-PA,springfild,US-PA/springfield
 US-PA,springfild-taunship,US-PA/springfield
 US-PA,springhill,US-PA/spring-hill-bradford
 US-PA,springville,US-PA/florin
@@ -142906,7 +142691,6 @@ US-PA,west-hazelton,US-PA/west-hazleton
 US-PA,west-manchester,US-PA/manchester-allegheny
 US-PA,west-mosgrove,US-PA/bridgeburg
 US-PA,west-mosgrove-station,US-PA/bridgeburg
-US-PA,west-norriton-cdp,US-PA/west-norriton
 US-PA,west-saxton,US-PA/stonerstown
 US-PA,west-sheffield,US-PA/saybrook
 US-PA,west-side,US-PA/west-newton
@@ -143312,7 +143096,6 @@ US-PR,colonia-palo-alto,US-PR/palo-alto
 US-PR,colonia-paulina,US-PR/paulina
 US-PR,colonia-san-isidoro,US-PR/hacienda-san-isidoro
 US-PR,colonia-san-luis,US-PR/san-luis
-US-PR,colonia-santa-barbara,US-PR/santa-barbara
 US-PR,colonia-vapor,US-PR/vapor
 US-PR,comunidad-altagracia,US-PR/altagracia
 US-PR,comunidad-campamento-gurabo,US-PR/campamento
@@ -145855,7 +145638,6 @@ US-SC,lamberts,US-SC/hemingway
 US-SC,lamberts-crossroads,US-SC/hemingway
 US-SC,lan-de-long,US-SC/landrum
 US-SC,lan-kai-si-te,US-SC/lancaster
-US-SC,lancaster-mill-cdp,US-SC/lancaster-mill
 US-SC,lancasterville,US-SC/lancaster
 US-SC,landram,US-SC/landrum
 US-SC,landrwm,US-SC/landrum
@@ -146139,7 +145921,6 @@ US-SC,millers-cross-roads,US-SC/millers-crossroads
 US-SC,millettville,US-SC/millett
 US-SC,millford,US-SC/milford
 US-SC,millicans,US-SC/milligans
-US-SC,millwood-cdp,US-SC/millwood
 US-SC,millwood-cross-roads,US-SC/millwood-williamsburg
 US-SC,milton,US-SC/joanna
 US-SC,mims,US-SC/elko
@@ -148549,8 +148330,6 @@ US-TN,ayrwn-syty,US-TN/iron-city
 US-TN,aysmart-tnsy,US-TN/smartt
 US-TN,aysprynqwyl-tnsy,US-TN/springville
 US-TN,ayspwrjwn-tnsy,US-TN/spurgeon
-US-TN,ayst-brynrd,US-TN/east-brainerd
-US-TN,ayst-brynrd-tnsy,US-TN/east-brainerd
 US-TN,ayst-klyfland,US-TN/east-cleveland
 US-TN,ayst-klywlnd-tnsy,US-TN/east-cleveland
 US-TN,aystywart-tnsy,US-TN/stewart
@@ -149226,7 +149005,6 @@ US-TN,eagans-store,US-TN/egan
 US-TN,eaganville,US-TN/egan
 US-TN,eagleton-viladzh,US-TN/eagleton-village
 US-TN,eason-store,US-TN/owl-city
-US-TN,east-brainerd-cdp,US-TN/east-brainerd
 US-TN,east-carnegie-addition,US-TN/carnegie
 US-TN,east-chapel,US-TN/riverview
 US-TN,east-millers-cove,US-TN/watertown-blount
@@ -149711,7 +149489,6 @@ US-TN,hickory,US-TN/hickey
 US-TN,hickory,US-TN/viola
 US-TN,hickory-creek,US-TN/viola
 US-TN,hickory-flat,US-TN/hickory-flats
-US-TN,hickory-withe-cdp,US-TN/hickory-withe
 US-TN,hickory-withe-springs,US-TN/hickory-withe
 US-TN,hickson,US-TN/hixson
 US-TN,highpoint,US-TN/high-point
@@ -149815,7 +149592,6 @@ US-TN,island-ford,US-TN/isleford
 US-TN,island-mills,US-TN/cedar-grove-4612106
 US-TN,isoms-store,US-TN/isom
 US-TN,ist-brainerd,US-TN/east-brainerd
-US-TN,ist-brejnerd,US-TN/east-brainerd
 US-TN,ist-kkhattanuga,US-TN/east-chattanooga
 US-TN,ist-klivland,US-TN/east-cleveland
 US-TN,ist-klivlend,US-TN/east-cleveland
@@ -150408,7 +150184,6 @@ US-TN,midvej,US-TN/midway
 US-TN,midway,US-TN/berea
 US-TN,midway,US-TN/carlton
 US-TN,midway,US-TN/davis-chapel
-US-TN,midway-cdp,US-TN/midway
 US-TN,milan-depot,US-TN/milan
 US-TN,miles-cross-roads,US-TN/miles-crossroads
 US-TN,milington,US-TN/millington
@@ -152535,7 +152310,6 @@ US-TX,bee-crest-subdivision-colonia,US-TX/bee-crest-colonia
 US-TX,bee-house-bee,US-TX/bee-house
 US-TX,beecaves,US-TX/bee-cave
 US-TX,beechgrove,US-TX/beech-grove
-US-TX,beehouse,US-TX/bee-house
 US-TX,beeville-on-the-poesta,US-TX/beeville
 US-TX,bei-dui,US-TX/baytown
 US-TX,bei-er-de,US-TX/baird
@@ -153597,7 +153371,6 @@ US-TX,dzounstaun,US-TX/jonestown
 US-TX,dzuet,US-TX/jewett
 US-TX,e-lei-cheng,US-TX/ore-city
 US-TX,e-si,US-TX/earth
-US-TX,eagle,US-TX/bend
 US-TX,eagle-flats,US-TX/vernon
 US-TX,eagle-mountain-cdp,US-TX/eagle-mountain-historical
 US-TX,eagle-mountain-census-designated-place-historical,US-TX/eagle-mountain-historical
@@ -155664,7 +155437,6 @@ US-TX,larydw-tgzas,US-TX/laredo
 US-TX,las-blancas-subdivision-colonia,US-TX/las-blancas-colonia
 US-TX,las-brisas-3-colonia,US-TX/las-brisas-colonia
 US-TX,las-carretas-subdivision-colonia,US-TX/las-carretas-colonia
-US-TX,las-colonias-cdp,US-TX/las-colonias
 US-TX,las-fuentes-subdivision-colonia,US-TX/las-fuentes-colonia
 US-TX,las-gallinas,US-TX/leming
 US-TX,las-haciendas-subdivision-colonia,US-TX/las-haciendas-colonia
@@ -155706,12 +155478,10 @@ US-TX,layk-jakswn,US-TX/lake-jackson
 US-TX,laykway,US-TX/lakeway
 US-TX,laytl-tgzas,US-TX/lytle
 US-TX,lbk,US-TX/lubbock
-US-TX,le-forest,US-TX/justiceburg
 US-TX,leaki,US-TX/leakey
 US-TX,leal-subdivision-colonia,US-TX/leal-colonia
 US-TX,leal-subdivision-colonia,US-TX/leal-colonia-starr
 US-TX,lee,US-TX/tell
-US-TX,leforest,US-TX/justiceburg
 US-TX,lehjk-dzhehksan,US-TX/lake-jackson
 US-TX,lehjk-dzhekso,US-TX/lake-jackson
 US-TX,lehklend-ehjr-fors-bejs,US-TX/lackland-air-force-base
@@ -156226,7 +155996,6 @@ US-TX,maylz-tkzas,US-TX/miles
 US-TX,mayprl-tgzas,US-TX/maypearl
 US-TX,maypyrl-tkzas,US-TX/maypearl
 US-TX,mc-coll-subdivision-colonia,US-TX/mccoll-estates-colonia
-US-TX,mcanellys-bend,US-TX/bend
 US-TX,mcclery,US-TX/haymond
 US-TX,mcdaniel-subdivision-colonia,US-TX/mcdaniel-colonia
 US-TX,mcgee-mill,US-TX/saturn
@@ -157871,7 +157640,6 @@ US-TX,sbwfwrd,US-TX/spofford
 US-TX,sbwr,US-TX/spur
 US-TX,sbynal-tgzas,US-TX/sabinal
 US-TX,schendelville,US-TX/needville
-US-TX,schleichers-bend,US-TX/bend
 US-TX,schoenau,US-TX/rockhouse
 US-TX,schroeder-subdivision-colonia,US-TX/schroeder-colonia
 US-TX,schumansville,US-TX/schumannsville
@@ -158987,7 +158755,6 @@ US-TX,wichitopolseu,US-TX/wichita-falls
 US-TX,wild-horse-prairie,US-TX/balsora
 US-TX,wildhorse-valle-colonia,US-TX/wildhorse-valley-colonia
 US-TX,wildhurst,US-TX/wild-hurst
-US-TX,willamar-cdp,US-TX/willamar
 US-TX,williams-subdivision-colonia,US-TX/williams-colonia
 US-TX,willow-creek,US-TX/art
 US-TX,willow-spring,US-TX/carl
@@ -159095,8 +158862,6 @@ US-TX,wyla-wrd,US-TX/villa-verde
 US-TX,wyla-wrd-tkzas,US-TX/villa-verde
 US-TX,wylak-tgzas,US-TX/wheelock
 US-TX,wylak-tkzas,US-TX/wheelock
-US-TX,wylamar,US-TX/willamar
-US-TX,wylamar-tkzas,US-TX/willamar
 US-TX,wyldwradw-tkzas,US-TX/wildorado
 US-TX,wylman,US-TX/wellman
 US-TX,wylmr,US-TX/wilmer
@@ -159535,7 +159300,6 @@ US-UT,cameron,US-UT/royal
 US-UT,camp-floyd,US-UT/fairfield
 US-UT,canal-creek,US-UT/chester
 US-UT,cannon,US-UT/cornish
-US-UT,canyon-rim-cdp,US-UT/canyon-rim
 US-UT,carbon,US-UT/heiner
 US-UT,carcass-creek,US-UT/grover
 US-UT,carson,US-UT/elmo
@@ -160249,7 +160013,6 @@ US-UT,moronaj,US-UT/moroni
 US-UT,morrissey,US-UT/sulphurdale
 US-UT,morristown,US-UT/south-weber
 US-UT,mouab,US-UT/moab
-US-UT,mount-olympus-cdp,US-UT/mount-olympus
 US-UT,mountainville,US-UT/alpine
 US-UT,mpltwn-ywta,US-UT/mapleton
 US-UT,mt-carmel,US-UT/mount-carmel
@@ -161972,7 +161735,6 @@ US-VA,cheseopikeu,US-VA/chesapeake
 US-VA,chester-gep,US-VA/chester-gap
 US-VA,chesterfield,US-VA/chesterfield-court-house
 US-VA,chesterfield-court-house,US-VA/chesterfield
-US-VA,chesterfield-court-house-cdp,US-VA/chesterfield-court-house
 US-VA,chesterfield-station,US-VA/ruther-glen
 US-VA,chesterfild,US-VA/chesterfield
 US-VA,chesterfild,US-VA/chesterfield-court-house
@@ -165610,7 +165372,6 @@ US-VA,wenonda,US-VA/oak-hill-pittsylvania
 US-VA,werowocomico,US-VA/gloucester
 US-VA,west-appomattox,US-VA/appomattox
 US-VA,west-gap,US-VA/bergton
-US-VA,west-gate-cdp,US-VA/west-gate
 US-VA,west-haven,US-VA/westhaven
 US-VA,west-mendum,US-VA/west-munden
 US-VA,west-norton,US-VA/dooley
@@ -165935,7 +165696,6 @@ US-VI,grande-princess,US-VI/la-grande-princesse
 US-VI,grandprincess,US-VI/la-grande-princesse
 US-VI,great-princess-estate,US-VI/la-grande-princesse
 US-VI,green-valley,US-VI/fish-bay
-US-VI,grove-place-cdp,US-VI/grove-place
 US-VI,hacienda-del-retiro-de-ana,US-VI/tutu
 US-VI,hambay,US-VI/hams-bay
 US-VI,hamsbay,US-VI/hams-bay
@@ -167306,8 +167066,6 @@ US-WA,aspwkyn-wly-washynqtwn,US-WA/spokane-valley
 US-WA,assotan,US-WA/asotin
 US-WA,ast-wnatchy-washyngtn,US-WA/east-wenatchee
 US-WA,astn-wwd-washyngtn,US-WA/stanwood
-US-WA,astymswn-krasyng,US-WA/stimson-crossing
-US-WA,astymswn-krasynq-washynqtwn,US-WA/stimson-crossing
 US-WA,astywnsan-washyngtn,US-WA/stevenson
 US-WA,atahnum,US-WA/ahtanum
 US-WA,atanum,US-WA/ahtanum
@@ -167745,7 +167503,6 @@ US-WA,carrolton,US-WA/carrolls
 US-WA,cascade-fairwood,US-WA/fairwood
 US-WA,cascade-junction,US-WA/south-prairie
 US-WA,castlerock,US-WA/castle-rock
-US-WA,cathan-cdp,US-WA/cathan
 US-WA,cathlamah,US-WA/cathlamet
 US-WA,cavaleros-corner,US-WA/cavalero-corner
 US-WA,cement,US-WA/concrete
@@ -167759,7 +167516,6 @@ US-WA,charter-oaks,US-WA/charter-oak
 US-WA,chautauqua,US-WA/ellisport
 US-WA,chebaulip,US-WA/tacoma
 US-WA,chehalis-city,US-WA/westport
-US-WA,chehalis-village-cdp,US-WA/chehalis-village
 US-WA,chehalliseu,US-WA/chehalis
 US-WA,chejni,US-WA/cheney
 US-WA,chekhalis,US-WA/chehalis
@@ -167962,7 +167718,6 @@ US-WA,ebeoles,US-WA/everett
 US-WA,ebeoseun,US-WA/everson
 US-WA,eberdin,US-WA/aberdeen
 US-WA,ebey-landing,US-WA/ebeys-landing
-US-WA,echo-lake-cdp,US-WA/echo-lake
 US-WA,eden-station,US-WA/eden
 US-WA,edeumeonjeu,US-WA/edmonds
 US-WA,edgecom,US-WA/edgecomb
@@ -168314,7 +168069,6 @@ US-WA,helsing,US-WA/helsing-junction
 US-WA,helsoning-junction,US-WA/helsing-junction
 US-WA,heminger-city,US-WA/west-richland
 US-WA,herrington-place,US-WA/harrington-place
-US-WA,highland-cdp,US-WA/highland
 US-WA,hildebrand,US-WA/cicero
 US-WA,hillcrest-siding,US-WA/hillcrest
 US-WA,hillman,US-WA/boston-harbor
@@ -168439,7 +168193,6 @@ US-WA,jing-shi-dun,US-WA/kingston
 US-WA,jira,US-WA/zillah
 US-WA,jlyd,US-WA/gleed
 US-WA,jnyf,US-WA/geneva
-US-WA,john-sam-lake-cdp,US-WA/john-sam-lake
 US-WA,joji,US-WA/george
 US-WA,jonesville,US-WA/neilton
 US-WA,jordan-road-canyon-creek-cdp,US-WA/jordan-road-canyon-creek
@@ -169156,7 +168909,6 @@ US-WA,mil-krik,US-WA/mill-creek
 US-WA,mill-a-flat,US-WA/mill-a
 US-WA,mill-krik,US-WA/mill-creek
 US-WA,mill-krik-ist,US-WA/mill-creek-east
-US-WA,mill-plain-cdp,US-WA/mill-plain
 US-WA,mill-plejn,US-WA/mill-plain
 US-WA,millington,US-WA/bossburg
 US-WA,millud,US-WA/millwood
@@ -169348,10 +169100,8 @@ US-WA,nort-merisvill,US-WA/north-marysville
 US-WA,nort-saltan,US-WA/north-sultan
 US-WA,nort-sultan,US-WA/north-sultan
 US-WA,north-cedarville,US-WA/nugents-corner
-US-WA,north-creek-cdp,US-WA/north-creek
 US-WA,north-dalles,US-WA/dallesport
 US-WA,north-roosevelt,US-WA/roosevelt
-US-WA,north-stanwood-cdp,US-WA/north-stanwood
 US-WA,north-yakima,US-WA/yakima
 US-WA,northbend,US-WA/north-bend
 US-WA,northcove,US-WA/north-cove
@@ -169601,7 +169351,6 @@ US-WA,preskot,US-WA/prescott
 US-WA,preskott,US-WA/prescott
 US-WA,preskut,US-WA/prescott
 US-WA,preston,US-WA/menlo
-US-WA,priest-point-cdp,US-WA/priest-point
 US-WA,proser,US-WA/prosser
 US-WA,prosser-falls,US-WA/prosser
 US-WA,prosur,US-WA/prosser
@@ -169883,9 +169632,6 @@ US-WA,sanysayd,US-WA/sunnyside
 US-WA,sapho,US-WA/sappho
 US-WA,satas,US-WA/satus
 US-WA,satswb,US-WA/satsop
-US-WA,satus-cdp,US-WA/satus
-US-WA,satws,US-WA/satus
-US-WA,satws-washynqtwn,US-WA/satus
 US-WA,sauk-portage,US-WA/darrington
 US-WA,saundersville,US-WA/chehalis
 US-WA,saus-khill,US-WA/south-hill
@@ -169942,9 +169688,7 @@ US-WA,sequalitchew,US-WA/fort-nisqually
 US-WA,sera,US-WA/selah
 US-WA,seupokaen,US-WA/spokane
 US-WA,seupokaenbaelli,US-WA/spokane-valley
-US-WA,shaker-church-cdp,US-WA/shaker-church
 US-WA,shano-spur,US-WA/shano
-US-WA,shaw,US-WA/shaw-island
 US-WA,shekhejlis,US-WA/chehalis
 US-WA,shelan,US-WA/chelan
 US-WA,shelan-folls,US-WA/chelan-falls
@@ -170126,8 +169870,6 @@ US-WA,stevensons-spur,US-WA/stevenson
 US-WA,stilakam,US-WA/steilacoom
 US-WA,stilakum,US-WA/steilacoom
 US-WA,stillaguamish,US-WA/silvana
-US-WA,stimson-crossing-cdp,US-WA/stimson-crossing
-US-WA,stimson-krosing,US-WA/stimson-crossing
 US-WA,stivenson,US-WA/stevenson
 US-WA,stivunsun,US-WA/stevenson
 US-WA,string-town,US-WA/east-bremerton
@@ -170307,7 +170049,6 @@ US-WA,tsooess,US-WA/tsoo-yess
 US-WA,tukannon,US-WA/chard
 US-WA,tukeys-landing,US-WA/tukey
 US-WA,tukuila,US-WA/tukwila
-US-WA,tulalip-bay-cdp,US-WA/tulalip-bay
 US-WA,tulalip-behj,US-WA/tulalip-bay
 US-WA,tumuoter,US-WA/tumwater
 US-WA,tumuotur,US-WA/tumwater
@@ -170531,7 +170272,6 @@ US-WA,wawqn-washynqtwn,US-WA/vaughn
 US-WA,wayt-salman-washyngtn,US-WA/white-salmon
 US-WA,wayt-salman-washynqtwn,US-WA/white-salmon
 US-WA,wayt-slmwn,US-WA/white-salmon
-US-WA,weallup-lake-cdp,US-WA/weallup-lake
 US-WA,wei-ci-bao,US-WA/waitsburg
 US-WA,wei-de,US-WA/vader
 US-WA,wei-jing-wan-pan,US-WA/ocean-shores
@@ -170547,10 +170287,8 @@ US-WA,wenatche,US-WA/wenatchee
 US-WA,weseuteulichillaendeu,US-WA/west-richland
 US-WA,west-clarkston,US-WA/west-clarkston-highland
 US-WA,west-clarkston-highland-cdp,US-WA/west-clarkston-highland
-US-WA,west-longview-cdp,US-WA/west-longview
 US-WA,west-roosevelt,US-WA/roosevelt
 US-WA,west-side-highway-cdp,US-WA/west-side-highway
-US-WA,west-wenatchee-cdp,US-WA/west-wenatchee
 US-WA,westsound,US-WA/west-sound
 US-WA,whatcom,US-WA/blaine
 US-WA,whiskey-bend,US-WA/dungeness
@@ -178148,7 +177886,6 @@ US-WY,aftwn,US-WY/afton
 US-WY,aftwn-waywmyng,US-WY/afton
 US-WY,afuton,US-WY/afton
 US-WY,ai-wen-si-dun,US-WY/evanston
-US-WY,airport-road-cdp,US-WY/airport-road
 US-WY,akrws-wywmng,US-WY/ucross
 US-WY,alamo,US-WY/manderson
 US-WY,albayn,US-WY/alpine
@@ -178284,7 +178021,6 @@ US-WY,bywla-waywmyng,US-WY/beulah
 US-WY,bywts,US-WY/the-buttes
 US-WY,bywts-waywmynq,US-WY/the-buttes
 US-WY,bzsmr-bnd-wywmynq,US-WY/bessemer-bend
-US-WY,calpet-cdp,US-WY/calpet
 US-WY,camp-brown,US-WY/fort-washakie
 US-WY,camp-brown,US-WY/lander
 US-WY,camp-colter,US-WY/powell
@@ -178569,7 +178305,6 @@ US-WY,mawntyn-wyw-natrwna-kawnty-waywmyng,US-WY/mountain-view-natrona
 US-WY,mayoworth-junction,US-WY/mayoworth
 US-WY,mcnutt-cdp,US-WY/mcnutt
 US-WY,mdsyn-baw-waywmyng,US-WY/medicine-bow
-US-WY,meadow-lark-lake-cdp,US-WY/meadow-lark-lake
 US-WY,medisin-bou,US-WY/medicine-bow
 US-WY,medou-ehjkers,US-WY/meadow-acres
 US-WY,medou-ejkers,US-WY/meadow-acres
@@ -178644,7 +178379,6 @@ US-WY,pawl-wayywmng,US-WY/powell
 US-WY,perpl-sejdzh,US-WY/purple-sage
 US-WY,pinebluff,US-WY/pine-bluffs
 US-WY,place-of-magic-water,US-WY/saratoga
-US-WY,point-of-rocks-cdp,US-WY/point-of-rocks
 US-WY,poison-creek-station,US-WY/hiland
 US-WY,prpl-syj-waywmyng,US-WY/purple-sage
 US-WY,purpl-sejdz,US-WY/purple-sage
@@ -178711,11 +178445,8 @@ US-WY,sandns-waywmyng,US-WY/sundance
 US-WY,saratwgha,US-WY/saratoga
 US-WY,sasseks,US-WY/sussex
 US-WY,saus-park,US-WY/south-park
-US-WY,saut-fleht,US-WY/south-flat
 US-WY,saut-grili,US-WY/south-greeley
 US-WY,sawry-wywmynq,US-WY/savery
-US-WY,sawt-flat,US-WY/south-flat
-US-WY,sawt-flat-waywmynq,US-WY/south-flat
 US-WY,sawth-ghryly,US-WY/south-greeley
 US-WY,sawth-jryly,US-WY/south-greeley
 US-WY,sayana,US-WY/cheyenne
@@ -178761,11 +178492,9 @@ US-WY,smwwt,US-WY/smoot
 US-WY,sndans,US-WY/sundance
 US-WY,sntnyal-waywmyng,US-WY/centennial
 US-WY,sntnyal-wywmynq,US-WY/centennial
-US-WY,south-flat-cdp,US-WY/south-flat
 US-WY,st-stephens,US-WY/saint-stephens
 US-WY,star-vehlli-ranch,US-WY/star-valley-ranch
 US-WY,suggs,US-WY/arvada
-US-WY,sweeney-ranch-cdp,US-WY/sweeney-ranch
 US-WY,sweetwater,US-WY/quealy
 US-WY,sweetwater-queally,US-WY/quealy
 US-WY,swt-qrylyy-wywmynq,US-WY/south-greeley
@@ -178829,9 +178558,7 @@ US-WY,vorland,US-WY/worland
 US-WY,vorlend,US-WY/worland
 US-WY,walkwt-wywmynq,US-WY/walcott
 US-WY,washakie,US-WY/wamsutter
-US-WY,washakie-ten-cdp,US-WY/washakie-ten
 US-WY,waytyng-waywmyng,US-WY/whiting
-US-WY,west-river-cdp,US-WY/west-river
 US-WY,west-thumb-junction,US-WY/west-thumb
 US-WY,whoop-up,US-WY/clifton
 US-WY,winchester-cdp,US-WY/winchester-washakie

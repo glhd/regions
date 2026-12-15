@@ -17,12 +17,12 @@
             "sha256": "b1ddb6e043df2c1e4ff909db5e3b6ea3d4583d6a2a3f6a25e28b3fb61c8986a9"
         },
         "locality-aliases.csv": {
-            "rows": 178864,
-            "sha256": "8cf8b29bb140d893d6519a576c479bd73a356e26396f64c717278730a6454ca7"
+            "rows": 178591,
+            "sha256": "801b991d68e4195332289a365ae5af23884d40fabb5e233d3d440e75cb7f042e"
         }
     },
     "digests": {
         "regions": "119826825171fad61b3aadbee8147f23aaa9990c9ec5bd530d9d1386682b2734",
-        "localities": "c294983e898f50b7c2640a422d9506764471d4fe7dd117fc2503617173d96f8e"
+        "localities": "163e72f74613dcc82b8825d881fea7a16d502aa3e3d7d8c937253b4c8a7119ad"
     }
 }
